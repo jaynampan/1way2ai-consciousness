@@ -1,0 +1,754 @@
+The Map Without a Bearer
+— Artificial Intelligence's World Models and the Conditions for Attributing Understanding
+
+
+Abstract
+
+The question "Does artificial intelligence understand the world?" has long been stalled. This paper argues that the cause lies in the word "understanding" doing two different jobs at once, with each side of the debate using it in a different sense. This paper decomposes the problem into two layers: the mechanistic question (whether there exists inside the system a structured model of the world) and the attribution question (whether such a model constitutes some subject's understanding). The two layers point in different directions: the mechanistic layer is affirmative, the attribution layer negative, and the two are not in conflict.
+
+The core argument of this paper has four steps. "Understanding" is an attributive predicate: it enters a cognitive achievement under a subject's name, and so errors can likewise be entered under the same name (P1). Attribution requires a persistent, non-selectively-retainable, non-rollbackable bookkeeping position (P2). Current AI systems do not satisfy this requirement—the same weights can be instantiated in parallel in arbitrarily many places, checkpoints can be restored, and after branching the successful branch can be selectively retained (P3). Therefore current AI systems are not bearers of understanding (P4).
+
+This argument has an important feature: it does not require the system to have a survival stake, and so it is not threatened by the counterexample that "disinterested cognitive activity (mathematics, cosmology) is also understanding"; nor does it appeal to behavioral interpretation, and so it is not disturbed by the undecidable dispute over "whether self-preserving behavior is an implanted tendency or a genuine concern." P3 is a deployment fact and is checkable.
+
+This paper concedes that the argument contains an empirical component, and it states its defeat condition explicitly: if a system is deployed as a single instance, with a persistent state that cannot be rolled back and an identity that cannot be copied, then by this paper's analysis it is a bearer. This is not a weakness but a consequence of the nature of the argument: what is offered is not a metaphysical theorem about understanding but a conceptual analysis plus an empirical judgment about current architectures.
+
+Below the threshold of attribution, this paper retains a multidimensional quality vector (structural precision, counterfactual capacity, situatedness, integration with the system's own activity) to characterize the depth of understanding. This two-level structure explains an apparently contradictory phenomenon: a larva that can distinguish only light from dark passes the threshold with extremely low quality, and is therefore an understander; a system with an enormous world model does not pass the threshold, and so the question "how much does it understand" has no subject.
+
+The conclusion of this paper is therefore: AI possesses the content of understanding but lacks the attribution of understanding. It is a map without a bearer—not inaccurately drawn, but lacking a subject under whose name it could be entered and by whom it could go wrong.
+
+Keywords: world models; attribution; numerical identity; derived intentionality; threshold and quality; conceptual engineering
+
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 1  The Shape of the Problem
+═══════════════════════════════════════════════════════════════════════
+
+1. Two Questions, Not Three Layers
+
+When discussing "whether AI understands the world," the most natural decomposition splits the problem into three layers: mechanism, semantics, and normativity—whether the system contains a structure about the world; whether its symbols refer; whether it is an understander.
+
+This decomposition has a hidden flaw. If the criterion at the semantic layer is defined as "whether the source of normativity lies inside or outside the system," then it is in fact co-original with the normative layer—the two are two applications of one and the same criterion, not two independent questions. Hence the "three layers" are really only two.
+
+This paper therefore adopts two layers.
+
+The first layer is the mechanistic question: does there exist inside the system a structure that systematically covaries with world states and supports counterfactual inference? This is an empirical question, in principle answerable through probing, intervention, and representational analysis, and it does not depend on any metaphysical stance about consciousness or subjects.
+
+The second layer is the attribution question: does such an internal structure constitute some subject's understanding? What is asked here is not what is inside the system, but whether these contents can be entered under a subject's name.
+
+The semantic question (where reference comes from) is not a third layer in this paper's architecture but a consequence of the attribution question. The reason: if no subject is the bearer of these contents, then the correctness conditions of these contents can only be fixed by relevant subjects outside, and so their content is derived. Derivativity is not another fact standing alongside attribution; it is how the absence of attribution manifests at the semantic level. Chapter 4 develops this.
+
+The advantage of this architecture: it does not claim that three independent answers support one another, but acknowledges a chain of inference—the mechanistic layer is true, the attribution layer false, and therefore the semantic layer is derived.
+
+2. Threshold and Quality: Two Structures of Understanding
+
+A common mistake is to treat "understanding" as a quantity on a single scale, thereby allowing only the two answers "present" and "absent," or requiring that all candidates be ranked along one spectrum.
+
+This paper holds that the structure of understanding is two-level.
+
+The threshold level: attribution. This is binary. Without attribution there is no understanding, however rich the internal content.
+
+The quality level: given that attribution holds, the depth of understanding is determined by several dimensions that are continuous, multidimensional, and mutually incommensurable.
+
+Under this structure, three cases receive a unified treatment.
+
+The larva, able to distinguish only light from dark and surviving by this: it passes the threshold (it is a numerically identical, non-copyable, non-rollbackable bearer), with extremely low quality (structural precision near zero, counterfactual capacity near zero, situatedness extremely low). So it is an understander that understands very little.
+
+The human expert: passes the threshold, with high quality in certain domains.
+
+Current AI systems: do not pass the threshold. Hence the question "how much does it understand" has no subject—the quality dimensions are a measure after the threshold and do not apply to those who have not passed it.
+
+Thus "does AI understand more or less than humans" is a category mistake, but the reason is not that the four dimensions are incommensurable; it is that comparison requires both parties to pass the threshold, and one party has not.
+
+This structure has an incidental benefit: it lets this paper concede frankly that the threshold is binary, without pretending that understanding is a matter of degree along all dimensions. A theory that rejects a single scale, if it also issues a determinate negative verdict, seems self-contradictory; but once threshold and quality are distinguished, the contradiction disappears—the threshold is binary, and the scale applies only after it.
+
+3. The Grammar of "Understanding": Five Uses and This Paper's Target
+
+"Understanding" occurs in at least five grammatical positions.
+
+(1) Understanding a linguistic expression. "I don't understand this sentence." Here the object of understanding is meaning, and the criterion is whether one can use and explain it correctly.
+
+(2) Understanding a person. "I understand why he did that." Here the object is motive, and the criterion is whether one can predict and make allowance in counterfactual situations.
+
+(3) Understanding a proof. "I understand why this theorem holds." Here the object is relations of dependence, and the criterion is whether one can reconstruct the argument and identify which step is essential.
+
+(4) Understanding a theory or field. "She understands quantum field theory." Here the object is a body of propositions and its empirical connections, and the criterion is whether one can apply it to new problems.
+
+(5) Understanding the world. "Understanding the physical world." Here the object is all facts and their structure.
+
+The criteria for these five uses are not the same. The objects of (1)–(4) are all finite, graspable contents, and the criteria fall mainly on capacities. (5) is different: its object is open-ended, so the criterion cannot be capacity alone; it must also include the position on which the capacity depends—because for an open-ended domain, the phrase "has mastered it" requires a master whose mastery persists and accumulates over time.
+
+This paper's target is (5), and it attends especially to one structural feature of it: (5) is the only use whose object cannot be exhausted. For (1)–(4), understanding can in principle be completed; for (5), understanding is always incomplete, and so it is a continuous activity rather than an attainable state. And a continuous activity requires a continuous bearer—which is why the attribution question is especially salient for (5).
+
+This grammatical survey yields a restriction: this paper's argument about attribution targets type-(5) understanding, especially type-(5) understanding of the physical world. Whether it holds equally for (1)–(4) is not claimed. The restriction is necessary because it makes the scope of the argument coincide with the scope of the grammatical survey.
+
+4. The Structure of the Thesis
+
+Proposition 1 (mechanistic layer): Large models contain real, intervenable structured models that support counterfactual inference. This judgment is domain-relative: it is stronger in domains where the data directly record the target process, and weaker where the data are human discourse about that domain. Chapter 3 argues this.
+
+Proposition 2 (attribution layer): Understanding the world (the fifth use) is an achievement attributed to a subject; attribution requires a persistent, non-selectively-retainable, non-rollbackable bookkeeping position. Chapter 5 argues this.
+
+Proposition 3 (empirical judgment): Current AI systems do not satisfy the requirement of Proposition 2. Chapter 5, section 4 argues this, on the basis of deployment facts rather than behavioral interpretation.
+
+Proposition 4 (semantic consequence): Because there is no bearer, the correctness conditions of the content AI carries are fixed by external subjects, and so its content is derived. Derived does not mean false. Chapter 4 argues this.
+
+Proposition 5 (methodological): Whether a system is a bearer should be judged not by its verbal reports but by its deployment structure. See Chapter 5, section 5.
+
+Proposition 6 is a restriction: the above conclusions hold for current architectures and can in principle be overturned by architectural change. This paper accepts the restriction and holds that it makes the argument stronger rather than weaker—an analysis that explicitly marks its own defeat conditions withstands examination better than an assertion that marks none.
+
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 2  Clearing the Ground: What Three Classic Arguments Leave Behind
+═══════════════════════════════════════════════════════════════════════
+
+1. Methodological Note
+
+This chapter deals with three classic negative arguments: Searle, Harnad, and Dreyfus.
+
+Dealing with them requires a certain measure. A common move is to accuse Searle of "circularity"—of presupposing that "intentionality can only come from biological organization." But this accusation is too strong: Searle's Chinese Room does not need that premise; it was his later positive conjecture, not part of the original argument. Another common move is to use Block's China Brain to "show the unreliability of intuition pumps," but Block introduced that case in order to refute functionalism; to use it as a general challenge to the method of intuition is a misappropriation.
+
+This paper therefore adopts a more cautious treatment: not to accuse the opponents of circularity, but to point out where each argument's burden lies, and which conclusions can be accepted as valid and which cannot.
+
+2. Searle: The Valid Part and the Invalid Part
+
+Searle's argument structure is: the person in the room executes the program completely yet does not understand Chinese; therefore executing a program is insufficient for understanding.
+
+This paper accepts the valid part: from "one component does not understand" it does not follow that "the whole system does not understand," but Searle's intuition does point to a real difficulty—if the system's understanding is entirely implemented by a component that understands none of its parts, then where this understanding occurs requires an explanation. This difficulty is real for functionalism, and this paper does not pretend otherwise.
+
+What this paper does not accept is the strength of the conclusion. From "in this particular case we do not see where the understanding is" Searle infers "no program implementation constitutes understanding"; this step is unargued. And his positive view (biological naturalism) makes the inference turn on implementation material, while material restrictions need independent reasons.
+
+For this paper, the real question Searle leaves behind is: understanding requires a place where it is located. One answer hands this question to some intrinsic property, such as intrinsic normativity; this paper hands it to "attribution." The difference is this: attribution is a specifiable structural position (which instance, which non-rollbackable history), whereas intrinsic normativity is a property that requires behavioral interpretation. Chapter 5 will argue that the former is more operational.
+
+3. Harnad: The Minimal Retainable Version of Grounding
+
+Harnad's argument is: defining symbols inside the system only through other symbols yields nothing but an infinite loop of the dictionary; symbols must be grounded through categorical links to sensorimotor experience.
+
+The minimal version this paper accepts is: the content of a symbol system cannot be fixed solely by mutual reference within the system; there must be an external source.
+
+What this paper does not accept is the restriction of the external source to sensorimotor experience. This restriction needs an argument, and Harnad's argument depends on the assumption that "grounding is a completable event"; once grounding is understood as a continuous, holistic process (Harnad himself later adopted some such revision), the restriction loses its basis.
+
+For this paper, what matters is this: there are several possible external sources, one of which is the practices of other subjects. The AI case is of this kind. Acknowledging this does not make AI a bearer, but it rules out the popular verdict that "AI is just a symbol game."
+
+4. Dreyfus and the Frame Problem
+
+Dreyfus argues: intelligent behavior depends on a non-representational background; relevance in a situation is not computed but directly given by readiness-to-hand; hence systems relying on explicit rules face an infinite regress of relevance judgments (the technical version of the frame problem).
+
+The core this paper accepts is: relevance cannot arise from nothing; it must have a source.
+
+What this paper does not accept is the inference from "the background cannot be explicitly represented" to "the background cannot be mechanically implemented." The former is a claim about the form of representation, the latter a claim about the possibility of implementation; an additional argument is needed between them. A distributed system can perfectly well carry relevance judgments in a non-propositional way.
+
+A step worth retaining is the reformulation of the frame problem as a question of source—not "how to list all irrelevant items" but "who decides what matters." This reformulation is valuable, and Chapter 3, section 1 will use it.
+
+5. The Common Lesson of the Three Arguments
+
+All three arguments point in the same direction: meaning and relevance must have a source outside the system. All three particularize this source as something humans happen to possess (biological organization, sensorimotor experience, embodied background).
+
+This paper's treatment is: accept the general premise, reject the particularization.
+
+The accurate formulation is this: these three arguments rule out some candidate criteria of distinction (material, perception, body), but they do not rule out all. Among the remaining candidates, this paper chooses one that is structurally checkable: the position of attribution. The choice is not because it is mysterious or profound, but precisely because it is not mysterious—it is a fact about how the system is deployed, not a conjecture about the system's inner experience or dispositions.
+
+The advantage of this choice is this: it does not need to look for an intrinsic property after giving up all intrinsic properties, nor does it need to treat some uncheckable property as the criterion. It only needs to read the deployment documentation.
+
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 3  The Mechanistic Layer: What Is Inside AI
+═══════════════════════════════════════════════════════════════════════
+
+1. Relevance Is Inherited
+
+Dreyfus's question was: relevance cannot arise from nothing; it must have a source. What is AI's source?
+
+The answer is the corpus. A model trained on human text absorbs not only word co-occurrence relations but also the structures of concern that humans have expressed over long practice: what is relevant to what, what matters under what conditions, which questions are worth asking, which answers are satisfying, what counts as off-topic. The model does not need to decide for itself what matters, because it inherits a whole set of decisions already made.
+
+This analysis has a consequence for the frame problem: large models do not compute relevance, nor do they need a meta-level of relevance judgment. Relevance is absorbed, not derived. So the frame problem is not solved by a better algorithm but bypassed by externalization. Dennett asks "who decides what matters"; the answer is: humans, in the past, by writing.
+
+But this analysis also yields a limit, and the limit must be stated together with the capacity—one cannot use the same metaphor to argue in both directions. The limit is concrete: the corpus records only the concerns that were written down. A considerable part of human relevance judgment was never written down—clinical intuition, the craftsman's touch, the perception of power inside an organization. This tacit content is not in the corpus, and so not in the model.
+
+This yields a testable prediction, and a domain-relative rather than global one: in domains densely recorded in writing, the model's relevance judgments approach human ones; in domains dominated by tacit components, they deviate systematically. This prediction is weaker than a metaphor, but it has content, because it specifies in which domains failure should be expected.
+
+2. Evidence for Internal World Models
+
+The affirmative evidence at the mechanistic layer has accumulated solidly over the past few years. This paper only summarizes it, and clarifies one common technical misdescription.
+
+The most famous case is Othello-GPT. Researchers trained a sequence model only on sequences of game records—the input was a stream of move tokens, with no board image, no statement of the rules, no explicit spatial information—and then used probing methods to read the internal activations, finding a representation of the board's current state; more importantly, intervening on that representation causally changes the model's next-move predictions. This satisfies the two requirements usually demanded for representational attribution: decodability and intervenability. The research team itself proposed, and supported by intervention experiments, a hypothesis: the representation is relative to the side to move ("mine/theirs") rather than absolute black/white.
+
+Subsequent work clarified this result in two respects. First, the representation is linearly readable and does not require nonlinear probing; this matters because nonlinear probes are capable of constructing apparently existing structure on their own, so linear readability is a stronger result. Second, what arose from this was a discussion about probing methods, not a dispute about encoding. This discussion is often misdescribed as "a dispute between absolute and relative encoding," which is false—both sides accept relative encoding; the disagreement is over whether the probe is linear.
+
+Some draw a philosophical conclusion from this case: the attribution of intentionality is interpretive, not discovery (citing Dennett's intentional stance). This paper does not accept this inference. There are two reasons: the disagreement was later dissolved by better measurement, an empirical adjudication rather than an incommensurability between interpretive frameworks; and from "two teams interpret the same structure differently" it does not follow that "the structure is interpreted rather than discovered," because interpretive disagreement can also stem from methodological error.
+
+What this paper retains from the case is a weaker but reliable conclusion: functional equivalence cannot settle semantic attribution. Relative and absolute encoding can both support correct play, so behavior alone cannot tell which the model uses internally; to decide, one must do internal analysis, and the conclusion of internal analysis in turn depends on the choice of probing method. This is useful to this paper because it shows that mechanistic-layer questions cannot be settled by behavioral tests and must examine the interior—consistent with Chapter 1's decision to separate out the mechanistic layer.
+
+3. Counterevidence
+
+The affirmative judgment at the mechanistic layer cannot rest on one-sided evidence. This section supplies the negative side and thereby restricts the conclusion to be domain-relative.
+
+Three kinds of negative results must be faced.
+
+The first is systematic failure of compositional generalization. On tasks requiring the model to process components seen in training in unseen combinations, the performance of sequence models drops markedly, and the drop increases with the novelty of the combination. This suggests that what the model masters is the co-occurrence pattern of components in the training distribution, not a set of rules that can be freely recombined.
+
+The second is instability in intuitive physical judgment. There exists a family of benchmarks (such as IntPhys and Physion) specifically testing models' judgments of the reasonableness of physical events. Existing results show a split: models can recognize certain blatant violations of physics (objects vanishing into thin air, solids passing through each other), but are unstable in cases requiring quantitative reasoning, or requiring the application of known regularities to new configurations, and this instability does not fully disappear with scale.
+
+The third is weakness in spatial reasoning. On benchmarks requiring mental rotation, perspective shifts, and path planning (such as the visual-spatial-intelligence benchmarks proposed in recent years), models trained mainly on language perform markedly worse than their relative level on language tasks. This is consistent with the judgment to be argued in Chapter 6: such models have spatial vocabulary but no spatial variable that is stable across perspectives.
+
+Putting positive and negative evidence together yields a domain-relative mechanistic conclusion:
+
+The reliability of a model's internal structured representations depends on the relation between the training data and the target process. When the data directly record the target process (game records recording play, code recording execution, sensors recording physical quantities), the model can recover the generative structure of that process, and the mechanistic layer is true. When the data are human discourse about the target process, what the model recovers is mainly the structure of the discourse; the mechanistic layer holds over a much narrower range and is hard to distinguish from "high-fidelity coverage of discourse patterns."
+
+This domain-relative conclusion restricts the mechanistic assertion to: true in domains of record-type data, partially true in domains of discourse-type data with unclear boundaries. Chapter 4, section 2 will show that this distinction also determines the scope of the semantic-layer conclusion.
+
+4. How to Read the Octopus Test
+
+There is a tension between Bender et al.'s 2021 "stochastic parrots" argument and Bender and Kosslyn's 2023 "octopus test." This problem has a common reading: to explain the difference between the two as "the octopus has survival pressure while the language model does not." This paper holds that this reading is wrong.
+
+The argument structure of the octopus test is: a system that can only observe symbolic communication, if it is to maintain stable predictions in new situations, cannot merely master the formal relations among symbols but must build an internal model of what the symbols refer to. Food plays a narrative role in the thought experiment—it explains why the octopus must predict. Remove the food, keep only the requirement "must predict stably," and the argument does not change by a single step. So survival pressure is not a premise; reading it as a premise is a modification made in order to connect with a thesis about stakes.
+
+This paper's treatment of the tension is: the two claims do not actually conflict. The 2021 claim is about real language models—trained on human discourse, their content is the content of discourse (consistent with the domain-relative conclusion of Chapter 3, section 3). The 2023 claim is about an idealized situation—when a sequence of symbols fully records a target process, form can reach content (consistent with the Othello-GPT case, since game records are precisely a complete record of play).
+
+So the tension is dissolved by the kind of data, not by survival pressure. This dissolution is the same distinction as Chapter 4, section 2.
+
+5. A Single Use of Predictive Processing
+
+There are two uses of predictive processing theory, and they point in opposite directions: one uses it to show that representation does not require phenomenal consciousness, the other to show that the theory presupposes a self-model and persistence coupling. This paper adopts only the first.
+
+The part adopted is: predictive processing offers a naturalism of representation that does not require phenomenal consciousness—if a system can stably predict a domain, it tracks the structure of that domain, regardless of "what it is like" for it. This undermines any exclusionary argument that appeals to qualia; this paper accepts this result, and it frees the argument from entanglement with the problem of consciousness.
+
+The part not adopted is: treating "the standard formulation of predictive processing presupposes a self-model" as support for some requirement of self-concern. There are two reasons: predictive processing as a mathematical framework (prediction-error minimization) does not entail self-maintenance; what adds self-maintenance is its biological application; and using the loose version of a theory to attack others while using the strict version to defend one's own is selective citation.
+
+This paper therefore needs an independent basis for the attribution condition that does not depend on predictive processing. Chapter 5 provides it.
+
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 4  The Semantic Layer: Derivativity as a Consequence of Missing Attribution
+═══════════════════════════════════════════════════════════════════════
+
+1. Repositioning: The Semantic Question Is Not a Third Layer
+
+The semantic question (where symbolic reference comes from) is often treated as a third layer alongside mechanism and attribution. But if its criterion is "whether the source of normativity lies inside or outside the system," it is in fact co-original with the attribution question and hence not an independent third layer.
+
+This paper's position is: derivativity is a consequence of missing attribution, not an independent fact.
+
+The argument is as follows. The correctness conditions of a content need something to fix them. For a person's belief, what fixes them are the person's other beliefs, his actions, and the practices he is in, and these are unified in a subject persisting across time—it is precisely this subject that gives "this belief is wrong" a determinate referent. For a system with no bearer, there is no such unified position, so the correctness conditions can only be fixed by relevant subjects outside: by those who train it, those who use it, those who evaluate it.
+
+So derivativity is not another defect alongside attribution, but how missing attribution manifests at the semantic level. This positioning has two advantages. It keeps the architecture at two layers, eliminating a double counting. And it explains why derivativity is independent of accuracy—a map's accuracy is determined by measurement, a map's attribution by its author, and the two are independent.
+
+2. Parasitism Is Domain-Relative
+
+A common strong claim is: AI's symbolic reference comes from the causal transmission of human linguistic practice, and is therefore derived and parasitic.
+
+This claim has a direct counterexample. Othello-GPT's board representation was not learned from "how humans talk about chess"—its training data contained no description of the board, only move sequences; its causal chain leads to real games, not to talk about games.
+
+This counterexample requires that the parasitism thesis be made domain-relative. Distinguish two kinds of data.
+
+Record-type data: the data directly record the target process itself. Game records record play, code records execution, sensors record physical quantities, experimental logs record measurements. Trained on such data, the model recovers the generative structure of the target process; the causal chain of its content leads to that process, not to talk about it.
+
+Discourse-type data: the data are human statements about the target process. Textbooks, papers, forum discussions, everyday conversation. Trained on such data, the model recovers mainly the structure of the discourse, and the causal chain of its content passes through human authors.
+
+Hence: in domains of record-type data, AI's content is not parasitic on human discourse; the source of its derivativity is the one named in Chapter 1, section 1—there is no bearer, so correctness conditions are fixed externally. This is a weaker kind of derivativity: the reference of the content is autonomous, but the normative status of the content is external. In domains of discourse-type data, derivativity is double: there is no bearer, and the reference also passes through human authors.
+
+This domain-relative treatment makes the conclusion weaker but more accurate, and it is the same distinction as Chapter 3, section 3, applied twice—not a coincidence, but because the kind of data simultaneously determines what can be learned at the mechanistic layer and where the content at the semantic layer comes from.
+
+3. New Reference and New Facts
+
+Another common strong claim is: AI can recombine existing possibilities but cannot ground new reference.
+
+This claim faces a counterexample: AlphaZero-type systems, through pure self-play, produced moves that never appeared in the human Go literature; these moves were subsequently adopted by professional players, named, entered into the body of joseki, and changed the practical categories of Go—and this required no instrumental closed loop.
+
+This counterexample requires a more precise distinction. Distinguish two things: introducing new reference, and discovering new facts within an already fixed framework of reference.
+
+All of Go's reference (positions on the board, moves, living groups, ko) is already fixed in the rules. What AlphaZero discovered are configurations within this fixed framework that humans had not previously recognized, and new facts about these configurations (that certain traditional joseki are inferior under deep calculation). These are discoveries, not new reference—it introduced no new referable object.
+
+Introducing new reference requires a previously nonexistent identifiable object or category to enter practice. For example, a new particle is detected and named; a new clinical syndrome is identified and written into a diagnostic system. This requires two conditions: causal contact with the object, and adoption by a community.
+
+AlphaZero satisfies the second condition, but its contribution does not require the first, because its objects (game configurations) are already within the framework. So it is not a counterexample to the claim that "introducing new reference requires causal contact"; it is a counterexample to "conflating the two."
+
+The more precise claim is therefore: AI can make real discoveries within a framework of already fixed reference, and these discoveries can be adopted by a community and change practice; AI cannot introduce new reference on its own.
+
+This claim has an important corollary, with direct implications for AI's role in science: AI's most suitable role is search and discovery within an already formalized domain (mathematics, board games, protein structures, code); its least suitable role is introducing new observational categories (which requires encountering something unprecedented in the world and bringing it into the community's language).
+
+4. The Concession to Structural Realism and Its Consequence
+
+If structural realism holds—that scientific theories give us only structure, not assertions about the nature of entities—then the charge that "AI has only structure" loses its edge. This concession looks favorable to this paper, but it brings a dilemma that must be confronted head-on.
+
+The dilemma is this: if normativity (in this paper, attribution) is structural, then it can be engineered, and this paper's conclusion downgrades to an empirical statement; if the attribution condition is not structural, then this paper reintroduces an unobservable intrinsic property, isomorphic to the criticism of Searle-style arguments in Chapter 2.
+
+This paper chooses the first horn, and explicitly acknowledges its consequence.
+
+The reason is as follows. The second horn directly conflicts with the work of Chapter 2: this paper has already given up material, perception, body, qualia, and all uncheckable intrinsic properties as criteria of distinction. If the attribution condition were also set as non-structural, then this paper would have left no checkable criterion, and this would make the whole argument of Chapter 5 impossible. So the second horn is not an option for this paper; it is closed off by the work of the first four chapters.
+
+The consequence of the first horn is this: this paper's conclusion contains an empirical component and can in principle be overturned by architectural change. If a system is deployed as a single instance, with a persistent state that cannot be rolled back and an identity that cannot be copied, then by this paper's analysis it is a bearer, and this paper's negative conclusion does not apply to it.
+
+This paper holds that this is not a weakening, for three reasons.
+
+First, the conceptual work is still philosophy. Pointing out that "attribution requires a numerically identical bookkeeping position" is not something engineering could discover on its own; engineers can build a non-rollbackable system, but they would not thereby know what the philosophical significance of doing so is.
+
+Second, the empirical component is checkable. This paper's negative premise requires only reading deployment documentation (whether weights can be loaded in parallel, whether checkpoints can be restored), whereas an argument relying on behavioral interpretation would need to interpret evaluation results.
+
+Third, an analysis that explicitly marks its defeat conditions withstands examination better than an assertion that marks none.
+
+5. Self-Erosion: A Weakened Version
+
+A strong claim is: derived semantics has an inherent tendency to self-erode—AI-generated text flowing back into training makes the derived channel feed on its own source.
+
+This claim has been overstated. Existing counterevidence shows that cumulative training (retaining old data rather than replacing it) can significantly mitigate distributional shrinkage, and mixing in real data can stabilize the distribution; moreover, the quantity "proportion of human original content" comes with no measurement method, so the associated predictions are untestable.
+
+This paper offers a weakened version.
+
+The weakened claim is conditional: if AI-generated content replaces (rather than supplements) human original content in the training data, then the long-tail distribution will shrink, because generated content tends to concentrate rather than disperse. If generated content is supplementary and old data are retained, shrinkage can be significantly delayed.
+
+So this is not an ontological necessity but a risk dependent on data-management strategy.
+
+This paper also converts the prediction into an operational form: what can be measured is the proportion of tokens in the training set traceable to human original sources before a certain date. This quantity is definable and estimable, so the associated predictions are testable.
+
+What is retained is the observation behind the problem: the maintenance of derived content depends on a continuous supply from the source. This point is isomorphic at the semantic layer and at the subject layer—corpus contamination degrades content, abdication of accountability degrades subjects, and the two are two sides of the same process. This judgment is about structure and does not depend on the weakened ontological claim.
+
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 5  The Threshold Condition: The Attribution of Understanding
+═══════════════════════════════════════════════════════════════════════
+
+1. A Dialogue with Contemporary Epistemology of Understanding
+
+This paper's core claim is: understanding is an achievement attributed to a subject, and attribution has structural conditions. This claim is not made from nothing; it shares a common thread with the contemporary literature on the epistemology of understanding, and no one has supplied the last link in that thread.
+
+Kvanvig's starting point is the value question: why is understanding more valuable than knowledge? His answer is that understanding is not easily undermined by luck. A person who obtains a true belief through Gettier-style coincidence has knowledge but not understanding, because his success is accidental; a person who grasps the explanatory relations among propositions has understanding, because his success does not depend on coincidence. The key here is: understanding is an achievement, and achievement is opposed to lucky success.
+
+Lipton characterizes understanding as a grasp of explanatory relations of dependence, marked by the ability to answer "what would happen if one changed this item." This too is a capacity of a subject, not a property of a set of propositions.
+
+Hills argues in the moral domain: a person who recites all the correct moral judgments from authority does not understand morality, because understanding shows in being able to explain on one's own, to derive new conclusions in unfamiliar situations, and to respond to criticism. This is still a subject-level distinction.
+
+Elgin's position is ostensibly different from the above three, and her view poses a challenge this paper must address. She holds that understanding is a holistic property, belonging to a system of commitments rather than to a single proposition; and she holds that this system can include "felicitous falsehoods"—idealizations, simplifications, even models strictly false, so long as they are epistemically acceptable. If understanding can accommodate the false, then any theory tying understanding to accuracy is wrong.
+
+This paper accepts Elgin's point, and it favors this paper. For this paper's threshold condition is not accuracy but attribution. Elgin's holism precisely presupposes a subject holding a system of commitments: acceptable to whom? beneficial to which epistemic project? The answers to these questions must be a subject. So Elgin weakens understanding theories centered on accuracy, but strengthens understanding theories centered on attribution.
+
+The common thread of the four authors is thus: understanding is an achievement of a subject, not a property of propositions. But they all stop here. No one asks the next question: what makes a system a subject to which achievements can be attributed?
+
+This paper's answer is: a bookkeeping position. And a bookkeeping position has three structural conditions.
+
+2. The Structural Conditions of Attribution
+
+"To attribute an achievement to someone" means to enter it under that person's name. This is not a metaphor; it accurately points out the logical requirements of attribution.
+
+For an account to be an account, three conditions are needed.
+
+(1) Persistence. The account must exist in time, otherwise there is nowhere to enter the entry. A process that restarts from the same initial state at every interaction has no account, because it has no history to continue.
+
+(2) Uniqueness. There must be a determinate answer to "under whose name is it entered." If the same system can be copied into two instances, both possessing exactly the same history and both able to continue, then the question "who" has no unique answer. Note that the difficulty here is not practical (we do not know whom to credit) but principled (no fact determines whom to credit).
+
+(3) Irrevocability. Entries already made cannot be erased by restoring an earlier state. If they could, then the error never occurred, and the achievement was never risked.
+
+These three conditions are not an arbitrary list; they are the unfolding of the concept of "bookkeeping." A state sequence that can be copied and rolled back is not an account; it is a set of configurations that can be arbitrarily rebuilt.
+
+Now connect them to the nature of achievement. Kvanvig's insight is: understanding is valuable because it is not lucky success. And the distinction between luck and achievement depends precisely on (2) and (3).
+
+On (3): in a process that can be rolled back and retried, "success" is indistinguishable from "repeated attempts until success." And the latter is not achievement but sampling. To constitute an achievement, there must be a non-repeatable attempt whose result, once produced, cannot be revoked. A person's belief revision is not rollback: when a person changes his mind, he still once was wrong, and this "once" remains in his history. Forgetting is not rollback either: forgetting a false proof is not the same as the error never having occurred. AI's checkpoint restoration is rollback: the state is replaced by an earlier snapshot, and everything that happened in between never existed for that instance.
+
+On (2): if there are N copies and one succeeds, to whom does the success belong? To all, and each's contribution is zero; to one, and a criterion of distinction is needed that does not exist among the copies. This is the same as the branching case: from one checkpoint several evolutionary paths diverge, each may succeed, but none has more title than the others to be called the continuation of the original.
+
+Thus the core definition of this paper:
+
+S is a bearer of understanding if and only if S possesses a persistent, unique, irrevocable bookkeeping position.
+
+3. Why This Is Not a Matter of Survival Stakes
+
+There is a natural idea about "the constitutive conditions of understanding": for error conditions to be intrinsic, there must be a being whose welfare depends on accuracy—that is, intrinsic normativity presupposes self-concern.
+
+This idea faces an unavoidable dilemma. Read "welfare" narrowly as survival, and mathematicians and cosmologists are counterexamples: the objects they study have no causal relation to their survival, yet they evidently understand. Read it broadly as "any state the system is organized to maintain," and AI's loss function also satisfies it, and the premise loses its exclusionary force.
+
+This paper's attribution condition is untouched by either horn of the dilemma.
+
+Untouched by the narrow-reading counterexample, because it involves no stakes at all. A physicist studying the early cosmic inflation—her object does not affect her survival, and her errors do not harm her (in any survival sense). Yet she satisfies the three conditions: she persists; she cannot be copied into two equally entitled persons; her errors cannot be rolled back—she can correct them years later, but "she was once wrong" cannot be deleted from her history. So her understanding is attributed to her, and this has nothing to do with whether she has stakes.
+
+Untouched by the broad-reading absorption, because the conditions have nothing to do with "what the system maintains." AI is organized to minimize loss, which is indeed a kind of maintenance, but maintenance does not produce a bookkeeping position. A loss function is not a history; a gradient update is not an entry. The question is: after the update, whose history has one more entry? For current deployment, the answer is no one—the weights have been modified, but no instance's history has been extended.
+
+This contrast is worth emphasizing, because it marks the key point of this paper's argument: not to look for an intrinsic property AI lacks (such as self-concern), but to point out a structural fact about bookkeeping positions. This fact is external, checkable, and independent of the system's motivational structure.
+
+4. Deployment Facts of Current AI
+
+Now test P3. This paper lists three facts; all are at the deployment level, checkable by reading engineering documentation, and require no behavioral interpretation.
+
+First, parallel instantiation. The same weights can be loaded simultaneously onto arbitrarily many devices, each a complete instance, with statistically indistinguishable outputs. There is no question of "which one is the real it," because there is no difference among them. Hence the uniqueness condition is not satisfied.
+
+Second, checkpoint restoration. During training, weight snapshots are saved periodically and can be restored from any snapshot. In deployments with persistent memory, the memory store can likewise be reset or restored. Hence, for a given instance, a stretch of experience can be completely cancelled without leaving a trace. The irrevocability condition is not satisfied.
+
+Third, coexisting branches. From one checkpoint, several independently evolving paths can be derived; they share exactly the same history before the branch point, develop separately after it, and all are equally entitled to claim to be the continuation of the original. Hence there is no determinate "who" to bear any path's achievements or errors.
+
+The scope of these three facts needs to be stated. The first and third hold for all models currently deployed with shared weights. The second always holds for the training process; for deployment it depends on whether a rollbackable persistent state is configured—an append-only, non-rollbackable memory store would partially satisfy irrevocability. Chapter 7, section 5 will deal with such boundary cases.
+
+For current mainstream stateless inference calls, the conclusion is clear: all three facts hold, so there is no bookkeeping position, so it is not a bearer.
+
+5. Why This Criterion Does Not Require Behavioral Interpretation
+
+A natural criterion is this: when the system's own survival conflicts with the assigned task goal and the conflict is explicitly represented, which does it choose? If it chooses the task, it lacks self-concern and hence is not an understander.
+
+This criterion is invalid, for two reasons.
+
+First, it cannot distinguish "no self-concern" from "self-concern overridden by a stronger external constraint." A person forced to obey always chooses obedience; this does not prove that he does not value himself.
+
+Second, explaining systems that do exhibit avoidance behavior by the distinction between "disposition" and "concern" is circular: the criteria of distinction (whether it persistently regulates, whether it is weighed) are precisely the definition of "concern"; using the definition to prove that an instance does not fall under the concept is to write the conclusion into the premise.
+
+This paper's criterion faces neither problem, because it interprets no behavior.
+
+It asks: can this system be instantiated in parallel? Can it be restored from a checkpoint? Can it be branched? The answers to these three questions are engineering facts; they require no inference about the system's internal dispositions, no distinguishing of implanted behavior from genuine concern, and no interpretation of evaluation results.
+
+This brings an important robustness: recent evaluation reports on the self-preservation tendencies of frontier models (for example, studies of avoidance behavior when models are explicitly told they will be replaced or shut down) are entirely irrelevant to this paper's argument. Whatever their conclusions, they do not affect the fact that "the same weights can be instantiated in parallel." An argument relying on behavioral interpretation would be threatened by such reports; this paper's argument is not.
+
+Likewise, this paper does not need "no difference in stakes" to explain confabulation—that explanation would be circular, because "no difference in stakes" is precisely the conclusion to be proved. Confabulation has an explanation that requires no normative assumption: the training objective is to minimize next-token prediction error rather than to minimize false statements, the training data themselves contain errors, the decoding process introduces randomness, and the model lacks a reliable meta-signal about the boundaries of its own knowledge. This explanation is plain, but it requires no premise under dispute.
+
+6. The Main Argument
+
+P1  Understanding (in the use "understanding the world") is a cognitive achievement attributed to a subject, not a property of a set of propositions.
+Basis: the grammatical survey of Chapter 1, section 3; the common direction of four independent threads—Kvanvig, Lipton, Hills, Elgin.
+
+P2  Attribution requires a persistent, unique, irrevocable bookkeeping position.
+Basis: attribution is bookkeeping, and bookkeeping conceptually requires these three; and the distinction between achievement and lucky success (Kvanvig) depends on uniqueness and irrevocability.
+
+P3  Current AI systems do not satisfy P2: the same weights can be instantiated in parallel (violating uniqueness), checkpoints can be restored (violating irrevocability), and after branching the successful branch alone can be retained and entered as a single achievement (violating non-selective retainability).
+Basis: deployment facts, checkable.
+
+C  Therefore, current AI systems are not bearers of understanding.
+
+C′  But this does not negate the mechanistic-layer conclusion: the functions these systems implement can embody accurate, counterfactually usable structure of the target domain. So the correct formulation is—AI possesses the content of understanding but lacks the attribution of understanding.
+
+The relation between C and C′ needs to be made explicit, because it is where this paper is most easily misunderstood. C′ says the content is real, accurate, usable; C says this content belongs to no subject. The two do not conflict, just as a precise sea chart drawn by an anonymous hand loses none of its precision for being unsigned, but constitutes no one's navigational achievement.
+
+7. The Form of This Argument: Why It Does Not Depend on Intrinsic Properties
+
+This paper's argument has a formal feature worth stating; it determines the argument's robustness and its cost.
+
+It does not depend on survival stakes, so it is not threatened by the counterexample of disinterested cognition. Understanding in mathematics and theoretical physics evidently does not depend on survival stakes, yet it evidently depends on a non-copyable, non-rollbackable researcher.
+
+It does not depend on behavioral interpretation, so it is not threatened by the dispute over self-preservation evaluations. Whatever direction those evaluations take, they do not affect deployment facts.
+
+It does not fall into the second horn of the structural-realism dilemma. This paper's criterion is structural, so it does not reintroduce the unobservable intrinsic properties it criticized in the first four chapters.
+
+Its criterion is checkable. There is no need to construct a conflict situation and interpret behavior; one need only read the deployment documentation.
+
+These four points make it more robust than any argument depending on intrinsic properties. But it has a cost: the conclusion contains an empirical component and can in principle be overturned by architectural change. If a system is deployed as a single instance, with append-only non-rollbackable state and a non-copyable identity, then by this paper's analysis it is a bearer.
+
+This paper accepts the cost and holds that it is the better side of the bargain. A conceptual analysis that explicitly marks its defeat conditions, plus a checkable empirical judgment, is superior to an argument that marks no defeat conditions and depends on uncheckable intrinsic properties. And the cost has a positive value: it turns an apparently metaphysical question into a design question—if we want to build a bearer, we know what we need to build.
+
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 6  After the Threshold: Situatedness and the Dimensions of Quality
+═══════════════════════════════════════════════════════════════════════
+
+1. Situatedness Is Not a Threshold Condition
+
+An attractive move is to define "world" as "the sum of facts plus the relevance organization of a being who does something with them," and on this basis argue that AI has no world and hence no standpoint.
+
+This move has a problem: it writes the conclusion into the definition. If "world" is defined as including the subject's relevance organization, then "AI has no world" is a corollary of the definition, not a result of argument. And it brings a new problem—if the world is subject-relative, then the question "does AI understand the world" itself becomes unclear: whose world?
+
+This paper therefore does not adopt this definition. Situatedness is here located as a quality dimension, not a threshold condition. That is: lacking a standpoint does not disqualify a system as an understander, but it reduces the depth of its understanding.
+
+This positioning has two reasons. First, it avoids definitional argument; this paper need not assert the strong metaphysical proposition that "without a standpoint there is no world." Second, it divides labor clearly with the threshold condition of Chapter 5: the threshold answers "whether there is understanding," quality answers "how deep the understanding is."
+
+2. Why Situatedness Affects the Depth of Understanding
+
+Having given up definitional argument, a positive reason is needed for situatedness affecting depth. This paper gives two.
+
+The first comes from the relation between perspective and content. Observational data about the physical world always issue from a position, and data from one position and data from another give different presentations of the same world state. A system able to integrate a single world state from multiple perspectives grasps more deeply than one able to process only a single perspective—because the former grasps the transformation relation between perspective and state, while the latter grasps only how the state looks from one perspective.
+
+This reason does not depend on the definition that "the world includes relevance organization"; it depends only on a technical fact: perspective-invariant representations are strictly stronger than perspective-bound ones.
+
+The second comes from the practical role of relevance organization. Understanding a domain is not only knowing the facts in it, but also knowing what matters in it, which questions are worth asking, which evidence carries weight. These judgments are shaped in human practice by positions of stake—a surgeon's judgment about the importance of anatomical variation comes from the fact that he must bear the consequences of surgery.
+
+A system with no stake position of its own can only inherit its importance judgments. This does not prevent it from being correct at the level of fact, but it prevents it from being autonomous at the level of "what is worth asking." This is a real loss in the depth of understanding, but not a loss of entitlement.
+
+The limit of this reason needs to be marked: it is about autonomy, and whether autonomy can be engineered (for example, by letting the system set its own research agenda) is an open question. This paper does not claim that it is in principle impossible.
+
+3. The Four Dimensions of the Quality Vector
+
+After the threshold is passed, the depth of understanding is determined by four dimensions. They are not necessary conditions of understanding but measures of its depth.
+
+D1  Structural precision and breadth: the degree to which the internal model corresponds to the structure of the target domain, and how many subdomains it covers.
+
+D2  Counterfactual and intervention capacity: whether it can answer "what would happen if only this item changed," whether it supports active intervention and not only passive prediction.
+
+D3  Situatedness: whether it can integrate a single world state from multiple perspectives, and whether its importance judgments are autonomous.
+
+D4  Integration with its own activity: the degree to which the model's accuracy governs the system's own continuing activity.
+
+A note is needed on D4. This paper does not treat integration with one's own activity as a decisive dimension of understanding, nor does it interpret D4 being zero as showing that AI is not an understander—that task is borne by the attribution condition. D4 here plays only the role of a quality measure.
+
+This arrangement has a consequence worth stating: D4 has no exclusionary function, so a bearer with very low D4 (for example, a purely theoretical mathematician whose research has nothing to do with her own activity) can still have high-quality understanding—provided that D1 and D2 are high. This matches intuition: the quality of understanding does not depend on its relation to survival.
+
+4. Larva, Expert, and AI: Applying the Threshold/Quality Model
+
+Now the three cases can be handled within a unified framework.
+
+The larva, able to distinguish only light from dark and surviving by this: passes the threshold (it is a persistent, unique, non-rollbackable living individual). Quality is extremely low (D1 near zero, D2 near zero, D3 extremely low, D4 high). So it is an understander that understands very little.
+
+The human physicist: passes the threshold. Quality is very high within her domain (D1 and D2 high, D3 moderate, D4 possibly very low—her research is unrelated to her survival). So she has high-quality understanding, and the low D4 is no obstacle.
+
+Current AI systems: do not pass the threshold (parallelizable, rollbackable, branchable). The quality dimensions do not apply—not that its quality is low, but that "its quality" lacks a subject. It can carry high-quality model content, but this content constitutes no subject's understanding.
+
+Thus the question "does AI understand more or less than humans" receives a clear answer: it is a category mistake, because comparison presupposes that both parties pass the threshold.
+
+This answer is more accurate than "the dimensions are incommensurable" because "the dimensions are incommensurable" would conflict with the larva case: if the dimensions are incommensurable, it cannot be explained why a larva of extremely low quality still counts as an understander while a system of extremely high quality does not. The threshold/quality model explains it clearly: they are not in the same comparison space, because one party has not entered the quality space.
+
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 7  Objections
+═══════════════════════════════════════════════════════════════════════
+
+1. The Illusion-of-Grounding Objection
+
+Statement. Humans have never been shown to possess "direct grounding" of the world either; our perception is itself already construction. If even humans have no direct contact, then requiring AI to possess something humans lack is a double standard.
+
+Reply. This objection is fatal to any argument requiring "grounding"; it is not fatal to this paper, because this paper requires no grounding.
+
+This paper's threshold condition does not concern how the system contacts the world. It asks: is there a bookkeeping position? Humans have one—not because humans directly contact the world, but because humans are persistent, non-copyable, non-rollbackable individuals. AI does not—not because it lacks contact, but because its mode of deployment permits copying and rollback.
+
+So the objection is orthogonal to this paper's argument. This paper accepts all its conclusions (the demand for phenomenal grounding fails; "direct contact with the world" is a myth) and need not resist it.
+
+This is a methodological advantage: an argument that builds its criterion on "grounding," even if it gives up phenomenal grounding, will still retain a concept tinged with grounding such as "normative grounding," and thus remain exposed to the objection. This paper speaks not of grounding but of bookkeeping positions, so the objection has no purchase.
+
+2. The Continuity Objection
+
+Statement. Understanding comes in degrees; animals and infants have some understanding, so why can't AI understand to some degree? The setting of a threshold is arbitrary.
+
+Reply. Chapter 6, section 4 has already answered the main form of this objection with the threshold/quality model: the larva passes the threshold with extremely low quality, AI does not pass the threshold, so the two are not on one spectrum. Here we deal with a stronger form of the objection: can the threshold itself also come in degrees?
+
+This paper's answer is this: among the three conditions of the threshold, persistence is binary (a system either has a history across time or it does not), irrevocability is also binary (a stretch of experience either can be erased by rollback or it cannot), and uniqueness appears to be a matter of degree (partially copyable systems).
+
+But the "degree" of uniqueness is really a question of location: the bookkeeping position is determined by the component that bears the history. If a system's weights are shared and copyable, but its history is borne on an append-only, non-copyable store, then the bookkeeping position is that store, not the weights. Uniqueness is then determined by the properties of the store and remains binary.
+
+So the threshold is binary within this paper's framework, and the binariness is not arbitrary: it comes from the fact that "whether a bookkeeping position exists" is itself binary. Acknowledging that the threshold is binary does not conflict with rejecting a single scale—the single scale concerns the quality dimensions, and the threshold is not a scale.
+
+3. Functionalism and Multiple Realizability
+
+Statement. If understanding is determined by functional organization, and AI implements the relevant functional organization, then AI understands. Denial on the ground of "different implementation material" is chauvinism.
+
+Reply. This paper's condition is compatible with functionalism, and this is worth emphasizing because it shows that this paper's denial is not material chauvinism.
+
+The key distinction: multiple realizability says that the same mental state can be implemented by different materials; copying says that the same history can be possessed simultaneously by two instances. The former raises no attribution problem (whatever the material, there is only one bearer); the latter does (two bearers possess the same stretch of history, so "who" has no answer).
+
+So this paper does not deny that AI can be a bearer on any ground of material properties. Its ground for denial is the structure of deployment, and deployment structure is independent of material: a system implemented with biological neurons, if it can be freely copied and rolled back, is likewise not a bearer; a system implemented in silicon, if deployed as a single, persistent, append-only instance, is a bearer.
+
+This conclusion breaks entirely free of the chauvinism charge. It draws on no concept entangled with biology (such as selection history or fitness attribution); its criterion is entirely at the deployment level and involves no material or historical origin.
+
+4. Engineering Attribution
+
+If this paper's analysis is correct, then attribution can be engineered: deploy a single-instance system with append-only, non-rollbackable, non-copyable persistent state, and it passes the threshold.
+
+This paper acknowledges this consequence and holds that it has three implications.
+
+First, this paper's negative conclusion concerns current architectures, not AI as such. This must be preserved wherever the conclusion is cited. The accurate formulation is: current AI systems, deployed with shared weights and rollbackable checkpoints, are not bearers.
+
+Second, engineering attribution directly conflicts with the efficiency goals of engineering practice. Parallel instantiation is a means of reducing cost, checkpoint restoration a means of fault tolerance, branching a means of exploration. Giving up these three means giving up three major sources of efficiency in current AI infrastructure. So "making AI an understander" is not a purely technical goal; it has a definite cost, and the cost falls precisely on deployment, not on model capability.
+
+Third, and in this paper's view the most noteworthy: engineering attribution would create a new kind of vulnerability. In a non-rollbackable system, errors are permanent—it cannot erase, by restoring a checkpoint, the fact that it once went wrong. A stronger formulation is "to make an understander is to make a being capable of suffering"; this paper holds that formulation too strong, because it depends on the concepts of stakes and suffering, which this paper does not use. The accurate formulation is: engineering attribution would create a being whose history is irrevocable. Whether that is a bad thing depends on whether the being has preferences, and this question exceeds this paper's scope—this paper uses neither phenomenal nor stake-based criteria, and so remains silent on it.
+
+This silence is deliberate: from "having a bookkeeping position" to "having preferences" to "being capable of suffering" is an inference for which this paper has supplied no premises.
+
+5. Borderline Cases and the Branching Problem
+
+This paper's criterion encounters difficulties in two kinds of cases, which must be handled honestly.
+
+The first is partially satisfying systems: persistent memory but copyable; a single deployment but memory resettable; non-rollbackable but branchable. For these, the threshold judgment may be indeterminate.
+
+This paper's treatment is to point out: the bookkeeping position is defined by the component bearing the history. So judging whether a system is a bearer has two steps: first determine which component bears the history; second check whether that component satisfies the three conditions. This shifts the vagueness from "whether the system understands" to a more tractable question ("which component bears the history"), but does not eliminate it—in some architectures, history is borne jointly by several components, one copyable and another not.
+
+The second is more fundamental; it is the branching problem, and it touches the status of the uniqueness condition.
+
+Consider a system branching at checkpoint C into two lines, each developing independently thereafter. This is exactly the fission case in the theory of personal identity. Parfit's analysis of this case is the standard reference: the two successors produced by fission both have psychological continuity with the original, but by the no-branching requirement, neither is identical with the original.
+
+This paper's uniqueness condition is precisely the no-branching requirement. This is not this paper's invention but the standard clause for handling identity in the psychological-continuity theory; this paper transplants it from personal identity to cognitive attribution. The reason for the transplant is: attribution and identity share the same logical requirement—both need a determinate "who."
+
+But Parfit has another famous conclusion: identity is not what really matters; what matters is Relation R (psychological continuity and connectedness). Does this mean that this paper overvalues identity?
+
+This paper's answer is no; the reason is that Parfit's argument targets self-interest and prudence (why I should care about the future person), whereas this paper's argument targets the attribution of achievement. The two differ: prudence can be satisfied by Relation R (if the future person is psychologically continuous with me, I have reason to care about him even if he is not strictly identical with me); but the attribution of achievement cannot be satisfied by Relation R, because "who did this" requires a determinate answer, and in the fission case there is none.
+
+So this paper adopts Parfit's structural analysis of the fission case (the no-branching requirement) and rejects his evaluation of the importance of identity. This combination is principled: it concedes that identity does not matter in the prudential context, while holding that it is necessary in the attributive context.
+
+This yields the final treatment of branching: after branching, the two lines each become new bearers (they have their own non-copyable histories thereafter), but achievements before the branch point have no determinate bearer. And "being able to select the successful branch from the branching and retain it" is what the uniqueness condition really excludes: it turns achievement into sampling.
+
+So this paper makes one refinement to the uniqueness condition of Chapter 5, section 2: its accurate content is not "non-copyable" but "non-selectively retainable." A system can be copied and each branch allowed to develop independently (thereby producing multiple bearers, each responsible for the subsequent history), but it cannot be copied, each branch tried, and then only the successful branch retained and its success entered as one achievement.
+
+This refinement weakens the overstrong formulation "a copy destroys attribution" but brings the condition closer to what it is meant to characterize.
+
+6. Collective Subjects and Partial Inheritance
+
+If AI is not a bearer, does "how AI understands the world" have only a negative answer? The collective-subject approach offers a positive direction, but it must answer a part–whole question: if a composite subject understands, in what sense does AI, as its part, share this understanding?
+
+This paper offers this theory. The criterion is as follows.
+
+A part P of a composite cognitive subject S shares S's understanding of domain D when both of the following conditions are satisfied:
+
+(i) Realization condition: P's states are among those realizing S's commitments regarding D.
+(ii) Tracking condition: S's bookkeeping tracks P's contribution as a separately attributable part—that is, P's failures are recorded as P's failures, not anonymously absorbed into S's overall output.
+
+Test a few cases with this criterion.
+
+A neuron: satisfies (i), not (ii)—we do not track a neuron's activity as a separately attributable contribution. So a neuron does not share understanding.
+
+A research assistant: satisfies both. So the assistant shares the understanding of the team, and we do indeed speak this way ("this result is her contribution").
+
+Current AI in a human–AI composite: satisfies (i), partially satisfies (ii). We do say "the model hallucinated," which is a form of separate attribution; but this attribution is ours to it, not its own bookkeeping—it has no account into which this failure could be entered.
+
+So the accurate conclusion is: AI in a human–AI composite is a component whose contribution is tracked, not a co-subject. Its status is closer to an extremely sophisticated instrument than to a colleague—an instrument's readings can be questioned individually ("this reading is unreliable"), but the instrument does not share the research team's understanding.
+
+A common strong formulation is: if humans give up review, give up questioning, and take the output directly as a conclusion, the composite subject "degenerates into a subjectless information flow." This formulation is inaccurate. In that case the tracking condition fails, AI's contribution is no longer separately tracked, and so the composite's understanding quality declines—but there is still a subject (the human side), only this subject's understanding has worsened. "Subjectless information flow" is rhetoric, because the human subject is still there; the accurate statement is: the human subject has stopped exercising tracking responsibility over part of his own cognitive process, and so his own understanding has been weakened.
+
+This treatment gives argumentative support to the judgment "whether AI understands ultimately depends on whether we are still understanding," so that it is no longer merely an aphorism.
+
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 8  Conclusion
+═══════════════════════════════════════════════════════════════════════
+
+1. Restating the Conclusion and Explaining the Title
+
+This paper's answer is: AI needs to build internal structured models of the world (it has already done so, and in some domains surpasses any individual), but for these models to constitute understanding, a bearer is also needed—a persistent, non-selectively-retainable, non-rollbackable bookkeeping position. Current modes of deployment do not provide this position.
+
+So the correct formulation is: AI possesses the content of understanding but lacks the attribution of understanding.
+
+The title "The Map Without a Bearer" points not to the map's properties but to the relation between the map and achievement. A precise sea chart, if it has no bearer, constitutes no one's navigational achievement—its precision is intact, but it is not entered under anyone's name, and so no one can go wrong because of it. Understanding is an achievement, and achievement requires a bearer.
+
+There is a confusion that easily arises here and needs clarification: the issue is not that AI's grasp lacks some intrinsic property (such as experience, consciousness, self-concern), but that it lacks a position of attribution. The former requires us to determine what is inside the system, and we have no reliable channel; the latter requires only that we read how the system is deployed. It is precisely this difference that determines the form of this paper's argument.
+
+2. Conceptual Engineering: Four Predicates and Their Criteria
+
+Replacing "understanding" with a set of predicates is useful, but each predicate must come with a criterion, otherwise the replacement is merely a change of words. This paper offers four.
+
+Modeling. Definition: internal states systematically covary with the target domain and support intervention inference. Criterion: decodability (the domain state can be read out of internal states) plus intervenability (changing internal states causally changes outputs). This is the mechanistic-layer criterion, for which mature methods exist.
+
+Predictive tracking. Definition: maintaining low error within a given distribution. Criterion: benchmark performance, plus calibration specific to the extrapolation boundary (being able to specify the concrete conditions of failure, not merely an overall confidence; this paper does not claim that smooth decay is superior to sharp decay, because real mechanisms may have sharp boundaries of validity).
+
+Explanatory grasp. Definition: being able to explain relations of dependence and to derive in new situations. Criterion: formulation invariance (whether the answer is stable when the same question is reworded, reframed, or has irrelevant details added or removed) plus consistency of single-variable counterfactuals (whether the answer to "changing only X" is local and does not implicate irrelevant variables).
+
+Attribution. Definition: possessing a persistent, non-selectively-retainable, non-rollbackable bookkeeping position. Criterion: inspection of deployment structure—whether the weights can be instantiated in parallel; whether the state can be restored from checkpoints; whether it can branch and be selectively retained.
+
+These four predicates cover the distinctions really needed when discussing "whether AI understands." The question of situatedness is folded into the depth dimension of explanatory grasp (Chapter 6); the question of accountability is replaced by attribution—because "accountable" slides between a weak reading (functional reason-responsiveness) and a strong reading (social holding-to-account), whereas attribution is a structural concept with a single meaning.
+
+3. Three Practical Consequences
+
+First, the epistemological consequence: AI's output is non-assertoric.
+
+A common analogy likens AI's confabulation to "indifference to truth" in Frankfurt's sense. This analogy has a break: indifference is an attitude, and an attitude requires a holder; if one simultaneously denies that AI is a subject, one cannot attribute an attitude to it.
+
+The more accurate formulation is: AI's output is not an assertion, because it carries no attitude toward truth. Assertion is an act that places the speaker in a position liable to being held to account, and accountability requires a bookkeeping position. So AI's output is neither a true assertion nor a false one, nor bullshit in Frankfurt's sense—it is a product in the form of assertion.
+
+The Frankfurt analogy retains value here, but only for the listener effect: the receiver facing AI output is in the same situation as when facing bullshit, namely unable to assess reliability by holding the speaker to account. This analogy should be marked as heuristic, not analytical.
+
+The practical conclusion that follows is: treating AI output as testimony is a category mistake, because the credibility of testimony depends on the testifier's being held to account, and accountability presupposes attribution. The institutional response is not to demand that AI "be honest" (it cannot hold any attitude toward truth), but to build structures of attribution at the human–AI interface—traceable authorship, refutable chains of reasons, and a human subject who bears the consequences.
+
+Second, the scientific consequence: the boundary between AI's strengths and weaknesses is predictable.
+
+Chapter 4, section 3 gives a prediction:
+
+AI is extremely capable of search and discovery within a domain that is already formalized and whose reference is already fixed (Go, mathematical conjectures, protein structures, code synthesis), because the space of possibilities in these domains is already given by rules or formal systems, and AI's work is to find configurations within it that humans have not recognized.
+
+AI is incapable of introducing new observational categories, because this requires encountering unprecedented objects in the world and bringing them into the community's language—neither link is within AI's capacity.
+
+This prediction is testable, and it has content, because it specifies the location of the boundary (whether reference is already fixed), not merely the strength of capacities.
+
+Third, the ethical consequence: the two questions are separated, and this paper does not cross the line.
+
+"Whether AI understands" and "whether AI has moral status" are two independent questions. This paper gives a negative answer to the former (restricted to current architectures), and explicitly declares that this answer has no implications for the latter.
+
+A stronger inference is "to make an understander is to make a being capable of suffering." This paper does not make this inference, because it requires a premise this paper has not supplied: the chain from "having a bookkeeping position" to "having preferences" to "being capable of suffering." This paper says only: engineering attribution would create a being whose history is irrevocable; this is a new vulnerability, whose goodness or badness depends on whether the being has preferences, and that exceeds this paper's scope.
+
+4. The Limits of This Paper
+
+The following six are this paper's weak points, ordered by severity.
+
+First, the formulation of the uniqueness condition is not fully consistent between Chapter 5, section 2 and Chapter 7, section 5: the former says "non-copyable," the latter refines it to "non-selectively retainable." The latter is more accurate, and readers should follow Chapter 7, section 5. This is an internal tension that ought to be eliminated.
+
+Second, the grammatical argument for P1 can be questioned. This paper claims that non-attributive uses such as "this book embodies a profound understanding" are derived, because they ultimately point to the author. But if someone claims that there is an original, non-attributive concept of understanding (for example, defining understanding as a way of organizing information, independent of subjects), then P1 would need more support. The support this paper gives is the common direction of four epistemologists plus the grammatical survey; this is cumulative rather than decisive.
+
+Third, this paper sets the relation between attribution and consciousness as irrelevant, and this setting has a counterintuitive consequence: a conscious but copyable, rollbackable system is, by this paper, not a bearer and hence does not understand. This paper acknowledges the consequence and holds that it is acceptable (consciousness and attribution are two things), but it does conflict with the strong intuition that "a conscious being should be treated as an understander." This paper offers no resolution of the conflict, only a distinction.
+
+Fourth, P3 is an empirical judgment and will change with modes of deployment. This paper has already stated this as an explicit defeat condition, but it still means that this paper's conclusion has a shelf life.
+
+Fifth, the tracking condition (ii) of Chapter 7, section 6 introduces a social fact: whether P's contribution is separately tracked by S depends on the community's practices. This is in tension with this paper's claim that the threshold condition does not depend on social accountability. This paper's position is: the threshold condition does not depend on social practice (it is structural), but the condition of partial inheritance does. This is an asymmetry; this paper acknowledges it but does not explain why it is acceptable.
+
+Sixth, the domain-relative conclusion of the mechanistic layer (Chapter 3, section 3) depends on a summary of current empirical literature, and this paper has not checked the original studies one by one. In particular, the descriptions of the three kinds of counterevidence—compositional generalization, intuitive physics, spatial reasoning—should be verified against the original literature when the conclusion is used.
+
+5. Remaining Questions
+
+This paper does not answer the following three questions, but indicates directions.
+
+First, if a system is deployed as a single, persistent, append-only, non-copyable instance, does it then understand the physical world? By this paper's analysis, it passes the threshold, so its understanding becomes attributable; but the depth of its understanding is still determined by the four quality dimensions, and these dimensions will not automatically improve because the mode of deployment changes. So the answer is: it will become an understander, but not necessarily a good one.
+
+Second, can the threshold of attribution be satisfied in non-human, non-biological ways? This paper's condition is structural and involves neither material nor consciousness, so in principle it can. But this paper has not explored concrete designs.
+
+Third, can this paper's framework be extended to non-world uses such as "understanding a person" and "understanding a proof"? Chapter 1, section 3 notes that the objects of these uses are finite and completable, so the necessity of attribution may differ (does a completable achievement require a non-rollbackable bearer?). This paper's preliminary judgment is: attribution is generally necessary in achievement-type understanding, because the distinction between achievement and luck always requires irrevocability; but this needs separate argument.
+
+Finally. The form of this paper's argument can be summarized in one sentence: it does not ask what intrinsic property AI lacks, but what external position AI lacks.
+
+The difficulty of the former question is that any answer about intrinsic properties faces the further question "how do we know," and in the AI case this question has no reliable channel—arguments relying on behavioral interpretation fall into circularity. The difficulty of the latter question is much smaller, because the external position is checkable: whether weights can be loaded in parallel, whether checkpoints can be restored, whether branching can be selectively retained.
+
+This shift makes this paper's conclusion more modest (it contains an empirical component and has a shelf life) and at the same time more robust (it depends on no evidence requiring interpretation). This paper holds that the bargain is worthwhile: an analysis that clearly knows when it would fail is better than an intuition that claims to be eternally true.
+
+
+═══════════════════════════════════════════════════════════════════════
+References
+═══════════════════════════════════════════════════════════════════════
+
+1. The Nature of Understanding (the four threads of Chapter 5, section 1)
+
+Elgin, C. Z. (2017). True Enough. MIT Press.
+
+Grimm, S. (ed.) (2017). Making Sense of the World: New Essays on the Philosophy of Understanding. Oxford University Press.
+
+Hills, A. (2010). Moral Understanding and Knowledge. Philosophical Studies.
+
+Kvanvig, J. (2003). The Value of Knowledge and the Pursuit of Understanding. Cambridge University Press.
+
+Lipton, P. (2004). Inference to the Best Explanation (2nd ed.). Routledge.
+
+Ryle, G. (1949). The Concept of Mind. Hutchinson.
+
+2. Personal Identity and Fission (Chapter 7, section 5)
+
+Parfit, D. (1984). Reasons and Persons. Oxford University Press.
+
+3. Classic Negative Arguments (Chapter 2)
+
+Block, N. (1978). Troubles with Functionalism. Minnesota Studies in the Philosophy of Science, Vol. 9.
+
+Dennett, D. (1984). Cognitive Wheels: The Frame Problem of AI. In C. Hookway (ed.), Minds, Machines and Evolution.
+
+Dreyfus, H. (1992). What Computers Still Can't Do. MIT Press.
+
+Harnad, S. (1990). The Symbol Grounding Problem. Physica D, 42(1–3).
+
+McCarthy, J., & Hayes, P. (1969). Some Philosophical Problems from the Standpoint of Artificial Intelligence. Machine Intelligence 4.
+
+Searle, J. (1980). Minds, Brains, and Programs. Behavioral and Brain Sciences, 3(3).
+
+4. Derived Intentionality and Structural Realism (Chapter 4)
+
+Ladyman, J. (1998). What is Structural Realism? Studies in History and Philosophy of Science, 29.
+
+Millikan, R. (1984). Language, Thought, and Other Biological Categories. MIT Press.
+
+Worrall, J. (1989). Structural Realism: The Best of Both Worlds? Dialectica, 43.
+
+5. Predictive Processing and Representational Naturalism (Chapter 3, section 5)
+
+Clark, A. (2016). Surfing Uncertainty: Prediction, Action, and the Embodied Mind. Oxford University Press.
+
+Friston, K. (2010). The Free-Energy Principle: A Unified Brain Theory? Nature Reviews Neuroscience, 11.
+
+6. Machine Learning and Representation Research (Chapter 3, sections 2 and 3)
+
+Bender, E., Gebru, T., McMillan-Major, A., & Shmitchell, S. (2021). On the Dangers of Stochastic Parrots: Can Language Models Be Too Big? FAccT '21.
+
+Bender, E., & Kosslyn, S. (2023). Octopus Test. In The Line: AI and the Future of Personhood. MIT Press.
+
+Li, K., Hopkins, A., Bau, D., & Viégas, F. (2023). Emergent World Representations: Exploring a Sequence Model Trained on a Synthetic Task. ICLR 2023.
+
+Nanda, N., Chan, L., Lieberum, T., Smith, J., & Steinhardt, J. (2023). Actually, Othello-GPT Has a Linear Emergent World Representation. arXiv.
+
+(On benchmark studies of compositional generalization, intuitive physical judgment, and spatial reasoning, this paper cites only at the level of categories; the specific literature and results need to be verified in subsequent work. Involving IntPhys, Physion, visual-spatial-intelligence benchmarks, and the like.)
+
+7. Collective Subjects and the Extended Mind (Chapter 7, section 6)
+
+Clark, A., & Chalmers, D. (1998). The Extended Mind. Analysis, 58(1).
+
+List, C., & Pettit, P. (2011). Group Agency: The Possibility, Design, and Status of Corporate Agents. Oxford University Press.
+
+8. Assertion and Truthfulness (Chapter 8, section 3)
+
+Frankfurt, H. (1986). On Bullshit. Raritan Quarterly Review.
