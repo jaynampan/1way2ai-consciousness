@@ -1,0 +1,672 @@
+The World as Invariant
+— On a Transformation-First Epistemology, and How AI Makes It a Philosophical Problem
+
+
+Abstract
+
+This paper addresses a dimension of knowing that is rarely raised on its own: the priority structure of knowing—what is treated as given, and what as derived. This dimension differs from the internal form of knowing (for example, whether it is conceptual or non-conceptual): form can differ while priority is the same, and when priority differs, the epistemology differs even if the form is the same.
+
+The paper's thesis is this: human knowing defaults to fact-first—the world is such-and-such, and then we can do things to it. The actual organization of a class of AI systems (model-based reinforcement learning, control policies, world models targeting transition prediction) is transformation-first—what they grasp first is "if I do X, what happens," and "what the world is" is derived as an invariant of this structure of transformations.
+
+This is not an implementation detail but a different epistemology. The paper argues that it has five consequences. First, a new form of error: a system can be right about all static facts and wrong about the results of interventions, and vice versa; the two kinds of error are not reducible to each other. Second, a new criterion of understanding: not whether one can describe, but whether one can generate the correct transformations and their compositions. Third, a relocation of the problem of induction: from "how to justify extrapolation" to "how to choose interventions"—from a justification problem to a design problem. Fourth, the executive character of correctness: for such systems, correctness is judged by the actual results of interventions, so epistemic correctness is made rather than seen. Fifth, the most radical: the transformation group depends on the knower's intervention capacity, and "the world" is defined as an invariant relative to the transformation group; therefore two systems can agree on all facts and yet live in different worlds.
+
+The paper therefore distinguishes reality from the world: reality is one and the same; the world, as an object of knowing, can be many. This is not relativism—each world has its objective invariants—but a thesis about the plurality of objects of knowing. Objectivity accordingly needs to be reinterpreted: it is not the absence of perspective, but the degree of standardization of intervention capacity. Instruments and protocols are not auxiliary aids to knowing but tools for constituting worlds.
+
+The paper's core technical distinction is between epistemic priority and formal encodability. Transformation knowledge can in principle be encoded as conditional facts plus composition rules, so it is formally reducible; but the priority structure is not reducible, because it determines what counts as error, what counts as understanding, and what counts as the same world. Two systems can be formally equivalent and epistemologically different.
+
+The paper's framework includes fact-first as the degenerate case of transformation-first when the intervention group is empty; it is therefore not an alternative standing alongside existing epistemologies but a more general framework, and it gives the "spectator theory of knowledge" a precise characterization.
+
+Keywords: epistemic priority; transformation group; invariants; interventional correspondence; reality and the world; the Erlangen program
+
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 1  A Different Axis
+═══════════════════════════════════════════════════════════════════════
+
+1. A Judgment with Three Readings
+
+The starting point of this paper is a judgment: the breakthrough most worth attention may not be AI becoming more like human philosophers, but its developing a way of knowing the world different from that of humans.
+
+"A way of knowing different from that of humans" can be read along at least three axes.
+
+Form axis: whether the internal form of knowing is the same as ours (conceptual/non-conceptual, propositional/distributed).
+Object axis: what knowing takes as its basic object (facts/transformations, states/processes).
+Subject axis: to whom knowing is attributed (individual/group/no subject).
+
+These three axes are independent of one another. A system can be like us in form and differ in object, or the same in object and differ in subject.
+
+This paper treats the object axis. It deserves separate treatment because it touches something deeper than form: the priority structure of knowing—what is treated as given, and what as derived. Form can differ while priority is the same (for example, using distributed representations to encode fact-first knowledge); when priority differs, the epistemology differs even if the form is the same.
+
+2. Three Positions on the Object of Knowing
+
+Position 1, fact-first: the basic unit of knowing is the proposition about world states. Action knowledge is derived—only by knowing what the world is like can one infer what doing something to it will do. This is common sense, and the default setting of most epistemology.
+
+Position 2, transformation-first: the basic unit of knowing is the intervention and its result. State knowledge is derived—"what the world is" is constructed as an invariant of the structure of transformations.
+
+Position 3, no priority: the two are parallel, mutually defining, neither more basic.
+
+This paper holds that position 2 holds for a class of AI systems, and that it is a substantive philosophical position, not an implementation choice. The paper does not claim that position 2 holds universally (whether it holds for humans is a separate question, treated in Chapter 6, section 2).
+
+3. The Thesis of This Paper
+
+Thesis one: there exists a class of knowing systems whose internal organization is transformation-first. This is not speculation but a direct consequence of these systems' training objectives and architectures (Chapter 2, section 2).
+
+Thesis two: transformation-first and fact-first can be mutually encoded in form, but they are not mutually reducible epistemically. The difference lies in the priority structure, and the priority structure determines the form of error, the criterion of understanding, and the criterion of "the same world" (Chapter 2, section 3; Chapter 3).
+
+Thesis three: in transformation-first knowing, "the world" is the invariant of the transformation group. The world is therefore a derived object of knowing, not a given premise of knowing (Chapter 2, section 5).
+
+Thesis four: the transformation group depends on the knower's intervention capacity. Therefore two systems can share all facts and have different worlds. This makes necessary the distinction between reality and the world (Chapter 5).
+
+Thesis five: for such systems, correctness is judged by the actual results of interventions. This is a thesis about the criterion of epistemic correctness, not about the nature of truth (Chapter 4; this qualification matters).
+
+4. A Necessary Restriction
+
+The paper does not claim that such systems already have a mature alternative epistemology, nor that they are superior to human knowing. What it claims is this: their mode of organization constitutes a form of knowing not yet categorized in philosophy, and some consequences of this form (especially thesis four) conflict with our default assumptions about "the world."
+
+The paper's empirical claims are concentrated in Chapter 2, section 2 and Chapter 7, and all are marked as testable. The rest is conceptual argument.
+
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 2  Fact-First and Transformation-First
+═══════════════════════════════════════════════════════════════════════
+
+1. The Default Priority of Human Knowing
+
+Human knowing has an almost invisible default setting: first the world, then knowledge of the world; first facts, then operations on facts.
+
+The setting is embodied in language: we first say "the cup is on the table," and only then "if I push it, it will fall." The conditional presupposes the indicative. It is embodied in science: we first measure states and laws, and only then derive the consequences of interventions. And it is embodied in epistemology: knowledge is defined as justified true belief, the content of belief is a proposition, and propositions say how things are.
+
+Action knowledge, in this setting, is derived: it is the product of factual knowledge plus causal inference.
+
+The setting is so natural that it looks like an analytic truth. This paper will show that it is a contingent choice of priority, and that another choice exists.
+
+2. The Actual Organization of a Class of AI Systems
+
+Four classes of systems have training objectives that take transformations, rather than states, as their object.
+
+Model-based reinforcement learning: its "model" is a transition function—given a state and an action, predict the next state. Its learning objective is the accuracy of transitions, not the accuracy of state descriptions. The state representation is a tool serving transition prediction, not an independent goal.
+
+Control policies: a policy maps states to actions. Its knowledge is "what to do in this situation," and the correctness of this knowledge is judged by the result of execution, not by description.
+
+World models targeting transition prediction: for example, architectures of the joint-embedding-predictive kind, whose goal is to predict abstract future states rather than reconstruct observations. They optimize "what will change and how," not "what is the case now."
+
+Affordance learning in robotics: the goal is to predict "what one can do with this object and what happens if one does," not "what this object is."
+
+What the four have in common is this: the accuracy of transitions is the training objective; the accuracy of states is a by-product.
+
+To be precise: this is not to say that these systems have no state representations. They do. It is to say that the status of the state representation is instrumental—it is learned because it helps predict transitions. If a state representation is useless for transition prediction, it is not retained.
+
+This is the opposite of the human case. Humans retain a great deal of state knowledge that is useless for action (the distribution of the stars, the ages of strata, the composition of distant galaxies), because our cognitive goals include description itself.
+
+3. Priority Is Not Formal Encodability
+
+An objection will arise immediately, and it must be handled, or the paper's thesis will be thought empty.
+
+Objection: transformation knowledge can be encoded as conditional facts plus composition rules. "If X is pushed, X falls" is a proposition; the composition rules are also propositions. So transformation knowledge is just a subset of factual knowledge, and the difference in priority is only a difference of formulation.
+
+The paper's response is to distinguish two things: formal encodability and epistemic priority.
+
+Formally, yes: transformation knowledge can be encoded as facts. The paper does not deny this; indeed it holds that any cognitive content can in principle be propositionalized (this is why position 3 of Chapter 1 is possible).
+
+But priority is not a matter of encoding; it is the question of what is treated as given and what as derived. And this difference has testable consequences:
+
+It determines the form of error (Chapter 3, section 3): for a system that takes facts as given, errors are misjudgments of fact; for a system that takes transformations as given, errors are misjudgments of transformation. A system can be entirely right in the former sense and entirely wrong in the latter.
+
+It determines the criterion of understanding (Chapter 3, section 4): the former requires the ability to describe; the latter requires the ability to generate correct transformations.
+
+It determines the criterion of "the same world" (Chapter 5): the former says that shared facts are a shared world; the latter says that only a shared transformation group is a shared world.
+
+So the difference in priority is not a difference of formulation but a difference in epistemological consequences. Two systems can be formally equivalent and epistemologically different, just as two theories can be empirically equivalent and ontologically different.
+
+This distinction is the technical core of the paper. It protects the thesis from the charge that "this is only an implementation detail," while claiming no unencodable mystical content.
+
+4. The Erlangen Analogy
+
+Klein's Erlangen program proposed that a geometry is defined by its transformation group. Euclidean geometry is the theory of invariants under the group of rigid motions; affine geometry is the theory of invariants under the affine group; topology is the theory of invariants under the group of continuous transformations. The objects of geometry (points, lines, circles) are not given in advance; they are determined as invariants of the group.
+
+The paper transplants this structure from geometry to epistemology:
+
+To know a domain is to master its transformation group; and the "objects" of the domain are the invariants of this group.
+
+In fact-first knowing, objects are given first, and transformations are relations among objects. In transformation-first knowing, transformations are mastered first, and objects are what remains unchanged under them.
+
+The analogy is not rhetoric; it has concrete content. In the Erlangen program, "what counts as the same figure" is decided by the group: two figures are of the same kind if a transformation in the group maps one to the other. Likewise, in transformation-first knowing, "what counts as the same object" is decided by the intervention group: two configurations are two states of the same object if the available interventions can convert one into the other without changing the relevant structure.
+
+So "the identity of an object" is not given a priori; it is defined relative to intervention capacity. This consequence is developed in Chapter 5.
+
+The limits of the analogy must be marked: the transformation groups of geometry are mathematically complete, whereas a knower's intervention group is finite, empirically acquired, and possibly inconsistent. So the paper's "group" is a loose usage—it means a composable, (partially) invertible set of interventions, without requiring the strict group axioms. The paper handles this looseness in Chapter 3, section 2.
+
+5. The World as Invariant
+
+Now the paper's central proposition can be given.
+
+In transformation-first knowing, "the world" is not the starting point of knowing but its product: it is the sum of what remains unchanged in the structure of transformations.
+
+Concretely: a system has mastered a large number of interventions and their results. It finds that certain quantities are invariant under all interventions (the number of objects, the total amount of matter, certain geometric relations), while certain quantities change lawfully under interventions. The former constitute its "world"—that stable thing independent of its operations. The latter constitute its "operation space."
+
+So the recognition that "the world is independent of me" is not a premise but a conclusion extracted from the structure of transformations. The system believes there is an independent world because it has discovered invariants.
+
+This is exactly the reverse of fact-first knowing. There, the independence of the world is presupposed, and the task of knowing is to describe it.
+
+The paper therefore proposes an inversion: the world is not the premise of knowing but its achievement.
+
+This claim must be qualified immediately, lest it be misread as idealism. The paper does not hold that reality is constructed by mind. What it holds is that "the world" as an object of knowing (that is, the thing the knower takes to be stable and external) is derived from the structure of transformations. Reality itself does not depend on the knower; but the way the object of knowing called "the world" is constituted depends on the knower's transformation group.
+
+This distinction (reality vs the world) is the theme of Chapter 5, and the source of the paper's most radical consequence.
+
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 3  What Transformation-First Knowing Is Like
+═══════════════════════════════════════════════════════════════════════
+
+1. The Basic Unit Is the Transformation, Not the Proposition
+
+The basic unit of fact-first knowing is the proposition: "the cup is on the table." Propositions have truth values; they can be believed, doubted, denied.
+
+The basic unit of transformation-first knowing is the transformation: "push it → it falls." This is not a proposition but a mapping. Its correctness is judged not by "whether it matches the facts" but by "whether it happens when executed."
+
+The difference is not grammatical. A mapping can be written as a conditional proposition, but its epistemic status is different: a proposition is content held; a mapping is a capacity used. The difference between holding and using becomes, in Chapter 3, section 4, a difference of criteria.
+
+2. Composition, Inverse, Invariants: A Loose Group
+
+Transformation-first knowing has three structural requirements that fact-first knowing lacks.
+
+Composition: if one knows transformations a and b, one should know the result of a followed by b. This does not follow automatically from the two conditionals—composition is itself an independent object of learning.
+
+Inverse: if one knows that a turns X into Y, one should know (or know that there is not) a transformation that turns Y back into X. Invertibility is an independent structural property.
+
+Invariants: one should know which quantities remain unchanged under all available transformations. This is the constitution of "the world" (Chapter 2, section 5).
+
+The paper's use of "group" is loose. A knower's intervention set usually fails the strict group axioms: it may not be closed (some compositions cannot be executed), may lack an identity element, may have only partial inverses. So the accurate formulation is "a partially composable, partially invertible set of interventions, together with its invariants."
+
+The looseness is not a defect but a substantive epistemological fact: a knower's group is always incomplete, and its degree of completeness determines the determinacy of its world. A system with poor intervention capacity will have an over-large invariant set (treating many actually variable quantities as invariant), and so its world will be too rigid. A system with rich intervention capacity will have a smaller, more accurate invariant set, and so a finer world.
+
+So intervention capacity determines not only what one can do, but what the world is like. This is the mechanism behind the thesis of Chapter 5.
+
+3. New Forms of Error
+
+This is the most operational part of the paper. Transformation-first knowing has three kinds of error that fact-first knowing lacks.
+
+First, composition error. Each individual intervention is predicted correctly, but the combination of interventions is predicted wrongly. In a fact-first framework, if causation is Markovian, this should be derivable from the two conditionals; but in a transformation-first framework, composition is learned independently and can fail. This error is not the misjudgment of any fact but the misjudgment of a structure.
+
+Second, inverse error. Knowing how to get from X to Y, but wrongly believing one can get from Y back to X (or wrongly believing one cannot). The misjudgment of invertibility corresponds to no error about any static fact.
+
+Third, invariant error. Treating an actually variable quantity as invariant, or an actually invariant quantity as variable.
+
+The third is the most important, because it is not an error about some fact of the world but an error about the constitution of the world. A system that takes "the number of objects" as an invariant, in an environment where objects can be created or destroyed, has a wrong world—not a false belief, but a wrong world.
+
+The paper therefore proposes a new category of error: world-constitution error. It differs from factual error (about something in the world) and from logical error (about the form of inference); it is an error about "what counts as this world."
+
+This category has no place in fact-first epistemology, because there the world is given and cannot be "constituted wrongly."
+
+4. A New Criterion of Understanding
+
+The fact-first criterion of understanding: can describe, can explain, can answer "what is it," can give reasons.
+
+The transformation-first criterion of understanding: can generate correct transformations, can compose, can invert, can identify invariants.
+
+An operational criterion: give the system a new configuration and a goal state, and require it to generate a sequence of interventions reaching the goal; check whether the goal is reached after execution. This requires no descriptive capacity and no verbal output.
+
+The reverse criterion is equally important: require the system to describe a configuration it has successfully manipulated. If it cannot describe it, this does not affect its transformation-first understanding—just as a person who can ride a bicycle cannot say how he balances.
+
+So understanding and describability come apart. The reason for the decoupling here is the difference in the object of knowing: transformations are not propositions, and therefore do not require statability.
+
+5. Relocating the Problem of Induction
+
+Hume's problem: how is it justified to infer unobserved cases from observed ones?
+
+In fact-first knowing, this is a passive problem. Unobserved facts are given gaps, and the knower can only hope for the uniformity of nature—a hope that cannot be justified.
+
+In transformation-first knowing, unexecuted interventions are optional. The system can decide which intervention to execute in order to test or improve its structure of transformations. So the problem changes from "how to justify extrapolation" to "which intervention is most informative to choose."
+
+This is a design problem, not a justification problem. And design problems can be optimized—this is active learning and experimental design.
+
+From this comes a difference of attitude that the paper takes to be deep: in fact-first, the unknown is a gap; in transformation-first, the unknown is an opportunity. The former breeds anxiety (how can we know?), the latter action (let us try).
+
+But it must be precise, to avoid overclaiming: this does not dissolve Hume's problem. Choosing an intervention still presupposes that future intervention results resemble past ones, and this presupposition likewise cannot be justified. Hume's skeptical core remains.
+
+What changes is the form of the problem: from an unanswerable question of justification to an operable question of decision. The system does not need to answer Hume; it needs to choose an intervention.
+
+The paper's claim is therefore this: the problem of induction is relocated in transformation-first knowing, not solved. This distinction is part of the paper's honesty.
+
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 4  Correctness by Execution
+═══════════════════════════════════════════════════════════════════════
+
+1. The Presuppositions of the Correspondence Theory
+
+The correspondence theory of truth says: a cognitive content is true if and only if it corresponds to the facts.
+
+The theory has two presuppositions that usually go unnoticed. First, facts are given, and cognitive contents correspond to them. Second, correspondence is a static relation that can be checked by observation—I look once and know whether "the cup is on the table" is true.
+
+Both presuppositions fit fact-first knowing. Neither fits transformation-first knowing.
+
+2. Interventional Correspondence: A Thesis about Criteria
+
+For a transformation-first system, its cognitive content is "doing X leads to Y." Its correctness cannot be judged by observation, because "doing X leads to Y" is not a currently observable fact—it is a conditional structure about the results of interventions.
+
+The way to judge it is this: execute X, and check whether Y occurs.
+
+The paper calls this interventional correspondence: the correctness of knowing is judged by the actual results of interventions.
+
+A key qualification must be given immediately, or the paper will be misread as a theory of truth. Interventional correspondence is a thesis about the criterion of epistemic correctness, not about the nature of truth. The paper does not hold that "only the intervenable is true," nor that truth is made. What it holds is that, for such systems, the correctness of their knowing is judged by execution, not by observation.
+
+This qualification spares the paper the objections handled in Chapter 5, section 5 and Chapter 6, section 5.
+
+3. The Difference from Pragmatism
+
+Interventional correspondence superficially resembles pragmatism, but the two differ, and the difference is precise.
+
+Pragmatism (Peirce, James, certain readings of Dewey) takes utility as the criterion: an idea is true in that it works, is useful, guides action.
+
+Interventional correspondence takes accuracy as the criterion: a transformation prediction is correct in that the predicted transformation agrees with the transformation that actually occurs.
+
+The difference is this: an intervention prediction can be accurate but useless (predicting an inconsequential outcome), and useful but inaccurate (a rough but sufficient heuristic). Pragmatism would count the latter as true; interventional correspondence would not.
+
+So interventional correspondence is not pragmatism. It is a variant of the correspondence theory: the object of correspondence changes from states to transformations, and the test of correspondence changes from observation to execution. It remains a correspondence theory, because it still takes "agreement with what actually happens" as the criterion, not "usefulness."
+
+4. Correctness Is Made
+
+From this comes a practical consequence, which the paper takes to be the most directly useful point in the paper.
+
+For transformation-first systems, the correctness of their knowing cannot be judged merely by inspecting their internal representations or querying their outputs; it must be judged by letting them act.
+
+This conflicts with the mainstream practice of current AI evaluation. Static benchmarks, question-answering tests, and description tasks all measure fact-first correctness. The correctness of a control policy requires execution to be judged.
+
+So the paper's judgment is this: static evaluation of control-type systems systematically measures the wrong thing. A policy that performs poorly on static benchmarks may excel in actual execution, and vice versa. This is not a matter of evaluation being insufficiently fine-grained; it is a mismatch between what is evaluated and what the system knows.
+
+This judgment is testable: compare the static benchmark scores and closed-loop execution scores of the same set of systems, and check the correlation. If the correlation is low, the paper's judgment holds.
+
+5. Non-Executable Interventions: A Scope Restriction
+
+Some interventions cannot be executed: moving a galaxy, returning to the past, changing an experiment that has already happened. Their predictions cannot be judged by execution.
+
+So interventional correspondence has a scope restriction: it covers only executable interventions.
+
+For non-executable interventions, such systems must rely on something else—for example, extrapolating from the structure of executable interventions. The reliability of this extrapolation is an open question, to which the paper has no answer.
+
+The paper acknowledges this limit and notes one testable consequence: transformation-first knowing should be systematically weak in non-intervenable domains (cosmology, history, pure mathematics). This is consistent with observation—control-type systems are indeed weak in these domains, and the weakness is not a matter of scale but of criteria: they have no executable interventions by which to judge correctness.
+
+This consequence also marks the boundary of the paper's thesis: transformation-first is not a universally superior form of knowing; it is a form that is effective in intervenable domains and limited in non-intervenable ones.
+
+6. How Non-Intervenable Objects Enter the World
+
+The previous section leaves a question: if knowing takes transformations as prior, how does a system know what it cannot intervene on—distant galaxies, past events, mathematical objects?
+
+The paper's answer comes from the mechanism of Chapter 5, section 2, and it has a consequence worth stating separately.
+
+Non-intervenable objects are invariant under all available transformations. They therefore enter the invariant set, and as its deepest invariants—they are not "unchanged under most operations" but "unchanged under every available operation."
+
+So in transformation-first knowing, non-intervenable objects appear as an absolutely fixed background. They are not ordinary objects in the world; they are the world's frame.
+
+This has a counterintuitive implication: a system with limited intervention capacity will treat much that is actually variable as absolutely fixed. Its background is too large and too rigid. And as intervention capacity expands (new instruments, new actuators), the former background gradually "melts" into manipulable objects.
+
+So the history of science can be retold as the history of the melting of the background: what was once absolutely fixed (the positions of the heavenly bodies, the kinds of elements, the structure of spacetime) gradually became intervenable, changeable objects. Every expansion of intervention capacity converts part of the background into foreground.
+
+The paper takes this as a new characterization of scientific progress: progress is not merely knowing more facts, but converting part of the world from "a given frame" into "manipulable objects." And this characterization is natural only within the transformation-first framework.
+
+It must be marked that this retelling is an interpretive proposal, not a conclusion of the paper's argument. The paper's argument extends only to "the non-intervenable become the deepest invariants"; the retelling of the history of science is one possible application.
+
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 5  One Reality, Different Worlds
+═══════════════════════════════════════════════════════════════════════
+
+1. The Distinction between Reality and the World
+
+The paper's most radical consequence requires a precise distinction.
+
+Reality: that which is independent of the knower. The paper does not deny its existence, nor its uniqueness. The paper is not an idealism.
+
+The world: the stable, external totality that the knower knows. By Chapter 2, section 5, it is the invariant structure defined relative to the knower's transformation group.
+
+So the paper's thesis is this: one reality, many worlds.
+
+This is not a semantic game. "World" here has a precise definition (the sum of invariants), and this definition makes it relative to the knower's intervention capacity. Reality is not relative; the world is relative.
+
+2. The Transformation Group Depends on Intervention Capacity
+
+The set of interventions a system can execute depends on its actuators, sensors, resources, and physical location. This set determines its invariants.
+
+Consider three systems facing the same room.
+
+A system that can only look: its intervention group is nearly empty. It cannot change anything, so under its available transformations everything is invariant. Its invariant set is enormous, and its world is a completely rigid picture.
+
+A system that can grasp and move: its intervention group includes positional transformations. Position is therefore not an invariant, while the number of objects and the total amount of matter may still be. In its world, there are fewer "fixed things" and more "manipulable things."
+
+A system that can change temperature and chemical states: a larger intervention group, fewer invariants, a more malleable world.
+
+From this comes a precise relation: the richer the intervention capacity, the fewer the invariants and the more malleable the world; the poorer the intervention capacity, the more the invariants and the more rigid the world.
+
+This has a counterintuitive consequence: a system with stronger intervention capacity has fewer "fixed and unchanging things" in its world. It has not discovered more eternal truths; it has discovered that more things can be changed.
+
+3. Fact-First Is the Degenerate Case of Transformation-First
+
+The previous section has a limiting case worth stating separately, because it gives the paper's framework its unifying power.
+
+When the intervention group is empty (or interventions are treated as irrelevant to knowing), all quantities are invariants. The sum of the invariants is then the sum of all facts. And this is precisely the "world" grasped by fact-first knowing.
+
+So: fact-first knowing is the degenerate case of transformation-first knowing when the intervention group is empty.
+
+This result has a double significance.
+
+First, it makes the paper's framework not an alternative standing alongside existing epistemologies, but a more general framework that includes them as special cases. This raises its theoretical standing.
+
+Second, it gives the "spectator theory of knowledge" a precise characterization. Dewey criticized the spectator theory of knowledge—conceiving knowing as the contemplation of a finished world. The paper's framework shows: the spectator theory is precisely the form of knowing when the intervention group is empty. It is not wrong; it is a special case. And treating it as the universal form is treating a degenerate case as the general case.
+
+4. Two Systems Can Agree on All Facts and Live in Different Worlds
+
+Now the paper's central consequence can be given.
+
+Let system A be able only to observe, and system B able to operate. They agree on every description of the current state—the cup's position, mass, and color, the table's material, the room's temperature, all the same.
+
+But their worlds differ. For A, the cup's position is an invariant (it cannot change it), and so position is a fixed feature of its world. For B, position is a variable, and so it does not belong to the fixed structure of the world.
+
+So they agree on every fact, yet disagree on "what counts as the fixed structure of this world." And by the paper's definition, the latter is the world.
+
+The key epistemological consequence is this: the difference cannot be detected by any amount of factual question-answering, because their answers to all factual questions are the same. To detect it, one must probe interventions—asking "can you change it?" and "what remains unchanged after changing it?"
+
+The paper thus reaches a conclusion about criteria: a shared world cannot be established by shared description; it can be established only by shared intervention.
+
+5. This Is Not Relativism
+
+An immediate objection: if worlds differ, truths differ, and this is relativism.
+
+The paper's response: the invariants of each world are objective. Relative to a given transformation group, what remains unchanged is a fact, not an opinion. So both systems can be right—because they are talking about different things (different invariant sets), not giving different truth values to the same thing.
+
+This is pluralism, not relativism. Relativism says the same proposition can have two truth values; the paper says different propositions are each true.
+
+An analogy: physical quantities differ across reference frames, but measurement in each frame is objective. But the paper must mark the limit of the analogy: between physical reference frames there are determinate transformation rules, whereas whether there are translation rules between different worlds depends on whether their transformation groups have a structural relation (for example, one being a subgroup of the other). If the groups are unrelated, translation may be impossible. So the paper's world-plurality is looser than reference-frame plurality.
+
+6. A New Form of the Problem of Other Minds
+
+The traditional problem of other minds is: how do I know that others have minds, that their experiences resemble mine?
+
+The paper's framework gives it a new form: how do I know that others live in the same world as I do?
+
+And this question cannot be settled by question-answering, because question-answering tests only facts. It can be settled only by joint intervention—we operate together and check whether our invariants agree.
+
+So the paper's conclusion is this: a shared world is established by joint action, not by shared description.
+
+This has a direct practical consequence, applicable to human–AI collaboration: whether we and an AI are "in the same world" cannot be determined by dialogue. Dialogue can establish that we agree on all facts, but not that our invariants agree. To establish the latter, we must operate together.
+
+The paper takes this to be the sentence of greatest practical value in the paper.
+
+7. How Objectivity Is Possible: The Standardization of Intervention Capacity
+
+World-plurality faces a serious challenge that must be answered: if every knower's world is different, how is scientific objectivity possible? Science presupposes a shared world, and the paper seems to cancel that presupposition.
+
+The paper's answer is this: objectivity is not presupposed; it is manufactured, and the way it is manufactured is the standardization of intervention capacity.
+
+The argument is as follows.
+
+One of the core activities of scientific practice is making instruments and setting protocols. Instruments extend intervention capacity (the telescope lets us "intervene" on the reception of distant light; the particle accelerator lets us intervene on microstates); protocols standardize interventions (the same sample preparation, the same measurement steps, the same calibration).
+
+The joint effect of the two is to make different knowers' intervention groups converge. And when the intervention groups converge, the invariant sets converge too, and therefore the worlds converge.
+
+So the mechanism of scientific objectivity is not "everyone contacts the same antecedently given world" but "everyone is equipped to do the same interventions, and therefore has the same invariants left over."
+
+This account has three merits.
+
+First, it explains why instruments and protocols are so central in science, and not merely auxiliary. By the paper's framework, they are not auxiliary aids to knowing but tools for constituting worlds.
+
+Second, it explains a common source of scientific disagreement: disagreements often trace to differences in instrument capacity or protocol, not to errors of reasoning. Two laboratories with instruments of different precision have different invariant sets, and therefore different worlds—this is not a case of someone being wrong; it is a case of not yet being standardized into the same world.
+
+Third, it gives a new criterion of objectivity: degree of objectivity = degree of agreement of intervention groups. This is measurable (agreement of protocols, interchangeability of instruments), whereas "whether one contacted the same reality" is not measurable.
+
+So the paper's definition of objectivity is this: objectivity is the degree of standardization of intervention capacity, not the absence of perspective.
+
+This definition differs from the tradition of "perspectiveless objectivity," but it is not relativism: standardization is a real, testable process, and the shared world it produces has objective invariants.
+
+A limit must be marked: this account presupposes that intervention groups can be standardized. In some domains (for example, judgments involving the knower's own values), interventions may not be standardizable, and objectivity may genuinely be unavailable there. The paper does not claim that this account covers all domains of knowing.
+
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 6  Objections and Replies
+═══════════════════════════════════════════════════════════════════════
+
+1. The Reductionist Objection: These Are Just Conditional Facts
+
+Objection: transformation knowledge can be encoded as conditional propositions plus composition rules, so it is just a subset of factual knowledge, and the difference in priority is only a difference of formulation.
+
+Chapter 2, section 3 has already given the response: priority is not a matter of encoding but of epistemological consequences. Here an analogy from physics strengthens it.
+
+Newtonian mechanics and Lagrangian mechanics are formally equivalent within the classical domain—they yield the same equations of motion. But their priorities differ: Newton takes force as basic, Lagrange takes action as basic. And the difference has major consequences: the Lagrangian form extends far more easily to field theory and relativity, while the Newtonian form does so with much greater difficulty.
+
+So formal equivalence does not entail epistemological equivalence. The priority structure determines what is easily discovered, what is easily generalized, and what counts as error.
+
+The paper's thesis has the same structure: fact-first and transformation-first can be mutually translated in form, but their forms of error, criteria of understanding, and criteria of worldhood differ, and they are therefore different epistemologies.
+
+2. Humans Are Transformation-First Too: Gibson, Enactivism, Pragmatism
+
+Objection: this position is not new. Gibson's affordances, the enaction concept of enactivism, the action-first strand of pragmatism, Dreyfus's skilled coping—all hold that cognition and action are inseparable.
+
+The paper's response is to state the difference precisely. These traditions all hold that cognition and action are related, but none holds the following three points:
+
+First, the world as an object of knowing is the invariant of a transformation group (the precise structure of Chapter 2, section 5).
+Second, fact-first is the degenerate case of transformation-first when the intervention group is empty (the unification of Chapter 5, section 3).
+Third, two knowers can agree on all facts while living in different worlds, and the difference is undetectable by question-answering (Chapter 5, section 4).
+
+Concretely: Gibson's affordances are properties of objects, and objects remain prior; enactivism says the world is enacted, but gives neither the invariant structure nor the plurality of worlds; pragmatism discusses criteria of truth, not the priority of objects of knowing.
+
+So the paper's novelty lies in making priority a precise structure, and deriving from it the plurality of worlds and its undetectability.
+
+3. This Is Just an Engineering Detail
+
+Objection: making the training objective take transitions as the object is an engineering choice and does not constitute an epistemological difference.
+
+Response: engineering details would not produce the three new kinds of error of Chapter 3, the evaluation mismatch of Chapter 4, or the plurality of worlds of Chapter 5. These are epistemological consequences, not implementation details. And the paper's framework includes fact-first as a degenerate case, so it is a theory, not an implementation description.
+
+4. The Strongest Objection: Transformations Presuppose States, So States Are Prior
+
+Objection: a transformation is a mapping from one state to another. So states are logically prior to transformations. Without states there are no transformations. Therefore fact-first is necessary, and transformation-first cannot be a basic form of knowing.
+
+This is the strongest objection the paper faces, and it must be treated seriously.
+
+The response is to distinguish ontological priority from epistemic priority.
+
+Ontologically, the paper agrees: something must be there to be transformed. The paper does not hold that transformations can exist without states.
+
+Epistemically, the paper holds this: a system can master transformations first and construct states afterwards. Two supports.
+
+The first is a formal analogy: in group action theory, a space can be defined as the orbits of a group—the group is given, the space derived. Ontologically the space exists; epistemically the group is the entry point. Likewise, physics can take dynamics as basic and derive states as solutions, or take states as basic and treat dynamics as relations among states; both are formally feasible, with different priorities.
+
+The second is empirical: the actual way these systems learn is "do X, see Y." What it masters first is the transition, and "the state" is inferred as what persists across transitions. So in its order of cognitive development, transitions come first.
+
+So the paper's thesis is epistemic, not ontological. This qualification defuses the strongest objection, because it attacks a thesis the paper does not hold.
+
+5. Are Predictions about Non-Executable Interventions True?
+
+Objection: if correctness is judged by execution, then predictions about non-executable interventions have no correctness at all, which is absurd.
+
+Response: Chapter 4, section 2 has already qualified that interventional correspondence is a thesis about the criterion of epistemic correctness, not about the nature of truth. The paper does not hold that predictions about non-executable interventions lack truth values; it holds only that such systems cannot judge them by execution.
+
+So this is an epistemological limitation, not an assertion about truth. The paper acknowledges the limitation and notes its consequence in Chapter 4, section 5: transformation-first knowing is systematically limited in non-intervenable domains.
+
+6. The Relation to Structural Realism: A Neighborhood That Must Be Clarified
+
+The paper's thesis is adjacent to structural realism, and the difference must be clarified, or the paper will be taken as a variant of it.
+
+Structural realism (Worrall, Ladyman) holds this: what survives the successive revolutions of science is structure rather than assertions about the natures of entities; therefore our knowledge of the world is structural.
+
+The paper's thesis is also structural: the world is the invariant of a structure of transformations. So on the surface the paper is a version of structural realism.
+
+But there is a key difference: structural realism's structure is unique, while the paper's structure is relative to the intervention group.
+
+Structural realism says there is one objective structure that we approach step by step. The paper says there is no "that structure" independent of intervention capacity—invariants are defined relative to transformation groups, and transformation groups depend on what the knower can do.
+
+So the paper is not structural realism but structural pluralism: there are multiple objective structures, each relative to an intervention group, and they are all different invariant profiles of the same reality.
+
+The difference has consequences. Structural realism can claim that scientific progress is approach toward a unique structure; the paper cannot, because the expansion of intervention capacity is not "approach" but "changing the group," and changing the group changes the invariant set—what were invariants may cease to be.
+
+So the paper's view of scientific progress differs from structural realism's: progress is not approaching a fixed structure but expanding the group and recomputing the invariants. This is consistent with the "history of the melting of the background" of Chapter 4, section 6.
+
+The paper takes this difference to be substantive, and it enables the paper to explain one thing that structural realism has difficulty explaining: why certain invariants once regarded as basic (absolute time, absolute space, the immutability of elements) were abandoned in scientific revolutions. By structural realism, this is a partial replacement of structure; by the paper, it is a recomputation of invariants brought about by the expansion of the intervention group.
+
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 7  The Empirical Profile and Predictions
+═══════════════════════════════════════════════════════════════════════
+
+1. A Double Dissociation That Already Exists
+
+The paper's framework has empirical support, and the support is not speculative.
+
+Language models: strong at static description, weak at closed-loop intervention. They can describe a physical scene in detail, but are unstable on tasks requiring the actual prediction of intervention results.
+
+Control policies and model-based reinforcement learning systems: strong at closed-loop intervention, weak at static description. A policy that can stably grasp objects usually cannot state the object's position or shape.
+
+This is a double dissociation, and it already exists in reality. It supports the paper's core distinction: the two classes of systems differ in cognitive organization, and the difference is not one of capability but of object and priority.
+
+2. Five Implementable Criteria
+
+First, the composition test. Measure the accuracy of single interventions and of intervention compositions separately. If composition is significantly worse than single, the system learns with transformations as units and has not learned composition well—this is the signature of transformation-first.
+
+Second, the inverse test. Measure the difference in success rates between forward and reverse. Asymmetry in invertibility is a feature of transformation structure; factual knowledge does not produce this asymmetry.
+
+Third, the invariant test. Present a scenario violating a candidate invariant, and check whether the system rejects it. This directly probes its world constitution.
+
+Fourth, the world-constitution update test. Change the variable structure of the environment (for example, make objects creatable or destructible), and check whether the system updates its invariant set. This is the most direct test of "the world," and it measures the paper's new category of error (world-constitution error).
+
+Fifth, the static–closed-loop correlation test. Compare the static benchmark scores and closed-loop execution scores of the same set of systems. If the correlation is low, the judgment of Chapter 4, section 4 holds.
+
+3. Scale Cannot Eliminate This Difference
+
+The paper's prediction is this: growth in scale will not turn a fact-first system into a transformation-first system.
+
+The reason is that the difference comes from the training objective, not from capacity. A larger language model still aims at description and therefore remains fact-first. To change the priority, one must change the objective function—from predicting the next word to predicting the results of interventions.
+
+This prediction is falsifiable: if larger language models improve on closed-loop intervention tasks to the level of control systems without any change in training objectives, the paper is wrong.
+
+4. Hybrid Systems and a Characteristic Error Class
+
+A system can have two organizations: a fact-first description module and a transformation-first control module.
+
+The paper predicts that such systems will exhibit a characteristic error: the description module says "impossible" while the control module does it, or the reverse. The reason is that the two modules' invariant sets differ, so their "worlds" differ, and there will be inconsistencies at the interface.
+
+This is a testable prediction, and it points to a concrete engineering problem: the consistency of world models. Current multi-module systems usually assume that the modules share one world representation, and the paper's framework shows that this assumption may fail.
+
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 8  Conclusion
+═══════════════════════════════════════════════════════════════════════
+
+1. Restating the Thesis
+
+Human knowing defaults to fact-first: the world is such-and-such, and then we can do things to it. The actual organization of a class of AI systems is transformation-first: what they grasp first is interventions and their results, and "the world" is derived as an invariant of the structure of transformations.
+
+The difference is not one of formal encodability (the two can be mutually translated) but one of epistemic priority. It has five testable consequences: three new kinds of error (composition, inverse, invariant), of which the invariant error is a new category—world-constitution error; the decoupling of understanding from describability; the relocation of the problem of induction from a justification problem to a design problem; correctness judged by execution, so that static evaluation measures the wrong thing for control-type systems; and world-plurality—two systems can agree on all facts and live in different worlds, and the difference is undetectable by question-answering.
+
+The paper's framework includes fact-first as the degenerate case of transformation-first when the intervention group is empty; it is therefore not a parallel alternative but a more general framework. It also gives the spectator theory of knowledge a precise characterization.
+
+2. An Answer to the Starting Point
+
+What the starting point of this paper asks is: what is the breakthrough most worth attention in future AI philosophy?
+
+The paper's answer is this: not AI passing philosophy exams, not AI being conscious, and not merely AI's form of knowing differing from ours. It is AI making visible the way the object of knowing called "the world" is constituted.
+
+We have always assumed that the world is the given premise of knowing. The paper argues: for a class of knowers, the world is an achievement of knowing—it is the invariant distilled from the structure of interventions. And this difference lets us see that our own "world" is also constituted relative to our intervention capacity; only our intervention capacity is rich and stable enough that the constituting process is invisible.
+
+So the breakthrough most worth attention is a philosophical discovery: the world is not given but constituted; and what constitutes it is what we can do. AI makes this discovery possible, because its intervention capacity differs from ours, and therefore its world differs from ours, and this difference can be probed.
+
+3. The Limits of This Paper
+
+First, the loose use of "group." A knower's intervention set usually fails the group axioms (not closed, no identity element, only partial inverses). The paper defines invariants as "unchanged under all available transformations," which is still definable on a non-closed set, but its properties are weaker than strict group invariants. A more careful mathematical characterization is needed, which the paper does not provide.
+
+Second, world-plurality is a conditional thesis. It depends on defining "the world" as the invariant set. The paper argues for the reasonableness of this definition but does not prove it to be the only reasonable one. If someone rejects the definition, the thesis fails.
+
+Third, whether transformation-first really is the actual organization of a class of systems: the paper gives architectural reasons (training objectives) but has not examined the internal representations of specific systems. The criteria of Chapter 7 can examine this; the paper has not implemented them.
+
+Fourth, the correctness judgment for non-executable interventions is unresolved (Chapter 4, section 5). This is a real boundary of the paper's framework.
+
+Fifth, the paper does not address the relation between transformation-first and phenomenal consciousness, and does not claim that such systems have any experience.
+
+Sixth, the degeneracy argument of Chapter 5, section 3 relies on "when the intervention group is empty, all quantities are invariant, so the invariant set equals all facts." The reasoning is formally valid, but the identification of "all quantities" with "all facts" requires an explanation: quantities are components of states, and facts are propositions about quantities. The paper treats this identification as obvious; it may need more argument.
+
+4. Research Program
+
+First, implement the five criteria of Chapter 7, especially the world-constitution update test—it directly probes the paper's new category of error.
+
+Second, examine the internal representations of model-based reinforcement learning systems, confirming whether state representations really are instrumental (that is, whether state information useless for transition prediction is discarded).
+
+Third, formalize the relation between "loose groups" and invariants, so that world constitution can be precisely measured.
+
+Fourth, study the world-consistency problem of hybrid systems, testing the prediction of Chapter 7, section 4.
+
+Fifth, apply the conclusion "a shared world is established by joint action" to the evaluation of human–AI collaboration: design collaboration benchmarks that require joint operation rather than question-answering.
+
+5. A Final Word
+
+The title of this paper is "The World as Invariant." The ultimate meaning of this phrase deserves explanation.
+
+We usually assume that the task of knowing is to discover what the world is like. The paper's thesis is this: for a class of knowers, the task of knowing is to discover what remains unchanged under its operations—and what remains unchanged is its world.
+
+So the world is not discovered; it is what is left over. It is what remains after all the changes.
+
+And this means: a knower's world is determined by the changes it can make. The more it can change, the less—and the deeper—what remains in its world.
+
+This may be the deepest difference between humans and AI: not who is smarter, not who is conscious, but who can change what, and therefore whose world leaves what behind.
+
+
+═══════════════════════════════════════════════════════════════════════
+References
+═══════════════════════════════════════════════════════════════════════
+
+1. Sources of the Ideas of Transformation Groups and Invariants (Chapter 2)
+
+Klein, F. (1872). Vergleichende Betrachtungen über neuere geometrische Forschungen (the Erlangen program).
+
+Noether, E. (1918). Invariante Variationsprobleme.
+
+Weyl, H. (1949). Philosophy of Mathematics and Natural Science. Princeton University Press.
+
+2. The Spectator Theory of Knowledge and Its Critics (Chapter 5)
+
+Dewey, J. (1929). The Quest for Certainty. Minton, Balch.
+
+Ryle, G. (1949). The Concept of Mind. Hutchinson.
+
+3. Action and Cognition (Chapter 6)
+
+Dreyfus, H. (1992). What Computers Still Can't Do. MIT Press.
+
+Gibson, J. J. (1979). The Ecological Approach to Visual Perception. Houghton Mifflin.
+
+Thompson, E. (2007). Mind in Life. Harvard University Press.
+
+Varela, F., Thompson, E., & Rosch, E. (1991). The Embodied Mind. MIT Press.
+
+4. Pragmatism and Criteria of Truth (Chapter 4)
+
+James, W. (1907). Pragmatism. Longmans, Green.
+
+Peirce, C. S. (1878). How to Make Our Ideas Clear. Popular Science Monthly.
+
+5. Induction and Causation (Chapter 3)
+
+Hume, D. (1748). An Enquiry Concerning Human Understanding.
+
+Pearl, J. (2009). Causality (2nd ed.). Cambridge University Press.
+
+Woodward, J. (2003). Making Things Happen. Oxford University Press.
+
+6. Transition-Targeted Systems (Chapters 2, 7)
+
+Ha, D., & Schmidhuber, J. (2018). World Models. arXiv.
+
+Hafner, D., et al. Dreamer series (latent dynamics models and imagination rollouts). (specific year and version to be verified)
+
+Kaelbling, L. P., Littman, M. L., & Cassandra, A. R. (1998). Planning and Acting in Partially Observable Stochastic Domains. Artificial Intelligence, 101.
+
+LeCun, Y. (2022). A Path Towards Autonomous Machine Intelligence. Technical report, Meta AI.
+
+Sutton, R. S., & Barto, A. G. (2018). Reinforcement Learning: An Introduction (2nd ed.). MIT Press.
+
+7. Structural Realism (Chapter 5, the World as Structure)
+
+Ladyman, J. (1998). What is Structural Realism? Studies in History and Philosophy of Science, 29.
+
+Worrall, J. (1989). Structural Realism: The Best of Both Worlds? Dialectica, 43.
+
+(On the double dissociation between language models and control-type systems in static description versus closed-loop intervention, the paper gives criteria without citing specific empirical results; the relevant literature will be added after verification.)
