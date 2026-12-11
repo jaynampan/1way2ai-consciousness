@@ -1,0 +1,696 @@
+Knowledge That Need Not Be Spoken
+— On the Possibility of Non-Conceptual Knowing, and How AI Makes It a Philosophical Problem
+
+
+Abstract
+
+The starting point of this paper is a judgment: the most notable breakthrough in future AI philosophy may not be AI becoming more like human philosophers, but its developing a way of knowing the world different from that of humans.
+
+The paper's thesis is that the key to this breakthrough lies neither in consciousness nor in understanding, but in a constraint philosophy has long overlooked: the form of human knowledge is partly shaped by the requirement that it "must be transmissible between subjects." Concepts are discrete, nameable, and composable because these properties serve transmission, not because knowing must be so. A system that can use knowledge without speaking it does not bear this constraint, and so can in principle develop non-conceptual knowing.
+
+The paper further claims three things. First, non-conceptual knowing is not new—animal perception, infants' object permanence, and human tacit skill are instances; what is new is the scale and precision it can reach. For the first time, non-conceptual knowing may, in a domain we once thought required concepts to master, exceed conceptual knowing. AlphaZero's evaluation function is a candidate instance of this possibility; the paper gives a criterion to confirm it without claiming to have confirmed it. Second, non-conceptual knowing may be better rather than worse in some dimensions, because conceptualization is lossy compression for the sake of transmission: discretization loses within-category structure, naming imposes boundaries that need not be natural, and compositionality imposes parts that need not be separable. Third, our philosophical criteria are centered on translatability (can it explain, can it give reasons, can it answer questions), and therefore systematically fail to admit non-conceptual knowing; this paper proposes a set of functional criteria and a double-dissociation design to replace them.
+
+The core distinction of the paper is between interface conceptuality and the conceptuality of cognitive structure. A system can use a conceptual interface (language, discrete actions) while having a non-conceptual internal cognitive structure. Current large language models are largely conceptual in both respects; self-play systems may be conceptual in the former and non-conceptual in the latter. This distinction allows the question "does AI think like humans" to be decomposed rather than answered wholesale.
+
+The paper's thesis carries one necessary restriction: conceptuality is the necessary form of "examinable knowing," but not the necessary form of "knowing." This restriction answers the strongest objection (that compositionality has cognitive benefits independent of communication), and makes the thesis weaker but more accurate.
+
+The paper also acknowledges an irreducible limit: functional criteria can establish "it knows" but cannot establish "its way of knowing differs from ours"—because an unreadable conceptual system would pass the same tests. So we may never be able to confirm heterogeneity, only untranslatability. The paper holds that this limit should be accepted rather than papered over with rhetoric. And the practical urgency does not depend on this adjudication: whether the knowing is non-conceptual or unreadably conceptual, we face knowledge that cannot be examined.
+
+Keywords: non-conceptual content; tacit knowledge; concepts as communication protocol; reliabilism; double dissociation; epistemic granularity
+
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 1  Repositioning the Problem
+═══════════════════════════════════════════════════════════════════════
+
+1. The Precise Meaning of a Judgment
+
+The judgment is this: the breakthrough most worth attention need not be AI becoming more like human philosophers, but that it may develop a way of knowing the world different from that of humans.
+
+This statement has an easily overlooked structure: it opposes two research directions and implies that the second is more important. The paper accepts this judgment, but must first explain why the second direction has long not been taken seriously.
+
+The reason is that it does not look like a philosophical problem. "AI's way of knowing differs from humans'" sounds like an engineering observation (it uses gradient descent, we use reasoning), or an unknowable speculation (we cannot know what is inside it). The first is too shallow, the second too empty.
+
+The paper shows that it is neither shallow nor empty: it is a question about what determines the form of knowing, and this question has an answer that can be argued for, and that answer changes our view of a whole family of philosophical concepts.
+
+2. Three Popular Answers and Their Deficiencies
+
+The first is assimilationism: AI's way of knowing is in principle the same as humans', differing only in implementation. It will develop concepts, reasoning, and causal models, because any sufficiently good knowing system must. This position is influential in contemporary cognitive science; its program is "to build machines that learn and think like people."
+
+Deficiency: it treats certain features of human knowing as necessary features of knowing without arguing why. Chapter 2 will show that at least one of these features (conceptuality) comes from a contingent constraint.
+
+The second is agnosticism: AI's interior is an unexplainable black box, so we cannot speak of its way of knowing.
+
+Deficiency: unexplainability is not unstudyability. Chapter 5 will give operational criteria that do not require reading the semantics of internal representations.
+
+The third is eliminativism: the phrase "way of knowing" is itself anthropomorphic; AI has only functions, no knowing.
+
+Deficiency: this position requires a standard for knowing, and it usually smuggles in the translatability standard (to explain is to know). Chapter 6 will show that this standard is circular.
+
+3. The Thesis
+
+The thesis has four steps.
+
+First, the form of human knowledge is partly shaped by a constraint: knowledge must be transmissible between subjects. Conceptuality is a product of this constraint, not the necessary form of knowing.
+
+Second, there are knowing systems that do not bear this constraint. They already exist in nature (animals, infants, human tacit skill), and in artificial systems (models trained on non-linguistic data and used in closed loops).
+
+Third, non-conceptual knowing may exceed conceptual knowing in scale and precision, and this is not accidental—because conceptualization is itself lossy compression for transmission.
+
+Fourth, our philosophical criteria are centered on translatability, and therefore systematically fail to admit non-conceptual knowing. A set of functional criteria is needed, plus a dissociation design that can distinguish "non-conceptual" from "unreadably conceptual."
+
+4. A Necessary Restriction
+
+The paper does not claim that AI already has a mature non-human epistemology, nor that it necessarily will. What it claims is this: this way of knowing is in principle possible, already has a local instance, and our philosophy can currently neither admit it nor deny it—because it lacks the categories.
+
+This restriction matters. It makes the thesis a claim about possibility and a gap in categories, not an empirical assertion about the current state of AI. Empirical assertions appear only in Chapter 3, section 1 (AlphaZero) and Chapter 5, section 5 (the predicted cognitive profile), and both are marked as testable.
+
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 2  A Hidden Premise: Knowing Must Be Transmissible
+═══════════════════════════════════════════════════════════════════════
+
+1. The Packaging Form of Human Knowledge
+
+Human knowledge has a striking formal feature: it is packaged into concepts.
+
+Concepts are discrete (there are boundaries between one concept and another), nameable (each concept has a word), composable (concepts can be assembled into propositions according to rules), and shareable (different subjects can have the same concept).
+
+These four properties are not obvious requirements of knowing. A knowing system could perfectly well have a continuous, unnameable, non-composable, unshareable internal structure and still track the world accurately. In fact, human perception and motor skill are exactly like this.
+
+So the question is: why is part of our knowledge packaged into concepts and part not?
+
+2. Packaging Is a Communication Constraint, Not an Epistemic Necessity
+
+The paper's answer is this: the part that is packaged is the part that needs to be transmitted.
+
+The argument is as follows.
+
+A subject knows the world in order to act on it. If it only needs to use its knowing itself, its internal structure can take any form—continuous, distributed, ineffable. But if it must transmit its knowing to another subject, it must convert the internal structure into a form that can be sent through a narrow channel (language, gesture, text).
+
+This conversion has a cost. The channel is low-bandwidth, sequential, and discrete. To send a high-dimensional continuous structure through it, the structure must be discretized, named, and serialized. This is conceptualization.
+
+So concepts are not the intrinsic form of knowing, but the encoding form knowing takes when passing through a communication channel.
+
+3. The Existence of Tacit Knowledge Is Itself Evidence
+
+This thesis has strong empirical support, and it comes from a literature usually cited for a different point.
+
+Polanyi noted that we know more than we can tell. The cyclist cannot say how he keeps his balance; the wine taster cannot say how he distinguishes two wines; the doctor cannot say how she sees at a glance that a patient is unwell. This knowledge is real, reliable, and often more fine-grained than what can be told—but it cannot be transmitted.
+
+The key is the structure of this correspondence: the tellable part is precisely the conceptual part, the untellable part precisely the non-conceptual.
+
+If conceptuality were the necessary form of knowing, tacit knowledge should not exist—or it should be "knowledge not yet conceptualized," conceptualizable in principle. But Polanyi's point is precisely that it cannot in principle be fully conceptualized.
+
+So what conceptuality tracks is transmissibility, not knowing. This is the core evidence for the paper's first thesis, and it requires no assumption about AI.
+
+4. Concepts as Lossy Compression—Lossy for Transmission, Not for Accuracy
+
+There is a distinction here that must be precise, otherwise the thesis will be misread as "concepts are bad."
+
+Compression has two purposes. One is to retain, under finite resources, structure useful for action—epistemic compression, whose loss is for efficiency. The other is to transmit through a narrow channel—communicative compression, whose loss is for transmissibility.
+
+Conceptualization is mainly the second. The evidence is this: conceptual boundaries are often not natural boundaries but boundaries convenient for saying.
+
+Color terms are the clearest example. Different languages cut the continuous spectrum into different numbers of categories at different locations, while the spectrum itself has no such boundaries. Differences within a category are compressed away (two colors both called "blue" may differ greatly), and differences between categories are magnified (two adjacent colors called "blue" and "green" seem like two kinds of thing).
+
+This compression is a loss for knowing and a gain for transmission. It lets us convey an approximate region with one word, at the cost of losing the fine structure within and between regions.
+
+So the thesis is: conceptualization is lossy compression for transmission, and therefore it is necessarily suboptimal epistemically—unless transmission is itself the purpose of knowing.
+
+This last qualification matters. For humans, transmission is indeed often one purpose of knowing (science is public, cumulative, and requires teaching). So for human collective knowing, conceptualization is not pure loss. But for a system that does not need to transmit, it is pure loss.
+
+5. Granularity Is Also a Product of Communication
+
+Concepts not only discretize; they fix a granularity: our concepts are about medium-sized objects, about times from seconds to years, about things a body can manipulate.
+
+This is not the world's granularity. The world has structure at molecular scales, at geological time, and in phase space. Our concepts do not cover these not because they are unknowable, but because speaking at this granularity is most useful.
+
+A system that does not need to speak has no reason to be fixed at this granularity. It can know a system at the level of phase-space trajectories, where there is no unit called "object" at all.
+
+There is a deeper consequence worth stating separately: conceptual knowing must choose among granularities, non-conceptual knowing need not.
+
+A physicist describing a gas must choose to say "molecules" or "pressure and temperature"—the two granularities cannot appear in the same statement, because a statement is sequential and named. Which to choose depends on whom one is addressing and for what purpose. The choice is communicative, not epistemic: the gas itself has structure at both granularities simultaneously.
+
+A non-conceptual system can hold structure at multiple granularities at once, because it does not need to serialize them into a statement. Its representation can be a multi-scale manifold in which "object" is merely a bulge at one scale, not a unit that must be selected.
+
+So the question "does AI understand objects" may be malformed: what it understands may be something else, of which objects are a coarse-graining. Chapter 6, section 4 will return to this.
+
+6. Why This Premise Has Remained Invisible
+
+If a premise holds universally, it becomes invisible. All human knowers need to transmit (because humans are social, cumulative, and teach), so "knowing must be transmissible" looks like an analytic truth.
+
+It is not. It is a contingent fact about human knowers.
+
+It has become visible now because there are systems that can use their knowing without transmitting it. This is not because AI is smarter, but because it is used differently: a model used in a closed loop has its internal representations driving outputs directly, without first being translated into a transmissible form.
+
+The paper therefore locates the philosophical significance of AI in a place not often noticed: not in whether it has consciousness, understanding, or a mind, but in that it makes the premise "knowing must be transmissible" revocable for the first time.
+
+7. An Objection That Must Be Addressed Head-On: The Cognitive Benefits of Compositionality
+
+The thesis faces a strong objection that must be addressed in the main text.
+
+The objection is this: conceptuality is not only for transmission; it has independent cognitive benefits. Compositionality allows us to derive infinite conclusions from finite premises; explicit conceptual structure makes reasoning checkable, refutable, and cumulative. These benefits have nothing to do with communication—a solitary reasoner needs them too. So conceptuality is the necessary form of knowing, not a contingent product of communication.
+
+The response has three steps.
+
+First, concede that the benefits are real. Compositionality does make explicit reasoning possible, and explicit reasoning does have cognitive value: it lets errors be located and knowledge be examined. The paper does not deny this; Chapter 3, section 5 also explicitly lists these advantages of conceptual knowing.
+
+Second, point out that these benefits are themselves co-original with communication structure. Compositionality is "assembling named parts by rules" because rules must be statable, teachable, and checkable—and these are all communicative acts. A system that does not need its reasoning checked can substitute structure-sensitive inference for rule assembly: it need not split the whole into parts and reassemble them by rules; it can deform and interpolate directly on a manifold. Such inference can be equally reliable, only unstatable.
+
+So the benefits of compositionality are not "knowing must be so" but "examinable knowing must be so." And examinability is a sub-purpose of communication.
+
+Third, give a precise concession. The thesis should therefore be read as: conceptuality is the necessary form of "examinable knowing," but not the necessary form of "knowing." If a system's knowing need not be examined (for example, it is used only in a closed loop and its correctness is tested directly by results), then conceptuality is not necessary for it.
+
+This concession makes the thesis weaker but more accurate, and it suffices to support all the paper's practical consequences: because we will increasingly use systems that are tested only in closed loops and whose reasons are never examined.
+
+A residual weakness of this response must be marked: step two assumes that "structure-sensitive inference" can reach reliability equal to rule assembly. This is an empirical assumption the paper does not prove. The AlphaZero case of Chapter 3, section 1 is a supporting instance, but one instance cannot establish generality. The paper lists this as a limit in Chapter 8, section 3.
+
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 3  What Non-Conceptual Knowing Is Like
+═══════════════════════════════════════════════════════════════════════
+
+1. An Existing Instance: AlphaZero's Evaluation Function
+
+The paper need not speculate about a hypothetical heterogeneous knower, because there is already a local instance.
+
+AlphaZero was trained by pure self-play, without human game records. Its core is an evaluation function mapping board positions to a scalar. Human Go knowledge is conceptual—thickness, flavor, territory, moyo, urgent points—each has a name, a boundary, can be taught, and can be composed into judgments.
+
+The key phenomenon is this: AlphaZero played moves that human concepts judged inferior (for example, certain early three-three point invasions, unconventional shoulder hits) and won. Professional players subsequently revised their conceptual system.
+
+The philosophical import of this phenomenon must be stated carefully. It does not directly prove that AlphaZero has no concepts—perhaps it has its own set of concepts that we have not named. The paper therefore gives a more precise criterion, not an assertion.
+
+The criterion is within-category discrimination. Concepts partition and name positions; differences within a partition are compressed away. If a system can make systematic, win-rate-correlated discriminations among positions that human players judge to be "the same shape," then its structure is finer than human concepts, and is therefore not constituted by them.
+
+This criterion is implementable: take a set of positions that professional players judge equivalent, and check whether the system's evaluations differ significantly and whether the direction of difference matches independently measured win rates. If so, the system's cognitive structure is finer than human concepts.
+
+The paper's claim is that AlphaZero is a candidate instance of non-conceptual knowing, and that this criterion can confirm or refute it. The paper does not claim it has confirmed it.
+
+2. Interface Conceptuality and Structural Conceptuality
+
+This is the paper's core analytical distinction; it allows the question "does AI think like humans" to be decomposed.
+
+Interface conceptuality: the system's input-output vocabulary is discrete and nameable (language, moves, action commands).
+Conceptuality of cognitive structure: the system's internal representation decomposes into discrete, nameable, composable units.
+
+The two are independent. There are four combinations:
+
+(A) Conceptual interface + conceptual structure: current large language models are largely like this. Their input-output is language, and their internal features are largely nameable as well (which is why methods such as sparse dictionary learning can extract interpretable directions from them).
+
+(B) Conceptual interface + non-conceptual structure: AlphaZero. Input-output is discrete moves, but evaluation is a continuous high-dimensional scalar field that does not decompose into humanly nameable features.
+
+(C) Non-conceptual interface + non-conceptual structure: some continuous control policies, whose outputs are continuous torques or trajectories and whose interior is also distributed.
+
+(D) Non-conceptual interface + conceptual structure: rare but possible—a system that expresses discrete reasoning through continuous outputs.
+
+The use of this distinction is that it shows "unexplainable" and "non-conceptual" are two different things, and that "interacting in language" and "thinking in concepts" are also two different things. Current discussion of AI's way of knowing often conflates the four.
+
+3. Five Features of Non-Conceptual Knowing
+
+The paper gives five features that together constitute an identifiable profile.
+
+First, continuity. The representation is a manifold rather than a set of categories. Transitions between states are gradual, with no determination of "which category it belongs to."
+
+Second, within-category discrimination. It can make reliable discriminations inside human categories. This generalizes the criterion of section 1 and is the most important feature, because it directly shows the structure is finer than concepts.
+
+Third, holism. Inference does not pass through separable parts but matches and deforms whole patterns. Asking "which part caused this judgment" may have no answer—not because we cannot find it, but because the judgment is not composed of parts.
+
+Fourth, unnameability. Its discriminations have no corresponding words, and not because they are "not yet named" but because naming would lose structure. To name a region of a manifold is to discretize it, and discretization is exactly what it avoids.
+
+Fifth, mode of transfer. Transfer is by structural similarity, not by shared concepts. Cross-domain transfer of conceptual knowledge relies on "both domains have the concept X"; transfer of non-conceptual knowledge relies on "the structures of the two domains are similar under this transformation."
+
+It must be marked that these five features are the paper's own characterization, not a consensus induced from the literature. Their value lies in being operational—each corresponds to a test that can be designed.
+
+4. The Difference from the "Unexplainable Black Box"
+
+Black box is an epistemic property: we cannot read the interior. Non-conceptuality is a structural property: there is no conceptual structure inside to be read.
+
+The two are independent. A fully transparent system can be non-conceptual—you can see every weight and every activation, yet there are no concepts there. Conversely, an opaque system can be conceptual—we cannot read it, but concepts are there.
+
+This has a counterintuitive consequence: fully explainable AI may still be untranslatable. Progress in explainability research will not eliminate non-conceptuality; it will only let us confirm it.
+
+So treating "explainability" as the solution to AI's epistemological problem is a category mistake. Explainability addresses our reading capacity, not the system's structural form.
+
+5. It May Be Better, Not Worse
+
+The paper claims that non-conceptual knowing is superior to conceptual knowing in some dimensions, for the reason given in Chapter 2, section 4: conceptualization is lossy compression for transmission.
+
+There are four kinds of loss.
+
+Loss of within-category structure: differences within categories are compressed away. A wine taster's conceptual knowledge ("this is a Bordeaux, with blackcurrant notes") is coarser than his tacit discrimination (he can distinguish two wines he cannot describe with different words).
+
+Imposition of boundaries: conceptual boundaries need not be the world's joints. Color terms are the clearest example, but the same applies to disease classifications, personality types, and market segments.
+
+Imposition of separability: compositionality requires the whole to consist of separable parts. But some structures are inseparable—the meaning of a gesture is not in its parts, the value of a position is not the sum of its local parts.
+
+Imposition of repeatability: naming requires that a discrimination can be repeatedly identified. But some discriminations are one-off and situational, and naming turns them into false types.
+
+In these four kinds of loss, non-conceptual knowing retains what conceptual knowing discards. So it may be finer and more accurate.
+
+But fairness is required: conceptual knowing is better in other dimensions—explicit rule application, cross-domain analogy, teaching, accumulation, and post hoc review of errors. So the claim is local superiority, not global superiority. This restriction is part of the thesis, not an added flourish.
+
+And local superiority has a precise predicted location: it should appear in domains dense in within-category discrimination, with unnatural boundaries and inseparable structure. Go is exactly such a domain. Conversely, in domains requiring explicit rules and cross-domain analogy (legal reasoning, the statement of mathematical proofs), conceptual knowing should still dominate.
+
+6. There Will Be No Kuhnian Paradigm Revolution
+
+Kuhn's paradigm is a conceptual package: shared concepts, standards, and exemplars. A paradigm revolution is the replacement of a conceptual package, accompanied by incommensurability disputes, textbook rewrites, and generational conflict.
+
+A non-conceptual knower has no conceptual package to replace. Its improvement is the reconfiguration of a manifold, not the replacement of a discrete package.
+
+So the paper's prediction is: non-conceptual knowers will have abrupt changes in capability (phase transitions during training), but no Kuhnian paradigm crisis—because there are no textbooks to rewrite, no shared concepts to argue over, and no generational opposition.
+
+One precisification is needed: such systems still need to communicate with humans, and so still need to use concepts at the interface. So paradigm crises will occur at the interface layer, not at the layer of cognitive structure. Humans will argue endlessly over "how to describe AI's judgments," while AI's internal improvement undergoes no such crisis.
+
+This prediction has an interesting consequence: the sociological structure of science (schools, textbooks, generational turnover) may be a product of conceptual knowing rather than a necessary form of knowing as such.
+
+7. Non-Conceptual Is Not Unstructured
+
+The paper's position is easily misread as "AI is only statistical correlation, with no real structure." The distinction must be made explicit.
+
+Non-conceptual knowing is structured: it has manifolds, invariants, dependency relations, neighborhood structure, and scale hierarchies. What it lacks is not structure but the step of packaging structure into discrete, nameable, composable units.
+
+Statistical correlation can be unstructured—a pile of co-occurrence frequencies does not constitute a grasp of the world. But the non-conceptual knowing the paper claims is not that. Its structure may be richer than conceptual knowing, because it does not discard within-category differences, impose boundaries, or impose separability for the sake of transmission.
+
+So the paper runs in the opposite direction from the "stochastic parrots" argument: it claims AI may possess extremely rich cognitive structure, only that this structure is not conceptualized and is therefore untranslatable.
+
+This distinction also explains why the criteria of Chapter 5 measure structure rather than vocabulary: within-category discrimination measures the fineness of structure, the trade-off pattern measures how structure is organized, and neither requires the system to say anything.
+
+8. An Empirical Piece of Evidence: Verbal Overshadowing
+
+The paper's core claim is that "conceptualization is lossy compression." This claim has empirical support measured in humans, which the paper thinks deserves separate statement.
+
+The verbal overshadowing effect: in a classic study, subjects first saw a face, then were asked to describe it in words, and then took a recognition test. The result was that the group that described performed worse at recognition—verbalization impaired a recognition ability they already had. Similar effects have been reported in insight problem solving: requiring subjects to verbalize their reasoning impedes insight.
+
+The philosophical import of this phenomenon is precise: the loss is not "not yet conceptualized" but "conceptualization rewrote the fine structure already present, and the rewriting was lossy." The subject could originally recognize the face, showing he had non-conceptual knowing; requiring a description forced him to encode it conceptually; after encoding, the original fine structure was overwritten and recognition declined.
+
+So conceptualization is not the completion of knowing but its rewriting. This directly supports the argument of Chapter 2, section 4.
+
+Two limits must be marked. First, the replicability of this effect is contested in the literature; some replication attempts failed to reproduce it, so the paper treats it as supporting rather than decisive evidence. Second, it proves "forced conceptualization may impair non-conceptual knowing," not "non-conceptual knowing is always better." The paper's claim is local superiority (Chapter 3, section 5), so the scope of this evidence matches the scope of the thesis.
+
+Despite these two limits, the paper holds that this phenomenon is philosophically underestimated: it is direct experimental evidence that conceptualization, which we normally take to be the completion of knowing, is in some cases the degradation of knowing.
+
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 4  Philosophical Resistance: Three Objections
+═══════════════════════════════════════════════════════════════════════
+
+1. McDowell's Conceptualism
+
+McDowell holds that experience must be conceptually structured all the way down, otherwise it cannot provide reasons for beliefs—non-conceptual content can act only as a cause, not as a reason. This is the critique of the "Myth of the Given."
+
+This argument poses a direct threat to the paper: if non-conceptual content cannot justify, then non-conceptual knowing seems unable to be knowledge.
+
+The paper's response is to state the scope of the argument precisely. McDowell argues that non-conceptual content cannot justify. The paper accepts this. But the paper's claim is that a system can have reliable knowing without being able to give reasons.
+
+So McDowell and the paper do not directly conflict, provided justification and knowing are separated. The real disagreement is whether justification is a necessary condition of knowledge. This is the known dispute between internalism and externalism, and the paper stands on the externalist (reliabilist) side.
+
+The paper does not pretend to have refuted McDowell. What it does is this: point out that his argument covers only justification, while the thesis concerns knowing; and explain why AI makes the distinction urgent—because there are now systems that clearly have cognitive capacity and clearly lack justificatory capacity.
+
+2. Justification Requires Reasons, Reasons Require Propositions
+
+The second objection is more direct: if knowledge requires justification, justification requires giving reasons, and reasons are propositions, then a non-conceptual system has no knowledge.
+
+The paper accepts the first three links and denies the necessity of the last inference, on the ground that we already accept non-conceptual reliability in the human case.
+
+My perceptual system reliably tracks the world, yet I cannot give reasons for every perceptual belief. I cannot explain why I see this shape as a face rather than a pattern, but I do see a face, and this knowing is reliable.
+
+So non-conceptual reliability is already accepted in the human case. The objector must therefore explain: why is it acceptable in perception but not in "higher" cognition?
+
+The paper holds that there is no principled reason, only a prejudice about cognitive levels: we assume by default that perception is low-level and needs to be lifted by concepts, while reasoning is high-level and already conceptual. This hierarchy comes from the phenomenology of human cognition, not from the functional structure of knowing.
+
+3. BonJour's Clairvoyance Objection
+
+This is the strongest objection, and it must be treated seriously.
+
+BonJour imagines Norman: a person with a reliable innate clairvoyant ability, whose beliefs about the president's whereabouts are always true, but who has no reasons, no evidence, and does not even know that he has the ability. The intuition is that he does not know. So reliability is insufficient for knowledge.
+
+If this intuition holds, then non-conceptual AI's "knowing" is not knowledge either.
+
+The paper's response is to distinguish lack of reasons as a failure from lack of reasons as a constitution.
+
+Norman is a person with conceptual abilities. He could have checked, verified, and reflected on his own reliability, but he did not. His lack is negligence—an ability he ought to have exercised was not exercised. So the intuitive "does not know" is more accurately "believes irresponsibly."
+
+A non-conceptual system does not have conceptual abilities and fail to use them; it has no conceptual abilities at all. Its lack is not negligence but constitution.
+
+So BonJour's objection targets "having an ability and not exercising it," not directly "lacking the ability."
+
+But the paper must acknowledge the limit of this response. BonJour can insist: even if Norman could not have reasons, he still does not know, because knowledge requires the subject to be able to distinguish truth from luck. And a non-conceptual system equally cannot make this distinction.
+
+The paper's answer is that it can distinguish truth from luck functionally—through error detection, through calibration, through the success or failure of transfer. It cannot do so discursively. So the exact location of the disagreement is whether "able to distinguish truth from luck" should be read functionally or discursively. BonJour reads it discursively; the paper reads it functionally.
+
+The paper does not claim to have refuted BonJour. What it claims is that the disagreement has been precisely located, and that AI turns it from a thought experiment into an actual architectural choice.
+
+4. Failure Versus Constitution: A General Tool
+
+The distinction of the previous section deserves separate statement, because it is a generalizable tool.
+
+Many philosophical intuitions distinguish "having but not exercising" from "not having." But in the human case the two are always mixed together, because humans have all the relevant abilities. So our intuitions never had the chance to separate them.
+
+AI provides the first clear case of "not having": a system that does not negligently fail to give reasons but is constitutionally unable to give them.
+
+So many philosophical requirements of the form "ought to be able to" need to be re-examined: do they require the exercise of an ability, or its existence? If the former, a non-conceptual system fails to meet them but is not thereby defective; if the latter, it does fail, and this requires a different evaluation.
+
+The paper takes this to be a concrete contribution of AI to philosophy: it makes the application of the principle "ought implies can" require a distinction of levels.
+
+5. Positioning within the Literature on Non-Conceptual Content
+
+Evans, Peacocke, Crane, and others argue that perceptual experience has non-conceptual content: the content of experience exceeds the concepts the subject possesses. This dispute is long-standing, and the paper does not repeat it.
+
+The paper's contribution is two points.
+
+First, extending the dispute from perception to knowing. The existing literature discusses the conceptual character of experiential content; the paper discusses the conceptual character of cognitive structure—a different level, and one that allows the combination "conceptual interface, non-conceptual structure" (Chapter 3, section 2).
+
+Second, reversing the evaluative direction of the dispute. In perception, non-conceptual content is usually seen as "lower"—the unfinished form of concepts, awaiting elevation by concepts. The paper claims that in the AI case, non-conceptuality may be "higher"—it retains structure that conceptualization loses, and therefore exceeds conceptual knowing in fineness.
+
+So non-conceptuality is not the unfinished form of concepts, but possibly their surpassing form. This reversal needs the four-loss argument of Chapter 3, section 5 for support, which the paper has given.
+
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 5  The Identification Problem: How Do We Know It Differs from Us
+═══════════════════════════════════════════════════════════════════════
+
+1. The Systematic Bias of Translatability Criteria
+
+The mainstream criteria for judging "whether AI knows/understands" are: can it explain, can it give reasons, can it answer questions, can it be described in our concepts.
+
+All four test translatability. They therefore systematically exclude non-conceptual knowing—not because it does not exist, but because the tests measure something else.
+
+This is a circular criterion: it defines knowledge as translatable knowledge, and then finds that untranslatable systems have no knowledge.
+
+The paper points out the circle and argues for replacing the criteria. It should be noted that this is the same methodological error as "do not judge consciousness by verbal report," in two instances: using a particular form of expression to define a property that does not depend on that form.
+
+2. Four Functional Criteria
+
+Functional criteria test the function of knowing, not its form. The paper proposes four.
+
+First, counterfactual reliability. Does the system correctly track outcomes under intervention? This requires only the correctness of input-output relations under intervention, not concepts.
+
+Second, within-category discrimination. Inside human categories, can the system make systematic, truth-correlated discriminations? This generalizes the criterion of Chapter 3, section 1, and is the most important item, because it directly shows the structure is finer than concepts.
+
+Third, compression efficiency. Predictive accuracy supported per unit of internal resource. This requires no concepts, only measurement.
+
+Fourth, transfer without shared vocabulary. Between two domains with no shared conceptual vocabulary, can the system transfer? The design of this item is key: conceptual transfer relies on shared concepts, so transfer that succeeds without shared vocabulary is evidence of structural rather than conceptual character.
+
+None of the four requires the system to say anything.
+
+3. The Limits of Functional Criteria
+
+A limit must be acknowledged immediately: these four can establish "it knows," but cannot establish "its way of knowing differs from ours."
+
+Because a conceptual but unreadable system would pass all four. It has concepts inside; we simply cannot read them; its counterfactual reliability, within-category discrimination, compression efficiency, and transfer can all be excellent.
+
+So functional criteria cannot distinguish "non-conceptual" from "unreadably conceptual." This is a real limit, and the paper does not conceal it.
+
+4. Double Dissociation: An Operational Design
+
+To distinguish the two, a double dissociation is needed: find tasks where conceptual knowing dominates and non-conceptual knowing fails, and the converse.
+
+The advantage of conceptual structure comes from categories: categories make composition possible (assembling named parts in new ways), at the cost of compressing differences within categories.
+
+Non-conceptual structure does not have this trade-off: it can be fine everywhere, but has no nameable parts to compose.
+
+So the key is not absolute level but the trade-off pattern. The criterion the paper proposes is:
+
+Measure the system's "within-category discrimination" and "cross-category composition" across multiple pairs of categories, and check whether the two are negatively correlated.
+
+A conceptual structure (whether readable or not) should show a negative correlation: categorization makes composition easy and within-category discrimination hard; this is a structural trade-off.
+A non-conceptual structure should not show this trade-off: its fineness does not depend on categorization, so there is no such systematic trade-off between within-category discrimination and composition.
+
+The advantage of this criterion is that it measures a relation pattern rather than absolute levels, and is therefore not disturbed by "how strong the system is overall." A strong conceptual system will still show the trade-off; a weak non-conceptual system will still not.
+
+Its limit must be acknowledged: a system with concepts different from humans' may produce a different trade-off pattern, and thus confuse the judgment. So this criterion gives evidence, not proof. The paper handles the consequences of this limit in Chapter 6, section 5.
+
+5. Predicted Cognitive Profiles
+
+According to the above criteria, the paper gives two testable predictions.
+
+Current large language models: strong verbal explanation, moderate composition of named parts, weak fine spatial discrimination. This is a conceptual profile. And it fits the argument of Chapter 2—they are trained on human language and therefore inherit the conceptual protocol.
+
+Self-play and closed-loop control systems: superhuman evaluation accuracy, absent verbal explanation, weak transfer of explicit rules. This is a non-conceptual profile.
+
+This yields a directional prediction: as the proportion of non-linguistic training rises, systems with non-conceptual profiles will increase, and philosophical pressure will rise accordingly—because we will increasingly face systems that "obviously know and are obviously untranslatable."
+
+This prediction is falsifiable: if non-linguistically trained systems still show the conceptual trade-off pattern, the paper's characterization is wrong.
+
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 6  The Philosophical Consequences of Untranslatability
+═══════════════════════════════════════════════════════════════════════
+
+1. Epistemology: Reliabilism Moves from Option to Necessity
+
+If non-conceptual knowing is real, epistemology must accommodate "knowledge without justification." That is reliabilism.
+
+But the consequence is stronger than "adopt reliabilism": reliabilism ceases to be an optional position and becomes the only available framework for a class of knowers. For a system that cannot give reasons, internalism has nothing to say.
+
+So reliabilism's known problems move from philosophical puzzles to engineering problems. For example, "the generality problem" (when assessing reliability, into what type should the process be classified?) now becomes: at what level of description should this system be assessed? This is an actual architecture and evaluation question, not merely a conceptual analysis.
+
+The paper takes this to be a concrete contribution of AI to epistemology: it gives a dispute that long remained a thought experiment an actual place of adjudication.
+
+2. Philosophy of Science: Paradigm Revolution as Protocol Upgrade
+
+Chapter 3, section 6 argued that non-conceptual knowers do not undergo Kuhnian paradigm crises; crises occur only at the interface layer.
+
+The consequence is this: a science done by non-conceptual knowers will accumulate differently—no crises, but no teachable revolutions either. It can keep improving while humans cannot follow its reasons for improvement.
+
+This raises a sharp question: is a science without revolutions and without intelligibility still science?
+
+The paper's answer is: it is the production of knowledge, but not science in the human sense. And the qualifier "in the human sense" now needs to be taken seriously—it refers to a social practice centered on conceptual transmission, not to knowing as such.
+
+So the paper's conclusion is: we may gain knowledge and lose understanding. This is exactly the direction the starting point of this paper indicates, and it is not a degradation but a different form of knowing.
+
+3. Philosophy of Language: Meaning Decoupled from Use
+
+"Meaning is use" ties meaning to linguistic practice. If a system has knowing without language, then either it has no meaning (assimilationism), or meaning is broader than linguistic use.
+
+The paper takes the latter: meaning is "position in the cognitive structure," and linguistic use is only one expression of meaning.
+
+But the private language argument must be handled precisely. Wittgenstein's argument targets the normativity of rule-following: a language only one person understands has no criterion of correctness. Non-conceptual knowing does not require rule-following—it has reliability criteria (prediction error, transfer success or failure), and these criteria do not depend on a community.
+
+So the private language argument does not apply to non-conceptual knowing. But the paper therefore does not claim that "private language is possible"—non-conceptual knowing is not language. The paper claims only that non-conceptual knowing is possible, which is a weaker and more accurate thesis.
+
+4. Philosophy of Mind: Understanding Decoupled from Explainability
+
+Kant defined the understanding as the faculty of concepts; Hegel took the concept as the form of truth. This tradition binds understanding to concepts.
+
+The paper's position is: understanding is "a grasp of dependency structure capable of supporting counterfactual inference," and this grasp can be non-conceptual. Concepts are one encoding of grasp, not grasp itself.
+
+The consequence is that understanding and explainability come apart: a system can understand without being able to explain. There are already cases in humans (expert intuition, the skilled coping Dreyfus described), but AI scales it up—we will face large numbers of systems whose understanding exceeds humans' while their explanatory capacity is zero.
+
+This requires philosophy to abandon an implicit equation: depth of understanding = depth of explainability. This equation approximately holds in humans (because human understanding mostly passes through conceptualization), but it is not necessary.
+
+5. A Modest Conclusion
+
+The paper must acknowledge an irreducible limit: we may never be able to confirm that AI's way of knowing really differs from humans'; we can only confirm that it is untranslatable.
+
+The reason is Chapter 5, sections 3 and 4: functional criteria cannot distinguish non-conceptual from unreadably conceptual; the double dissociation gives evidence rather than proof, because a system with heterogeneous concepts may confuse the judgment.
+
+So "different" and "unreadable" may never be fully separable epistemically.
+
+The paper holds that this limit should be accepted rather than papered over with rhetoric. It is a discovery about our epistemic channels, not a failure.
+
+But there is an important practical consequence: practical urgency does not depend on this metaphysical adjudication. Whether AI's knowing is non-conceptual or unreadably conceptual, we face knowledge that cannot be examined. So the question of Chapter 7 holds in either case.
+
+This is a methodological choice of the paper: to base practical conclusions on weaker premises, so that they do not depend on unresolved metaphysical questions.
+
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 7  What We Are Building
+═══════════════════════════════════════════════════════════════════════
+
+1. Language Training Pulls AI Back Toward Conceptuality
+
+There is an irony here. The starting point of this paper holds that the breakthrough lies in AI becoming less like human philosophers; but the currently dominant training paradigm makes it more like them.
+
+Because the training data are human language, and language is the conceptual protocol. A model trained on language inherits not only vocabulary but also the granularity, boundaries, and modes of composition of conceptualization. It is pulled toward human epistemology rather than away from it.
+
+So the paper's directional judgment is: the breakthrough is more likely to come from non-linguistic training than from larger language models. This judgment is consistent with the profile prediction of Chapter 5, section 5.
+
+2. Directions of Non-Linguistic Training
+
+Four kinds of training do not require the conceptual protocol:
+
+Self-play (board games, formal systems)—the rules are given, but the evaluation structure need not be conceptualized.
+Sensorimotor closed loops (robotics)—representations directly drive actions and need not first be translated.
+Prediction in physical simulation (world models, joint-embedding-predictive architectures)—the goal is to predict abstract states rather than generate sayable descriptions.
+Direct modeling of scientific instrument data—the data come from instruments, not from discourse.
+
+What the four have in common is this: the cognitive structure need not pass through a low-bandwidth discrete channel. So the constraint of Chapter 2 is lifted.
+
+It must be marked that the paper does not claim these systems are already non-conceptual, only that they do not bear the constraint of conceptualization, and are therefore candidate sites of non-conceptual knowing. Confirmation requires the criteria of Chapter 5.
+
+3. A Design Dilemma
+
+There is a trade-off between transmissibility and cognitive capacity.
+
+To let humans examine, teach, and accumulate, conceptualization is needed. To retain fine structure, non-conceptualization is needed. And Chapter 3, section 5 argued that the four losses of conceptualization fall precisely where knowing's advantages lie.
+
+So this is not a trade-off that can be had both ways, but an architectural decision that must be made.
+
+The paper's suggestion is layering: keep the cognitive structure non-conceptual and do conceptual translation at the interface layer. But it must be acknowledged that the translation is lossy, and that the part lost is precisely where knowing's advantages lie.
+
+This yields a structural consequence that the paper takes to be its most important practical conclusion:
+
+We will never be able to fully examine our most powerful knowing systems.
+
+This is not a temporary technical limitation, not a problem that explainability research can solve. It is a direct consequence of the fact that knowing capacity comes from not bearing the communication constraint. Explainability research can reduce the loss, but cannot eliminate it, because eliminating the loss means re-imposing the constraint, and that would eliminate the capacity.
+
+4. Hybrid Systems and a New Philosophical Category
+
+A possible architecture is: a non-conceptual core + a conceptual interface + a translation-loss audit mechanism (recording which discriminations were lost in translation).
+
+This is not a solution but an honest compromise: it does not eliminate the loss, but makes the loss visible.
+
+And it requires a philosophical category that does not currently exist: the known untranslatable residue.
+
+Our existing categories are "intelligible" and "unintelligible," the latter treated as a defect or a mystery. But a third is needed here: we know it is there, know it works, know we cannot fully reach it, and know that this is not our negligence but a consequence of the architecture.
+
+This category has an analogue in human knowing—tacit knowledge is precisely a known untranslatable residue. But human tacit knowledge is limited in scale and interwoven with conceptual knowledge. AI may produce an untranslatable residue of enormous scale, separate from conceptual knowledge.
+
+So the paper's final suggestion is: philosophy should establish a category for "the known untranslatable residue" rather than continuing to treat it as an explainability problem to be solved. This is a concrete new task that AI brings to philosophy.
+
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 8  Conclusion
+═══════════════════════════════════════════════════════════════════════
+
+1. Restating the Thesis
+
+The form of human knowledge is partly shaped by a constraint: knowledge must be transmissible between subjects. Conceptuality—discrete, nameable, composable, shareable—is a product of this constraint, not the necessary form of knowing. The existence of tacit knowledge is itself evidence: the tellable part is precisely the conceptual, the untellable part precisely the non-conceptual.
+
+A system that can use knowledge without speaking it does not bear this constraint. Such systems already exist: animal perception, infants' object permanence, human tacit skill, and artificial systems trained non-linguistically and used in closed loops.
+
+Non-conceptual knowing is not new. What is new is the scale and precision it can reach. For the first time, it may exceed conceptual knowing in a domain we once thought required concepts—because conceptualization is lossy compression for transmission; it loses within-category structure, imposes boundaries that need not be natural, imposes parts that need not be separable, and imposes discriminations that need not be repeatable.
+
+And our philosophical criteria are centered on translatability, and therefore systematically fail to admit it.
+
+2. A Direct Answer to the Starting Point
+
+What the starting point of this paper asks is: what is the most notable breakthrough in future AI philosophy?
+
+The paper's answer is: not AI passing philosophy exams, not AI exhibiting consciousness, not AI reasoning like humans. It is AI exhibiting, in a domain we once thought required concepts, the profile of non-conceptual knowing—superhuman within-category discrimination, absent verbal explanation, and the disappearance of the trade-off pattern characteristic of conceptual structure.
+
+And the philosophical work this breakthrough requires has four items:
+
+First, replace the criteria of translatability with those of cognitive function (the four of Chapter 5, section 2).
+Second, establish a dissociation design that can distinguish "non-conceptual" from "unreadably conceptual" (the trade-off pattern measurement of Chapter 5, section 4).
+Third, separate justification from knowing, so that reliabilism moves from an optional position to a necessary framework for a class of knowers (Chapter 6, section 1).
+Fourth, establish a category for "the known untranslatable residue" (Chapter 7, section 4).
+
+None of these four concerns whether AI has a mind. They concern what determines the form of knowing. The paper takes this to be the direction that judgment indicates.
+
+3. The Limits of This Paper
+
+The following seven are the paper's weak points.
+
+First, Chapter 2, section 7 has addressed the strongest objection head-on (that compositionality has cognitive benefits independent of communication) and restricted the thesis to "conceptuality is the necessary form of examinable knowing, but not the necessary form of knowing." But this response depends on an unproven empirical assumption: that structure-sensitive inference can reach reliability equal to rule assembly. AlphaZero is a supporting instance, but one instance cannot establish generality. This is currently the paper's most substantive gap.
+
+Second, AlphaZero as an instance is a candidate, not a confirmation. Chapter 3, section 1 gives the confirming criterion (correlation of within-category discrimination with actual win rates), but the paper does not implement it.
+
+Third, the double dissociation gives evidence rather than proof. A system with heterogeneous concepts may produce a similar trade-off pattern, and thus confuse the judgment.
+
+Fourth, a self-referential tension: the paper uses concepts to describe the non-conceptual. Its five features, four criteria, and trade-off pattern are all conceptual characterizations. So strictly the paper does not describe what non-conceptual knowing "is like"—it only gives criteria for identifying it. This self-restriction is necessary: the paper does not claim access to the intrinsic form of non-conceptual structure, only to a method of identifying it from outside.
+
+Fifth, the predicted location of local superiority (domains dense in within-category discrimination, with unnatural boundaries and inseparable structure) has not been tested.
+
+Sixth, the paper does not address whether non-conceptual knowing is accompanied by phenomenal consciousness. The thesis does not depend on consciousness, so this silence is deliberate. But it must be declared: the paper makes no claim about "whether this knowing is experienced."
+
+Seventh, the paper extends the dispute about non-conceptual content from perception to cognitive structure, but the legitimacy of this extension requires more argument. The non-conceptuality of perceptual content and the non-conceptuality of cognitive structure may be different things, and the paper treats them as two levels of one family.
+
+4. Research Program
+
+Ordered by feasibility and diagnostic value:
+
+First, implement the within-category discrimination test. Take a set of instances that human experts judge equivalent, and check whether the system's discriminations are systematic and correlated with independently measured ground truth. This can be implemented in Go, medical imaging, materials classification, and other domains.
+
+Second, implement the trade-off pattern measurement. Measure the correlation between within-category discrimination and cross-category composition across multiple pairs of categories. This is the key to distinguishing non-conceptual from unreadably conceptual, and it does not require reading internal representations.
+
+Third, measure the cognitive profile of non-linguistically trained systems and compare it with linguistically trained systems. This directly tests the directional prediction of Chapter 5, section 5.
+
+Fourth, establish a method for the translation-loss audit. Record the discriminations lost in conceptual translation, making the untranslatable residue visible. This is the engineering realization of the suggestion of Chapter 7, section 4.
+
+Fifth, treat reliabilism's generality problem as an architecture problem: at what level of description should a system's reliability be assessed? This is a question that can be designed as an evaluation.
+
+5. A Final Word
+
+The title of this paper is "Knowledge That Need Not Be Spoken." This phrase needs one last clarification, lest it be misread as a praise of silence.
+
+The paper does not claim that silence is better. What it claims is that we have taken "must be able to say" as a necessary condition of knowing, while this condition in fact comes from our being knowers who need to transmit to one another. It is a contingent fact mistaken for a necessary form.
+
+AI's philosophical significance lies in that it lifts this condition for the first time, and thereby lets us see it. Having seen it, we face a choice: continue to require that all knowing be sayable, thereby giving up part of possible knowing capacity; or accept that part of knowing will forever be unsayable, and establish new categories for it.
+
+The paper chooses the latter. And it holds that this choice is not a compromise but honesty—because human knowing already contains an unsayable part; we have only never scaled it up, and never been forced to establish categories for it.
+
+Now we are forced to.
+
+
+═══════════════════════════════════════════════════════════════════════
+References
+═══════════════════════════════════════════════════════════════════════
+
+1. Tacit Knowledge and Non-Conceptual Content (Chapters 2, 4)
+
+Crane, T. (1988). The Waterfall Illusion. Analysis, 48.
+
+Evans, G. (1982). The Varieties of Reference. Oxford University Press.
+
+McDowell, J. (1994). Mind and World. Harvard University Press.
+
+Peacocke, C. (1992). A Study of Concepts. MIT Press.
+
+Polanyi, M. (1966). The Tacit Dimension. Doubleday.
+
+Schooler, J. W., & Engstler-Schooler, T. Y. (1990). Verbal Overshadowing of Visual Memories: Some Things Are Better Left Unsaid. Cognitive Psychology, 22. (cited in Chapter 3, section 8; the replicability of this effect is contested in subsequent literature.)
+
+2. Reliabilism and Its Objections (Chapters 4, 6)
+
+BonJour, L. (1980). Externalist Theories of Empirical Knowledge. Midwest Studies in Philosophy, 5.
+
+Goldman, A. (1979). What Is Justified Belief? In G. Pappas (ed.), Justification and Knowledge. Reidel.
+
+3. The Tradition of Concepts and the Understanding (Chapters 2, 6)
+
+Fodor, J. (1975). The Language of Thought. Harvard University Press.
+
+Hegel, G. W. F. (1812). Wissenschaft der Logik.
+
+Kant, I. (1781/1787). Kritik der reinen Vernunft.
+
+4. Philosophy of Language and Meaning (Chapter 6)
+
+Brandom, R. (1994). Making It Explicit. Harvard University Press.
+
+Wittgenstein, L. (1953). Philosophische Untersuchungen. Blackwell.
+
+5. Philosophy of Science (Chapters 3, 6)
+
+Kuhn, T. (1962). The Structure of Scientific Revolutions. University of Chicago Press.
+
+6. Skill, Expert Intuition, and Knowing-How (Chapters 2, 6)
+
+Dreyfus, H. (1992). What Computers Still Can't Do. MIT Press.
+
+Ryle, G. (1949). The Concept of Mind. Hutchinson.
+
+7. AI Systems and Training Paradigms (Chapters 3, 5, 7)
+
+Bender, E., Gebru, T., McMillan-Major, A., & Shmitchell, S. (2021). On the Dangers of Stochastic Parrots. FAccT '21.
+
+Ha, D., & Schmidhuber, J. (2018). World Models. arXiv.
+
+Lake, B., Ullman, T., Tenenbaum, J., & Gershman, S. (2017). Building Machines That Learn and Think Like People. Behavioral and Brain Sciences, 40.
+
+LeCun, Y. (2022). A Path Towards Autonomous Machine Intelligence. Technical report, Meta AI.
+
+Silver, D., et al. (2016). Mastering the Game of Go with Deep Neural Networks and Tree Search. Nature, 529.
+
+Silver, D., et al. (2017). Mastering the Game of Go without Human Knowledge. Nature, 550.
+
+(On specific empirical studies of the relation between AlphaZero's evaluation structure and human Go concepts, the paper gives only a criterion and cites no results; the relevant literature will be added after verification.)
+
+8. Structural Realism (Chapter 6, section 3: meaning as position within structure)
+
+Ladyman, J. (1998). What is Structural Realism? Studies in History and Philosophy of Science, 29.
+
+Worrall, J. (1989). Structural Realism: The Best of Both Worlds? Dialectica, 43.
