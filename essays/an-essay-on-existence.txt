@@ -1,0 +1,456 @@
+Things as Fallible Schemes of Demarcation
+— The Two Readings of the Question of "Existence," the Criteria of Demarcation, and a Constructibility Experiment
+
+
+Abstract
+
+This paper addresses two questions: Why are we accustomed to treating "things" as the basic units of existence? And beyond human existence-cognition, how else could the world be represented? The paper's position is this: things are neither the furniture of the world nor mere inventions of the mind, but fallible, multi-parameter schemes of demarcation executed by finite cognitive systems under the constraints of the world. The argument proceeds in five steps. First, a grammatical interrogation of the two questions uncovers at least six unproven assumptions, the most crucial being "existence is composed of units"; and "existence" itself is grammatically heterogeneous (Kant: existence is not a real predicate; Frege: existence is a second-level concept), so treating it as a whole that can be decomposed into units is already an unargued abstraction. Second, what finitude forces is selection—stopping discrimination at some scale—not reification; the underdetermined boundaries of clouds, heaps, and sand flows show that even in the best cases, "enduring bounded units" are not a formal necessity but a concrete cognitive scheme that may track the structure of the world. Third, the historical schemes for escaping "things" (Madhyamaka, process philosophy, field theory) all reintroduced units at a higher level; this history of failure should be read not as "demarcation is inevitable" but as "reification is stubborn"; more importantly, the diagnosis must be self-applied—saying that existence is "resolution" and that cognition and world are the two ends of an "interface" is itself another act of demarcation. The paper therefore abandons the absolute verdict of the "category mistake" and justifies the proposal by its fruits instead. Fourth, the criterion of good demarcation is compression and prediction (Dennett's real patterns); and the invariants across demarcation schemes—conserved quantities, symmetries, causal modules—are candidate evidence for the joints of the world, which makes "whether the world comes with joints" a question with empirical content. Fifth, "the basic units of existence" must be read on two levels: the absolutist reading (the units themselves in a frame of no reference frame) has no determinate answer, and the paper holds a contestable anti-realist position on it; the refined reading (whether the world comes with joints, and whether our demarcations are tracking them) is a live question in the contemporary scientific metaphysics, which the paper converts into a constructibility experiment—the convergence of demarcations among heterogeneous cognitive systems under the same worldly constraints would be evidence for joints, and divergence evidence for interface-relativity. The paper does not claim to abolish metaphysics; it moves the question from the absolutist reading to a position where it can be studied and adjudicated.
+
+Keywords: existence; individuation; schemes of demarcation; real patterns; natural kinds; cross-scheme invariants; constructibility; quantifier variance
+
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 1  The Question and Its Presuppositions
+═══════════════════════════════════════════════════════════════════════
+
+1. The Two Questions and Their Grammar
+
+The two questions this paper addresses are:
+
+1. Why are we accustomed to treating "things" as the basic units of existence?
+2. Beyond human existence-cognition, how else could the world be represented?
+
+Consider their grammar first. The two questions share a set of presuppositions. First, that "existence" can be talked about and can (at least metaphorically) be decomposed into "units"; second, that cognition is a kind of "representation," and that "representation" has a determinate semantics; third, that there is a standpoint "beyond human cognition" available for standing on. Not one of these has been argued for; they were carried in by the questions.
+
+The first presupposition hides a deeper problem. Whether the "exists" in "this cup of water exists," "the number 3 exists," and "pain exists" is univocal has been unsettled for two thousand years. Kant argued that existence is not a real predicate—"is" adds no content to a concept but asserts that the concept is instantiated; Frege went further and treated it as a second-level concept: the expression of existence is not a property of an object but a property of a concept ("the concept F is instantiated"). If this is right, then the phrase "the basic units of existence" spans different grammatical levels: at the level of objects, it asks "how many things are there, and by what boundaries are they counted"; at the mathematical level, it asks "whether some concept is instantiated"; at the phenomenal level, it asks "whether some experience occurs." Treating these as three instances of one "unit" question is itself an unargued abstraction. This scope restriction must be marked in advance: the criteria this paper offers (compression and prediction) apply mainly to the problem of individuation at the level of objects; the existence of mathematical objects and of experiences is touched on only when necessary.
+
+But the paper must immediately add a self-imposed constraint: pointing out that others have smuggled a stone under their foundations does not mean that I have smuggled none. Every argument I give below—including the words "schemes of demarcation," "finitude," and "world constraint"—must face the same scalpel. This reflexive vigilance is closer to the methodological core of the paper than any specific conclusion.
+
+2. Use and Mention: The Legitimate Scope of Transcendental Arguments
+
+The question "why do we treat things as units" requires a very late-arriving cognitive capacity: objectifying one's own default categories as one possibility among many. Only a system that can step back and examine the classification it is using as one classification among others can pose this question. This capacity is itself a philosophical fact worth recording; all the work of this paper is one exercise of it.
+
+Against this question, a common defense is to declare that "we cannot ask why existence must be carved into some things or other"—the reason being that any operation questioning demarcation is itself demarcating. The defense fails, and the reason is the confusion of use and mention. No operation of thought can be escaped within thought: using logic to question logic, using distinction to question distinction—all employ the very thing questioned. But "cannot be escaped in use" does not entail "cannot be interrogated as an object." A word never mentioned in ordinary speech can still be mentioned by linguistics; a logic that cannot be escaped in use can still be studied in logical grammar. Moving "demarcation" from the position of use to the position of mention and examining it as one possible operation among many is precisely another exercise of the capacity to "step back"—it works at "things," and it works equally at "demarcation."
+
+From this comes a more accurate characterization. Saying "we cannot help demarcating" has the same status as saying "we cannot help using logic": both are transcendental arguments, asking after the conditions of possibility of cognition and action, not an exit from metaphysics. Kant's transcendental arguments answer "how is experience possible," not "what is the world in itself"; treating transcendental conclusions as ontological verdicts is the most common overreach of transcendental philosophy. Hence the first lesson here: recursion has no natural terminus. Every assertion that "one more step back is impossible" is a stipulated stopping point, not a discovered terminus. The stopping point of this paper is also only a decision; Chapter 8 will mark what still lies beneath it.
+
+3. Surveying the Foundations: Six Unproven Assumptions
+
+Taking the container of the two questions apart, one can inventory at least six unproven assumptions.
+
+(1) "Existence" is a single concept. The grammatical evidence of the previous section says otherwise. The consequence of this assumption is to compress heterogeneous inquiries into one question and then declare it insoluble.
+
+(2) The world precedes and is independent of cognition. No one has ever checked this from outside cognition; yet it is used as a foundation. Note that this assumption is double-edged: realists use it and anti-realists deny it, and neither side can give a verdict from outside cognition. The paper's treatment is to demote it to a working assumption: in the later argument that "the world constrains demarcation," it is introduced in a testable way, not an assumed way.
+
+(3) The function of cognition is "representation." The representational metaphor carries problems of its own: representation needs a theory of content, needs normative standards (how to distinguish correct from incorrect representation), and needs an account of the correspondence to what is represented—and none of these comes free. The paper replaces it with "schemes of demarcation," without claiming that the replacement is more "true," only that it is more operational: a scheme of demarcation has inputs (flux), operations (distinction and coarse-graining), outputs (units), criteria (compression and prediction), and failure modes. This quintuple can be studied.
+
+(4) Existence is composed of units. This is the most crucial and the most hidden assumption, and the paper's main target: Chapters 2 and 3 prove that it is not a necessity of finitude, and Chapter 6 gives its two readings.
+
+(5) "Humans" possess a single cognitive structure. Infants, people blind from birth, speakers of different language families, and people with different neurological profiles do not demarcate alike: infants' object permanence depends on cohesion cues, different languages carve mass and individuals differently, and the blind delimit "things" more through touch and action loops. This uniformity assumption must be suspended. When the paper speaks of "our demarcation," it means a family of schemes that appears early in development and is roughly stable across cultures, not a unified structure.
+
+(6) There is a thinkable standpoint "beyond cognition." To think is to cognize; we cannot think "how it is outside cognition." But this critique is double-edged: it applies equally to any knowledge claim about "how the world is in itself"—including "the world has no joints." The paper strictly observes this constraint, and in Chapter 5, section 5 gives the only workaround it allows: from a standpoint within cognition, using cross-scheme convergence as a clue.
+
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 2  The Finitude Argument and Its Limits
+═══════════════════════════════════════════════════════════════════════
+
+1. Evidence from Multiple Independent Levels
+
+"Things" are not an invention of philosophy. They are given at several mutually independent levels.
+
+Perception and development: before learning language, infants already show expectations of object permanence—reaching for occluded objects, requiring continuous trajectories and a unique history; the basis of their individuation is a specific set of cues: boundaries, cohesion, continuous motion, contact causality. When a cue is violated (one object appears to split into two, or two objects appear to merge), the expectation breaks. Spelke's core-knowledge hypothesis characterizes these as cognitive structures that appear early, operate across domains, and need not be learned; Xu and Carey's violation-of-expectation experiments turned individuation itself into a measurable object.
+
+Language: noun categories and subject–predicate grammar express the world as "a something plus its properties." Different languages carve mass nouns (water, sand) and count nouns (cup, stone) differently, but the template "individual plus property" is universal.
+
+Counting and individuation: counting presupposes individuation—without the things that "one, two" count, arithmetic has no application. That Frege had to find a bearer for numbers in "concepts" is the philosophical echo of this dependence: first the countable, then number.
+
+Action: we individuate a "thing" often because it affords one complete grasp. A hammer is "one thing" not by a decree of the world but because it fits a hand; the body scale of an animal sets the scale of its "things"; Ballard's animate vision shows that segmentation serves the action about to be executed, rather than segmenting first and acting afterwards.
+
+These four levels—perception, grammar, arithmetic, motor control—are independent of one another, yet they point to the same output: the world is pre-carved into "things." This convergence is itself an important empirical fact, but its meaning is exactly what is at issue.
+
+2. An Attractive Position: Existence as Resolution
+
+Facing this evidence, a powerful position deserves to be stated fairly before it is criticized. It holds: "things" are parameters of the cognitive interface, not constituents of the world. A cognitive system is like a screen of finite resolution: it discretizes the continuous world into pixels, and then mistakes the pixels for the world's bricks. The question "what are the basic units of the world," on this view, is like asking "what is the original resolution of the source image"—if the world at the fundamental level has no resolution at all (no built-in discrete units), the question has no determinate answer, and is even a category mistake: it asks a property of the interface as a property of the world. (This "resolution screen" is not a standard metaphor from the history of philosophy but an image the position constructed for itself; the paper states it first as the position understands itself, and Chapter 5 will rebuild it.)
+
+The position has three strengths. First, it has the finitude argument: any finite cognitive system must discretize, must ignore, must stop at some scale. Second, it has a history of failure: for two thousand years every scheme for escaping "things" has failed (Chapter 3). Third, it has explanatory power: it explains why question one has only an anthropological answer and no metaphysical one.
+
+This paper was once attracted to the position. But it has three defects: first, the finitude argument proves less than it needs (section 3 of this chapter); second, its self-application diagnosis cancels its own absolute verdict (Chapter 3, sections 3–4); third, its central image—the pixel—presupposes the very conclusion it is not entitled to presuppose (Chapter 5, section 1).
+
+3. Selection and Reification: A Crucial Distinction
+
+Taken apart, the finitude argument mixes two different propositions.
+
+Selection: any cognitive system must ignore some differences and stop discriminating at some scale. This is a necessity of finitude. A thermostat stops discriminating further differences of temperature at its threshold, yet thereby acquires no ontology of a "two-valued world."
+
+Reification: freezing flux into bounded, persisting, re-identifiable units. This is not a necessity of finitude.
+
+Finitude forces the former, not the latter. A system can output only continuous gradients of response (like some simple regulatory systems) without individuating anything at all. Once the two are separated, the real conclusion of the finitude argument emerges: it proves that humans demarcate like this, not that any finite system must demarcate like this.
+
+The details of developmental psychology side with this reading. Infants' "object" output depends heavily on cues like cohesion: sand heaps and liquids do not automatically achieve object status; the expectation of object individuation is broken by situations where "one object masquerades as two," showing that individuation is not pure perceptual cutting but a contentful, fallible hypothesis system. Developmental research even shows that infants' individuation of "objects" and their individuation of "persons" do not coincide early on—the latter depends on face and agency cues. So the scheme of "things" is domain-specific, not a general carving of being.
+
+4. Counterevidence from Ordinary Ontology: The Problem of the Many
+
+More direct evidence comes from within philosophy. Unger's "problem of the many" (clouds, heaps, the tabby cat) shows that even the most typical "things" have underdetermined boundaries. Where is the boundary of a cloud? Which droplets of vapor count into the cloud seems to be decided by no fact; is the tabby cat identical with the set of its every hair, or with the set "cat minus one hair"? These cases show: even when a cognitive system has decided to reify, the boundaries of reification are not uniquely fixed by the input. The sorites paradox gives the same conclusion from another direction: under continuously accumulated variation, "where to cut" has no natural answer, and any cut requires a stipulation.
+
+This shows that reification is not a formal consequence of finitude but an additional, contentful decision: choosing a cut where the input underdetermines. The world does not feed ready-made objects to cognitive systems; cognitive systems project boundaries within what the world allows, and then accept correction.
+
+5. An Objection and Its Reply
+
+One might say: predictive pressure still forces reification—a system that must predict the future must track "what will persist," and the persisting things are "objects."
+
+The reply has two layers. First: finite systems do need some persistence tracking, but tracking persistence is not the same as reifying the persisting into "material substances." Event-centered schemes (taking enduring processes as units), process-centered schemes (Whiteheadian "actual occasions"), and field-centered schemes (taking standing waves as units) can equally accomplish persistence tracking. As engineering, systems that organize prediction by "events plus processes" can succeed as well as systems that organize prediction by "objects." Second: hence finitude plus predictive pressure forces "some persistence structure," not "substance-style units." The latter is a contingent choice of our evolutionary lineage; it happened to succeed, but its success does not prove its necessity.
+
+The conclusion of this chapter is therefore modest, and it is all the finitude argument can give: finitude forces selective coarse-graining; the human scheme of reification is a contingent solution under the constraints of senses, action, grammar, and resources. This suffices to answer question one (why "we" are like this), but it cannot support the stronger verdict—that the "unit question" is a category mistake. To support that verdict another premise is needed: that the world simply comes with nothing corresponding to "units." That premise is usually supplied by the pixel analogy—and the crack is hidden there (Chapter 5).
+
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 3  The Failed History of Escaping Things, and Self-Application
+═══════════════════════════════════════════════════════════════════════
+
+1. A History of Failure
+
+Every scheme in the history of philosophy that tried to escape "things" reintroduced them at a higher level.
+
+Madhyamaka holds that all dharmas lack intrinsic nature and that "emptiness" pervades everything. But "emptiness" gets spoken of in the treatises as an ultimate something, and "dependent origination" as a net threading through all things; and when Nāgārjuna says in the Mūlamadhyamakakārikā that "emptiness too is empty"—emptiness itself is empty—he has already conceded the danger: any category used to escape reification, once named, becomes a new thing. That this self-purification within Buddhism lasted over a thousand years is precisely evidence of how stubborn the tendency to reify is.
+
+Process philosophy replaced substances with events. Whitehead's "actual occasions" are bounded, nameable, countable units; the first step by which "process" enters a theory is being individuated.
+
+Field theory is the most modern attempt: the basic being of the world is fields, and "particles" are only excitations of fields. But the moment field theory needs to measure, to calculate, to deliver experimental predictions, it must pick points, take intervals, define countable excitations—the continuous field is re-discretized. Interestingly, the later development of quantum field theory delivers a subtler lesson: particle ontology fails at the deepest level, yet in effective theories, phonons, holes, and other quasiparticles—these "non-fundamental things"—are perfectly legitimate, perfectly measurable, fully causal participants. The "thing" was not dethroned; it was re-licensed—and the license states its scale of applicability.
+
+This history of failure is important empirical material. But its meaning needs a precise reading.
+
+2. The Correct Reading: Persistence Is Not Necessity
+
+A natural reading is: these schemes all failed, which shows that the act of "demarcating" itself is locked in place, and the unit question has no way out. This reading is too fast, and it slips at least twice.
+
+First slip: from "stubborn" to "inevitable." The history of failure shows the tendency to reify is stubborn—each time a new category replaces an old one, the new category itself is treated as ultimate. But stubbornness is not inevitability. Stubbornness is a habit of history, not a necessity of logic: a tendency recurring across two thousand years of attempts may be because it is deeply rooted in cognitive architecture, or merely because every escapee still thinks about "escape" in terms of "units"—still using the very tool he means to discard. The second explanation agrees with Chapter 1's use-and-mention analysis: what may have failed is not "escape is infeasible" but "the formulation of escape reified the escaping itself."
+
+Second slip: aiming the diagnosis at others, not at oneself. If the stubbornness of reification is a universal diagnosis, it must be applied to the diagnostician. The resolution position says that "existence" is "resolution"—resolution is a nameable, countable parameter; it says "cognitive system" and "world" are the two ends of an interface—system and ends are bounded units; it treats "finitude" as an independent constraint variable—a constraint is a thing. By its own diagnosis, "existence as resolution" is not an exit but another change of pixel shape: replacing "thing" with "resolution," and "substance" with "interface." The bullets aimed at Buddhism, Whitehead, and field theory all strike the theorist in his own back.
+
+3. The Dilemma of Self-Application and a Third Way
+
+This self-application is not decorative criticism; it forces the resolution view to choose between two unwelcome roads.
+
+The first: self-exemption. Declaring that "cognition," "world," and "interface" are exceptions—they are not reified units but frameworks prior to reification. But this contradicts the position's anti-absolutist premise: by what right are these categories exempt from the diagnosis that "all categories are interface parameters"?
+
+The second: self-devaluation. Admitting that it too reifies, its own verdict ("the unit question is a category mistake") also demotes to an interface parameter, becomes just one scheme among many, without privileged status. A position that claims to reveal "the interface character of all demarcations" cannot simultaneously treat the line it has drawn as a real boundary.
+
+This paper takes the third way: admitting that this is a proposal justified by its fruits rather than by its diagnosis. The legitimacy of displacing the "things" question does not come from the old question being "illegitimate" (that absolute verdict has been abandoned) but from the researchability of the new position: it moves a question from a place where adjudication is impossible (absolute units in a frame of no reference frame) to a place with criteria, fallibility, and progress (which scheme compresses more, predicts better, and is robust across scheme comparisons). Displacement is a philosophical action, and philosophical actions need defense—the defense is given in Chapters 4 through 7.
+
+Handled this way, the history of failure acquires its real value: it is no longer the weapon that "proves everything futile" but a curve that must be explained—every new scheme becomes entrenched. A theory of demarcation that includes an entrenchment stage is more honest than one that pretends it will not entrench. The experimental design of Chapter 7 will turn this stage into a measurable quantity: after how long a deployment does a new system's demarcation begin to rigidify?
+
+4. The Conclusion of This Chapter
+
+Finitude forces selection, not reification; the history of failure shows reification is stubborn, not that demarcation is inevitable; the self-application of the diagnosis cancels the absolute verdict and leaves a displacement justified by fruits. At this point, "existence as resolution" as a position has been weakened to its true height: it is an illuminating metaphor, not a metaphysical verdict. The paper now presents its alternative directly.
+
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 4  The Core Thesis: Things as Fallible Schemes of Demarcation
+═══════════════════════════════════════════════════════════════════════
+
+1. The Anatomy of a Demarcation Scheme
+
+The paper's core thesis consists of three propositions; this section gives the first: things are schemes of demarcation—neither the furniture of the world nor mere inventions of the mind.
+
+To make this proposition clear requires dissecting the concept of a "scheme of demarcation." A scheme of demarcation is not just the act of cutting the world into blocks; it is a contentful, multidimensional hypothesis system containing at least four components.
+
+Persistence conditions: the scheme commits to what counts as "the continuation of the same thing." Is the stone across time still "that stone"? After being cut in two? After melting? Every scheme carries a persistence criterion, and the persistence criterion can fail: the fallibility of demarcation first shows itself here.
+
+Criteria of identity: the scheme determines under what conditions two spatiotemporal segments belong to the same individual. This shows itself in cases of multi-object occlusion, fission, and merger.
+
+The logic of kinds: the scheme determines what kind a thing belongs to, and therefore which counterfactuals are meaningful. "This is a glass of water" means it has the inferential properties of water—it spills, is drinkable, freezes at zero. The logic of kinds is the inferential packaging of a scheme.
+
+Error modes: the scheme determines what counts as its own failure. Treating salt as sugar is an error at the level of kinds; treating one glass of water as two objects is an error at the level of individuation. A scheme without a built-in error mode is not a scheme; it is an illusion.
+
+So a "thing"—say, "this glass of water"—is neither a primitive constituent of the world nor an arbitrary smear of the mind, but the packaged execution of these four commitments. It is far higher-dimensional than "a resolution": resolution is a scalar, while a scheme of demarcation is a structured, fallible, parameterized hypothesis system.
+
+2. Demarcation Errors and the History of Science
+
+"Fallible" is not a rhetoric. The history of science is, to a large extent, the history of demarcation errors.
+
+Phlogiston theory and caloric theory carved erroneous individuals: they treated "phlogiston" and "caloric" as persisting, transferable substances, and these substances were vetoed by the world—Lavoisier's oxygen theory did not discover new facts; it revoked an individuation. Heat is not a flow of material, so the persistence conditions of the unit "caloric" proved empty.
+
+The species problem displays a demarcation dispute still in progress: are species natural kinds or historical individuals? Every revision of biological taxonomy (from morphological to biological species concepts, to phylogenetic species concepts) is a replacement of individuation criteria, not a simple addition of facts. The same analysis of demarcation errors applies to "planets" (Pluto's demotion did not discover new facts; it revoked a scheme) and to "emotions" (the six-category division of basic emotion theory is being replaced by dimensional theories). The third case—"the gene"—deserves separate development, because it compresses three replacements of criteria into one century, each presenting the full form of a demarcation error.
+
+Step one: Mendel's "factors" (Mendelian factors). In 1866, Mendel inferred from the statistical ratios of pea crosses—the 3:1 segregation law—that traits are determined by paired discrete "factors." The unit is purely inferential: no location, no material carrier, not findable under a microscope; all its content is given by the mathematical behavior of offspring ratios. As a scheme of demarcation, its individuation criterion is "the statistical pattern of segregation and combination." The scheme was extremely successful, predicting decades of crossing experiments; but its "unit" was in principle undiscoverable, because it was not defined in discoverable terms at all.
+
+Step two: the cistron. In the mid-twentieth century, Benzer redefined the gene with the "cis-trans complementation test": put two mutations into the same cell; if they fail to complement—fail to restore function—in trans configuration (one mutation on each of the two homologous chromosomes), they are judged members of the same functional unit. The gene thereby changed from "a unit of calculation" to "a functional interval carved by the complementation test," and the individuation criterion changed from statistical hereditary behavior to the failure mode of a test. Note the nature of this replacement: the predictions of the classical gene scheme were fully retained; what was revoked was not the content but the criterion.
+
+Step three: the transcription unit in the era of alternative splicing. Molecular biology wrote the gene as a nucleotide sequence—a transcription unit encoding one polypeptide. But the sequence era made the boundaries fail again: alternative splicing lets one segment of sequence produce dozens of different protein products; overlapping genes let one segment belong to two "genes" at once; trans-splicing and non-coding transcription make "does this stretch of DNA count as one gene?" often a judgment with confidence annotations in genome annotation, rather than a reading. The philosophy of biology has developed a pluralism of gene concepts in response (for example Moss's distinction between "gene-P" and "gene-D"; Griffiths and Stotz give a systematic survey): the "gene" as a predictive instrument and the "gene" as a developmental resource are two different units that merely happen to share a word.
+
+Three replacements, one lesson: no one ever "discovered the particle Mendel had in mind," because that particle was never defined in discoverable terms in the first place. What changed was the individuation criterion; each replacement retained the old scheme's successful predictions and revoked its ontological commitment. This is the complete form of the demarcation error: the error lies not in the truth of sentences but in the scheme itself being vetoed by the world.
+
+These cases together show: demarcation can err, and progresses by changing schemes. Any theory that cannot accommodate demarcation errors cannot explain why science progresses—if all schemes are merely interface parameters, there is no such thing as "demarcating wrongly," yet the death of phlogiston is a fact. Likewise, such a theory cannot position itself between "all schemes are interface parameters" and "some schemes fail catastrophically."
+
+3. World Constraint: Affordances as Structural Evidence
+
+Is demarcation therefore arbitrary? No. The paper's second proposition: demarcation is constrained by the world, and constraint is structure.
+
+The most direct evidence is action. You cannot successfully grasp a stone as if it were water: the fingers close, the stone sits unmoved, the water runs between the fingers. Different schemes lead to vast differences in the success of action, and the world differentially vetoes some schemes—whatever can differentially veto schemes is something structured. This is an inference from action to reality: the evidence for structure lies not in the passivity of perception but in the success–failure differential of action.
+
+Gibson's concept of affordances expresses exactly where this structure is located: an affordance is neither in the subject (it is offered by the environment to any suitably equipped actor) nor in the object (it is defined relative to the actor); it is a relational real fact. The "sittability" of a chair is not in the wood, nor in the sitter's wishes, but in the relation between the scale of the wood and the scale of a body. Affordances are the contact surface between demarcation and the world: schemes of demarcation can distinguish good from bad because there are relational structures like affordances keeping score.
+
+4. Co-Constitution and Tracking: Genesis Does Not Adjudicate Ontology
+
+Schemes of demarcation originate in cognitive need—this is a genetic fact. But genetic origin does not exclude ontological tracking. Evolution could perfectly well have tuned our demarcations to the joints of the world, because tuning has adaptive payoffs: an acting system that cuts along the joints of the world outlives one that cuts wildly. Predators demarcate by "prey"; primates demarcate by "branch gaps"; these schemes were retained because they align with the causal structure of the environment.
+
+So the fact that "units originate in cognitive need" has two readings, and the paper insists on their distinction. The constructivist reading: units are projected onto the world by the mind, and the world as it is in itself is indifferent to units. The tracking reading: units are the solution to which cognitive systems converge under the constraints of the world, and their success is precisely evidence that structure exists. The paper adopts the tracking reading, for two reasons.
+
+First, success in action is evidence of tracking, not of pure construction. If a system organizes its action by certain units and the action keeps succeeding, the most economical explanation is that those units correspond to real differences in the environment—this is isomorphic to inference to the best explanation in scientific realism.
+
+Second, co-constitution is not absence of structure, and relationality is not mind-dependence. Affordances are relational, but one of the relata (environmental structure) does not depend on mind. "The known" is co-constituted; "the knowable" is not. This distinction preserves all of the paper's theses while leaving room for realism.
+
+5. The Criterion: Compression and Prediction
+
+The third proposition supplies the criterion. Dennett's "real patterns" provides the missing yardstick: a pattern is real not because it is engraved in the bottom layer of the world, but because it is a projection of a real pattern—that is, from a more economical descriptive standpoint it supports shorter descriptions and more accurate predictions. The reality of a cloud is less than that of a molecule, but the cloud's pattern is real under the descriptive standpoint of meteorology, because compressing and predicting by "cloud" pays.
+
+Applied to demarcation: a scheme is good in that it is compressible (encoding the same phenomena with less information) and predictable (retaining inferential power in new cases). Resolution-relative, but not arbitrary—there are good schemes and bad schemes, and goodness is scored objectively by compression and prediction. Phlogiston's scheme was beyond rescue, because the world encoded by it failed at prediction; the oxygen scheme won, because the world it encoded was more compact and inferentially stronger.
+
+This criterion needs no metaphysical commitment to "the one correct unit," yet distinguishes "useful demarcations" from "failed demarcations." It converts the "things" question from a question of ontological verdict into a question of cognitive science—one that can be evaluated, compared, and improved. Notably, this criterion has a strict technical counterpart in the algorithmic-information tradition (minimum description length, Solomonoff induction), so it is not merely a philosophical intuition but a program with a mathematical skeleton. Ladyman and Ross's "rainforest realism" is a generalization of the same idea: objects, events, chances, and even selves all acquire their eligibility for reality by this standard—substance ontology thereby yields to structure ontology.
+
+6. Parallel Support from Physics: Scale-Relative yet Objective Units
+
+The paper is not alone: physics has long since supplied a mature parallel version of this thesis.
+
+Quantum field theory abandons particle ontology at the deepest level, yet quasiparticles (phonons, excitons, holes) are perfectly legitimate "things" in their respective effective theories: they have well-defined mass, lifetime, and interactions; they can be counted, detected, and produce measurable effects. No physicist refuses to say "phonons exist" on the ground that "phonons are not fundamental in the deeper description."
+
+Wilson's renormalization group explains how this works: physical systems have different effective descriptions at different scales, and the good descriptions are those that remain stable under changes of scale. Units are scale-relative—phonons are real at the scale of a cold crystal and meaningless at the Planck scale; but scale-relativity is not arbitrariness, because "which structures are stable at which scales" is a fact about the world, not a convention.
+
+Anderson's "More Is Different" gives the philosophical summary: at different levels of organization there are different levels of "things" and "causes," and the higher level is not a trivial stacking of the lower. The paper's demarcation-scheme thesis is the philosophical formalization of this physical lesson: things are scale-relative, fallible, world-constrained schemes of demarcation; and "what is the basic unit of existence" already has a correct formulation within physics—"at which scale, which individuation yields optimal compression and prediction."
+
+This parallel support has an additional benefit: it shows that the paper's position is not a defensive retreat ("since no absolute unit can be found, retreat to relativity") but a constructive position with a proven exemplar. Physics defeated absolutism about units with scale-relative individuation without sliding into anti-realism; this is exactly the route this paper takes on the more general question of "things."
+
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 5  Cross-Scheme Invariants: Rebuilding the Pixel Metaphor
+═══════════════════════════════════════════════════════════════════════
+
+1. The Directional Error of the Pixel Metaphor
+
+The pixel analogy is the central image of the resolution position, but it was used in the wrong direction. The image was constructed by the position for itself (Chapter 2, section 2); it is not an inheritance from the history of philosophy. Constructing images is a legitimate philosophical operation; the question is only what one does with it. Using it to argue "the unit question is meaningless" is equivalent to presupposing "the world has no resolution at the fundamental level," which is the very question at issue. For digital source files, "the original resolution of the source image" makes perfect sense—asking what resolution a photograph comes with is legitimate; the answer simply varies from file to file. Likewise, whether the world at the fundamental level is continuous or discrete, and whether it comes with natural-kind structure, is an open question in physics and scientific metaphysics: among the candidate theories of quantum gravity, some promise discrete structure and some do not; the spectrum of elementary particles and the symmetry groups are already partial answers this world gives to the question of "what it comes with." The entire force of the analogy depends on this unresolved question, and the resolution position used it to presuppose the conclusion—smuggling anti-realism into the very definition of "resolution units."
+
+This chapter does not discard the metaphor; it turns it around.
+
+2. Cross-Resolution Invariants
+
+The pixel metaphor contains a neglected yet most valuable part: change the screen, and the pixels change, but certain features persist across resolutions—edges, topology, contrast structure. Whether an image is enlarged or shrunk, the fact that "there is a boundary here" is unchanged; whatever the color depth, the fact that "these two regions differ in contrast" is unchanged. These invariants are properties of the signal, not parameters of the screen. The worse the screen, the more invariants are lost; but what persists is precisely the content.
+
+Taking this observation seriously to the end yields not "the unit question is abolished" but a sharper, more researchable question: if certain structures persist under different cognitive systems and different schemes of demarcation—conserved quantities, symmetries, causal modules—then what persists is the joints of the world. This is exactly the position of structural realism (Worrall, Ladyman): what scientific theories retain through ontological revolutions (phlogiston replaced by oxygen, ether replaced by fields) is mathematical structure; our knowledge of the world is knowledge of structure.
+
+3. Invariants and the Joints of the World
+
+This line of thought can be made further operational. Noether's theorem supplies a ready-made model: every continuous symmetry corresponds to a conserved quantity—symmetry is "an operational structure invariant under transformations," and the conserved quantity is "a quantity invariant under processes." The pairing of a transformation group with its invariants is the strict form of the concept of "joints." Transplanting this pairing to the demarcation problem: the profile of the world revealed by a scheme of demarcation is the set of structures under which it holds constant; and the invariants shared across schemes are the common skeleton of all profiles.
+
+Hence "the joints of the world" acquires a workable definition: it is the structure that remains invariant across the widest range of replaceable schemes of demarcation. This definition does not promise unique joints (the paper here parts company with structural realism—the latter's structure is unique, while the paper's invariants are relative to a family of schemes), but it promises that the joint question has empirical content.
+
+4. Confronting the Interface Theory
+
+The strongest opponent on this route is the interface theory of perception. Hoffman and others hold that evolution shaped perception to be a user interface, and that the interface hides the real structure of the world, as desktop icons hide the bytes of files; hence perceptual space, objects, and causality are not properties of the world but conventions of the interface. The prediction of interface theory is this: systems with different evolutionary histories and different sensory modalities can have entirely different "objects," and there is no pressure toward cross-system convergence—icons need not imitate one another.
+
+The paper's convergence criterion can test exactly this prediction. If interface theory is right, then heterogeneous systems facing similar tasks and living under the same environmental constraints should show no convergence in their demarcation structures; if the world has joints (and tasks must track them to succeed), convergence should appear—above all convergence in deep structure (conservation, symmetry, causal modules), while surface parameters (resolution, modality) diverge. The experimental design of Chapter 7 turns these two predictions into an operational comparison.
+
+Interface theory has a retreat: similar tasks produce similar interfaces, independent of the world. The retreat can be granted, but it concedes the indirect operation of world constraint—tasks exist because environmental structure makes certain actions possible. At that point the dispute degenerates into "direct tracking or indirect tracking," and the status of convergence as evidence is unaffected.
+
+An ally should also be noted: Rovelli's relational quantum mechanics holds that quantum states are relative to relations between observers, and that "properties" are realized only in interaction. This relational ontology is radical—relations precede relata—but it is not anti-realism: that the world is made of relations does not mean the world depends on mind. The paper's "co-constitution of schemes of demarcation and the world" is the cognitive-level version of the same lesson: units are relational (relative to schemes), but the invariance across schemes is objective.
+
+5. Dissolving the Epistemological Contradiction
+
+At this point an epistemological contradiction inside the resolution position can be dissolved: it denies on the one hand that a standpoint "beyond cognition" is thinkable (the double edge of assumption six in Chapter 1), and asserts on the other that "the world does not come with boundaries." These cannot both be held—you cannot know that the world has no joints while denying a standpoint outside cognition. To assert the absence of joints requires a standpoint belonging to no scheme, from which to compare schemes with the world; and that standpoint is precisely admitted not to exist.
+
+At most one can say: "we currently cannot distinguish the joints of the world from the joints of the interface." This is a far milder skeptical thesis; it does not support the verdict of "category mistake," but it supports an honest research program: the joint question is open, and cross-scheme invariants are the clues leading to it. The pixel metaphor thus changes from an instrument for "abolishing the question" into an instrument for "approaching the joints." This inversion is the whole point of the chapter: the same metaphor, opposite directions—one a despairing argument, the other a method.
+
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 6  The Two Readings: Absolute Units and the Joints of the World
+═══════════════════════════════════════════════════════════════════════
+
+1. Oscillating between the Error View and the Answer View
+
+At this point the resolution position's greatest internal ambiguity can be addressed. It oscillates between two roles: as an error theorist, it says the question "what are the basic units of existence" is a category mistake, wrongly posed; as an answer theorist, it answers the question cleanly and crisply—"units are interface parameters," "the world does not come with boundaries," "below the pixels there is no source resolution." But a question that can be answered is not a category mistake: the precondition of answering a question is that it makes sense. The cost of the ambiguity is a double immunity—when needed it says "the question is meaningless" to evade counterexamples, and when needed it says "the answer is relative" to deliver conclusions. The paper abandons this oscillation and splits the question into two readings, taking a stand on each.
+
+2. The Absolutist Reading: A Contestable Anti-Realist Position
+
+The absolutist reading asks: "What are the basic units themselves, in a frame of no reference frame?" The paper's position on this reading is: it has no determinate answer.
+
+The nature of this position must be marked at once. Saying it "has no determinate answer" is not a semantic verdict ("the question is meaningless") but a substantive anti-realist position—anti-realism about absolute units. It holds: "units themselves" that hold under all reference frames and all schemes of demarcation do not exist. As a substantive position, it can be debated and refuted—for example by the invariant argument of Chapter 5: if cross-scheme invariants (conserved quantities, symmetries) are the reasonable explication of "absolute units," then the absolutist question does have an answer ("yes—they are structures, not things"). The paper accepts the possibility of this objection and notes that it connects the absolutist and refined readings: anti-realism about absolute units does not conflict with realism about structural joints—provided "unit" is reinterpreted as "invariant structure" rather than "the smallest thing."
+
+3. The Refined Reading: A Live Question
+
+The refined reading asks: "Does the world come with joints? Are our demarcations tracking them?" This reading is intact, and it is precisely the live question of contemporary scientific metaphysics. Natural kind theory debates whether the world's categories are objective (why induction over members of a kind projects); the species problem debates biology's criteria of individuation (whether biological species are classes or individuals, single criterion or plural); structural realism debates what survives through revolutions. These questions have progress, criteria, and counterexamples—they are not the zombie question of "two thousand years without a solution" but live questions with methodology. What the resolution position abolished is actually the straw man—the absolutist reading; the question that is truly alive, it never answered.
+
+4. A Dialogue with Three Metametaphysical Positions
+
+The two readings need to be confronted with three positions of contemporary metametaphysics to fix their place.
+
+Carnap's distinction between internal and external questions is the closest predecessor. Internal questions ("Is there anything smaller on this table?") are answered within a framework by experience or logic; external questions ("Should we accept the framework of things?") are not cognitive questions but practical ones—pragmatic decisions about adopting a linguistic framework. The paper's absolutist reading does resemble Carnap's external question, but the paper rejects his semantic diagnosis: it does not regard the absolutist reading as "a practical decision without cognitive content," but as a misplaced form of a substantive question with truth value—it misplaces the object (units) while capturing the anxiety (absoluteness). Carnap would say the experiment of Chapter 7 is just science within a framework; the paper replies that comparison between frameworks can itself be driven by evidence within frameworks—cross-framework convergence data are a reason for choosing a framework, which is precisely the way to re-internalize the external question.
+
+Hirsch's quantifier variance holds that there are many equally good but semantically incompatible quantificational languages, and that ontological disputes are often merely choices of language without fact of the matter. The paper sympathizes with half of this: demarcation is indeed relative to schemes, and the semantics of "thing" drifts with schemes. But it rejects the strong reading—"equally good." The criteria of compression and prediction distinguish better schemes from worse; translation indeterminacy gave us underdetermination, not equivalence. Where there is underdetermination there is still better and worse, just as where solutions are not unique there are still better ones.
+
+Sider's position is the opposite pole: ontology has substantive content, the world has an objective joint structure, and between metalanguages there are facts of the matter about "who carves the structure." The paper shares Sider's belief that "joints are a substantive question," differing on two points: Sider's joints are unique and ontological; the paper's joints are relative to a family of schemes, structural rather than unit-based. And the paper pushes the belief one step further: if joints are substantive, they should be evidence-driven—Chapter 7 gives the design.
+
+Thomasson's easy ontology holds that most ontological questions are easy to answer: "Is there a table?" can be affirmed by a simple empirical procedure. The paper agrees with the easiness of internal questions, but insists that the difficulty of the external (joint) question lies exactly there: what has never been hard is "whether there are things," but "whether the world has things the way we do." The correctness of easy ontology is precisely what throws the independence of the refined reading into relief.
+
+5. The Rhetorical Inflation of "Two Thousand Years without a Solution"
+
+Finally, clear away a rhetorical obstacle. Saying that "the basic units of existence" have been unresolved for two thousand years implies the question was repeatedly and seriously treated without result. The more accurate statement is: for most of its history the question was posed in its absolutist form, and the absolutist form indeed has no solution (Chapters 3 and 5); its refined form acquired criteria only after scientific metaphysics matured (natural kind theory, structural realism), which is barely a hundred years. Lack of consensus is not lack of an answer, still less illegitimacy of the question. Sliding from "no accepted answer" to "the question itself is misplaced" requires argument, and the resolution position offered a metaphor. The paper abandons the slide.
+
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 7  Constructibility: An Adjudicating Experiment
+═══════════════════════════════════════════════════════════════════════
+
+1. The Temptation of the Program and the Price It Must Pay
+
+The most natural way out for question two (beyond human existence-cognition, how else could the world be represented?) is constructibility: build heterogeneous cognitive systems and observe what they reify. This program is the most vital part of the whole study, and also the part that over-promises most—the phrase "beyond human existence-cognition" promises something that fundamentally cannot be delivered. For the program to stand, it must be lowered to the height it can deliver. Sections 2 through 4 of this chapter give three lowerings; section 4 also shows how the lowered program in turn adjudicates this paper's own thesis.
+
+2. The First Lowering: The Observer Is Still Us
+
+We build the sensors, set the tasks, read the outputs. The "world" of a heterogeneous system can be read only through our resolution; what we get are third-person correlates of its behavior, not the first-person style of its demarcation. Building another cognitive system is not the same as standing at its standpoint. When a system describes "its world" to us, it still uses our language; when a system does not speak, we read its output vectors. The promised "beyond human existence-cognition" delivers in fact "a comparative study of cognitively variant systems constructible by humans"—valuable, but not the former.
+
+This first lowering has an important corollary: the program delivers a comparative science, not a metaphysical position. But comparative science is exactly the evidence source a metaphysical position needs—which leaves the interface for the third lowering (section 4).
+
+3. The Second Lowering: The Underdetermination of Attribution
+
+"Observing what it reifies" must be operationalized, or it is a slogan. The difficulty is structural: attributing ontology from behavior or internal structure is underdetermined in principle. The same set of outputs is compatible with multiple ontological attributions—this is the lesson of Quine's indeterminacy of translation and ontological relativity: the individuation we assign to another (or to another system) is projected by our translation manual, and there is no "ontology meter" that directly reads what units the system "really" has.
+
+What can be operationalized are comparative functional questions: on which differences is it invariant, on which sensitive; how does it re-identify (what changes are still treated as the same thing); under which transformations is its representation stable. These are real, doable questions—the daily business of comparative cognition and interpretability research. But their answers are functional (what the system operates with as individuals), not ontological (what individuals the world or the system "has"). The conclusion of the second lowering is this: the program delivers a comparative characterization of individuation functions, not a direct read of ontology.
+
+4. The Third Lowering: How the Program Adjudicates This Paper's Own Thesis
+
+But the lowered program has an unexpected high value: it can adjudicate the paper's own metaphysical thesis. This paper, structural realism, and interface theory give three different predictions about demarcation convergence among heterogeneous systems.
+
+The demarcation-scheme thesis predicts: under the same worldly constraints and similar task pressures, heterogeneous systems will converge on task-relevant, object-like demarcations, while surface parameters (modality, resolution, internal coding) remain divergent. Convergence is evidence of tracking (Chapter 4, section 4), and divergence is evidence of scheme-relativity (the distinction of Chapter 2, section 3). The paper also predicts: between variable and invariant structures (the background and foreground of Chapter 4, section 6), the degree of convergence differs—domains touched by tasks converge strongly; untouched domains may diverge arbitrarily.
+
+Structural realism predicts stronger convergence: not only functional convergence, but the deep structure of internal representations (conservation, symmetry, causal modules) converges too, because the world has objective structure and any successful system facing similar tasks must encode it.
+
+Interface theory predicts: unless interfaces happen to be similar, demarcations can diverge arbitrarily, with no pressure toward convergence.
+
+The three predictions are separable. Hence the experimental design:
+
+(a) In the same simulated ecology, train multiple groups of systems with different sensorimotor endowments (sensors of different modalities, different architectures—convolutional, recurrent, attention-based, world-model-style transition learners), with the same tasks: prediction, manipulation, survival.
+
+(b) Probe demarcation with intervention: for each system, define "individual" as a separable unit whose identity persists under the system's own interventions—operationalized by the criterion of Chapter 4, section 5 (alter a segment and check whether the system's predictions treat it as a persistent entity). Do not ask for the system's self-reports; measure only its operative behavior.
+
+(c) Extract cross-system invariants: compare the individuation structures of the systems, and find which partition structures and which conserved relations persist across all schemes; register these persistent structures as "joint candidates" per Chapter 5, section 3.
+
+(d) Task ablation: keep the world fixed and change the task (prediction tasks swapped for manipulation tasks), and keep the task fixed and change the world (make objects creatable and destructible). The former distinguishes "world-driven" from "task-driven" convergence; the latter tests whether the system updates its individuation criteria—a system that treats variable structures as a fixed background is a live specimen of the "demarcation error" of Chapter 4, section 2; the size of its updating range thereby becomes a measurable quantity.
+
+(e) Interpretation: convergence in deep structure with surface divergence—supports this paper and structural realism (the two distinguished by depth of convergence); total divergence—supports interface theory; convergence that does not track changes in world structure—supports the pure task-driven reading (this would be the reading least favorable to the paper, and the paper acknowledges the possibility).
+
+One empirical glimmer deserves marking (to be verified): even with weak architectural bias and a purely predictive training objective, networks are often pushed toward object-like discrete representations. Is this the joints of the world, or the product of task pressure? The task ablation (d) is designed precisely to separate the two.
+
+5. The Posture of the Program
+
+A paper that takes constructibility as its way out should welcome its own thesis being tested by construction. This is what the third lowering genuinely delivers: it turns a metaphysical assertion into a prediction that can be refuted by the paper's own experiment. The paper does not predict all the results of this experiment; it predicts only the rules for interpreting the results—and in (e) it concedes in advance the reading least favorable to itself. This is the real difference between this paper and the absolutist position it abandoned: the latter placed the question where no adjudication is possible; the former places it where it might lose.
+
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 8  Conclusion: What Survives, and the Deeper Container
+═══════════════════════════════════════════════════════════════════════
+
+1. What Survives
+
+Tallying all the work of this paper, what survives?
+
+First, the method of interrogating presuppositions. It is more thorough than any specific conclusion: Chapter 1 executes it, Chapter 3 turns it on the paper itself, and Chapter 8 executes it once more. The method has no terminus—that is its feature, not its defect.
+
+Second, the level of action and affordance. Anchoring individuation in grasping and the repertoire of actions, and recognizing affordances as relational real facts—this is the most solid ground in the "things" question; the success–failure differential of demarcation is evidence for structure.
+
+Third, the moderate version of the intuition of finitude. Finitude forces selective coarse-graining, not reification; human reification is a contingent solution under constraints; the "problem of the many" and the sorites paradox show that even within reification, boundaries are underdetermined.
+
+Fourth, constructibility as a comparative science of demarcation, and as an experiment adjudicating the joint question. It delivers comparative cognition and interpretability research, and turns metaphysical assertions into refutable predictions.
+
+Fifth, a defensible revised thesis: things are fallible, multi-parameter schemes of demarcation executed by cognitive systems under the constraints of the world; the question of absolute units has no determinate answer (this is a contestable anti-realist position); whether the world comes with joints is an open substantive question; cross-scheme invariants are the clues leading to it; the criterion of good demarcation is compression and prediction; and the quasiparticles and effective theories of physics are the mature parallel version of this thesis.
+
+2. The Deeper Container: The Dichotomy of Cognition and World
+
+Finally, execute the paper's method on the paper itself once more. The paper interrogated "units" and stopped at "schemes of demarcation"; interrogated "demarcation" and stopped at "finitude and world constraint"; one step further back, at the bottom of the container there is still a stone: the dichotomy of cognition and world itself.
+
+All the paper's arguments proceed between two relata: a cognitive system, a world to be demarcated, and between them an interface. But why two relata? The cognitive system is a part within the world; the interface is a surface between the world and the world—"things are products of the interface" is therefore a fact inside the world, a piece of ontology, not an exit from ontology. The truly radical question is not "why are there units" but "why is there a cut between knower and world."
+
+This question has a tradition of its own: Spinoza's and Russell's neutral monism treated mind and matter as modes of one substance; Rovelli's relational ontology placed interaction prior to relata; Spencer-Brown set "drawing a distinction" as the primordial operation of all cognition—and "distinction" presupposes an undivided whole that is to be divided. The paper does not pretend to have answered this question; it only marks it, and marks its relation to the paper's stopping point: demarcation is not the only dwelling of us finite beings; it is merely the one we have not yet interrogated last.
+
+3. A Stopping Point Is a Decision
+
+The argumentative form of this paper can be summarized in one sentence: it does not ask "what are the world's absolute units," but asks "which scheme is scored as good under our worldly constraints"—and uses the answer to the second question as a clue to the first.
+
+Recursion has no terminus; every terminus is a decision. The paper's decision is to stop at "schemes of demarcation and cross-scheme invariants," because here, for the first time, criteria, failure, and convergence appear—here are all the interfaces by which metaphysics reconnects with experience. The stopping point can be pushed: if the experiment of Chapter 7 yields deep convergence, joint realism advances a square; if it yields total divergence, the relativity of demarcation advances a square; either way, the question's position is better than the formulation of two thousand years ago. The starting point of the next paper lies where this paper stops.
+
+
+═══════════════════════════════════════════════════════════════════════
+References
+═══════════════════════════════════════════════════════════════════════
+
+Anderson, P. W. (1972). More Is Different. Science, 177.
+
+Ballard, D. H. (1991). Animate Vision. Artificial Intelligence, 48.
+
+Benzer, S. (1957). The Elementary Units of Heredity. In W. D. McElroy & B. Glass (eds.), The Chemical Basis of Heredity. Johns Hopkins Press.
+
+Boyd, R. N. (1999). Homeostasis, Species, and Higher Taxa. In R. A. Wilson (ed.), Species: New Interdisciplinary Essays. MIT Press.
+
+Carnap, R. (1950). Empiricism, Semantics, and Ontology. Revue Internationale de Philosophie, 4.
+
+Dennett, D. (1991). Real Patterns. Journal of Philosophy, 88.
+
+Frege, G. (1884). Die Grundlagen der Arithmetik. Breslau: Koebner.
+
+Ghiselin, M. T. (1974). A Radical Solution to the Species Problem. Systematic Zoology, 23.
+
+Gibson, J. J. (1979). The Ecological Approach to Visual Perception. Houghton Mifflin.
+
+Griffiths, P. E., & Stotz, K. (2013). Genetics and Philosophy: An Introduction. Cambridge University Press.
+
+Hirsch, E. (2002). Quantifier Variance and Realism. Philosophical Issues, 12.
+
+Hoffman, D. D., Singh, M., & Prakash, C. (2015). The Interface Theory of Perception. Psychonomic Bulletin & Review, 22.
+
+Kant, I. (1781/1787). Kritik der reinen Vernunft.
+
+Ladyman, J. (1998). What is Structural Realism? Studies in History and Philosophy of Science, 29.
+
+Ladyman, J., & Ross, D. (2007). Every Thing Must Go: Metaphysics Naturalized. Oxford University Press.
+
+Mendel, G. (1866). Versuche über Pflanzen-Hybriden. Verhandlungen des naturforschenden Vereines in Brünn, 4.
+
+Moss, L. (2003). What Genes Can't Do. MIT Press.
+
+Nāgārjuna. Mūlamadhyamakakārikā. (The Middle Way, c. 2nd century)
+
+Noether, E. (1918). Invariante Variationsprobleme.
+
+Putnam, H. (1981). Reason, Truth and History. Cambridge University Press.
+
+Quine, W. V. O. (1960). Word and Object. MIT Press.
+
+Quine, W. V. O. (1969). Ontological Relativity and Other Essays. Columbia University Press.
+
+Rissanen, J. (1978). Modeling by Shortest Data Description. Automatica, 14.
+
+Rovelli, C. (1996). Relational Quantum Mechanics. International Journal of Theoretical Physics, 35.
+
+Sider, T. (2011). Writing the Book of the World. Oxford University Press.
+
+Solomonoff, R. (1964). A Formal Theory of Inductive Inference. Information and Control, 7.
+
+Spelke, E. S., & Kinzler, K. D. (2007). Core Knowledge. Developmental Science, 10.
+
+Spencer-Brown, G. (1969). Laws of Form. Allen & Unwin.
+
+Thomasson, A. (2015). Ontology Made Easy. Oxford University Press.
+
+Unger, P. (1980). The Problem of the Many. Midwest Studies in Philosophy, 5.
+
+Whitehead, A. N. (1929). Process and Reality. Macmillan.
+
+Wilson, K. G., & Kogut, J. (1974). The Renormalization Group and the ε Expansion. Physics Reports, 12.
+
+Worrall, J. (1989). Structural Realism: The Best of Both Worlds? Dialectica, 43.
+
+Xu, F., & Carey, S. (1996). Infants' Metaphysics: The Case of Numerical Identity. Cognitive Psychology, 30.
+
+
+Note on Sources
+
+The works above are cited as argumentative anchors, not as surveys of the doctrines concerned. Some empirical claims—in particular the glimmer in Chapter 7, section 5, that "networks with weak architectural bias develop object-like discrete representations under predictive pressure"—need to be verified against the original studies before being cited. The object-level criteria of this paper do not directly apply to the existence questions of mathematical objects and experiences (the scope restriction of Chapter 1, section 1).
