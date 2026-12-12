@@ -1,0 +1,741 @@
+The Possibility of a World Without a Temporal Axis: A Study of Non-Temporal Ontology Based on State-Dependency Relations
+— A Reinterpretation of Change, Memory, Prediction, and Causality
+
+Abstract
+
+This paper is a foundational thought experiment, not a survey of existing philosophy of time. It temporarily sets aside assumptions such as "a unified past, present, and future" and "an absolute temporal axis shared by all events," and instead assumes that the world contains no unified past, present, or future, but only dependency relations among different states. Under this assumption, the world is not primarily described as a sequence of events arranged along a temporal axis, but as a holistic structure constituted by states and their dependency relations.
+
+The core work of this paper proceeds in four steps. The first step redefines six basic concepts—state, state difference, dependency, constraint, information structure, and structural stability—striving to ensure that none of them tacitly presupposes a temporal position. The second step derives four concepts—change, memory, prediction, and causation—from these basic concepts, arguing that they can be reconstructed without a unified temporal axis: change is "difference plus a direction of dependence"; memory is "an informational-dependence encoding with a causal source"; prediction is "constraint-governed derivation of possible states"; and causation is "a special kind of dependence satisfying intervention stability and asymmetry." The third step tests whether this system can explain the physical world, treating motion, material persistence, space, thermodynamics, relativity, and quantum theory in turn, while strictly observing the distinction among "scientific conclusion," "theoretical explanation," "SDO reconstruction," "philosophical inference," and "thought experiment." The fourth step names the system "State-Dependency Ontology" (SDO) and compares it with eternalism, presentism, the growing block universe, the relational view of time, McTaggart's argument for the unreality of time, and other traditional theories, clarifying which difficulties it resolves and which new ones it creates.
+
+The positive claim of this paper (a restrained version) is this: the unified temporal axis is not the fundamental structure of the world, but an approximate idealization, under certain local conditions (a low-entropy boundary, the information encoding of observers), of a more general state-dependency structure. The fundamental structure of the world can be described as a dependency graph—a relational structure that is directed, may contain cycles, may branch, and need not be globally linearly ordered. This paper does not claim that the temporal axis is "projected" or "reduced" from the dependency structure (that would require a precise mapping this paper cannot provide); it claims only that the dependency graph is a more general descriptive language than the temporal axis, and that the temporal axis is its approximate idealization under local conditions. One crucial limit must be acknowledged at once: the direction of the dependency graph (the arrow of time) is not derived from the pure dependency structure, but introduced by a low-entropy boundary condition—the boundary does all the work of temporal direction. This paper resonates with the "no global present" of relativity, the "Past Hypothesis" of thermodynamics, and the claim of causal set theory that "spacetime is a partial order rather than a continuum," but these insights belong to physics and to existing philosophy; this paper's contribution is synthesis and conceptual clarification, not a new ontology.
+
+This paper also strictly observes academic honesty: it does not claim that the thought experiment has been proven, it does not interpret quantum entanglement as "causal action beyond time," and in the pressure-test chapter it examines its own circular arguments, conceptual smuggling, and explanatory deficits, explicitly acknowledging that SDO cannot explain the phenomenology of the "flow of time" and may not offer more empirical content than eternalism—its value lies in conceptual reconstruction itself, not in the claim to have discovered new facts about the world.
+
+Keywords: State-Dependency Ontology; non-temporality; dependency relations; arrow of time; McTaggart; causal structure; thermodynamic time; conceptual reconstruction
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 1: Introduction
+═══════════════════════════════════════════════════════════════════════
+
+1. Research Background
+
+In the history of philosophy, the debate about time has never converged over centuries of accumulating evidence. Realism and anti-realism, eternalism and presentism, the A-theory and the B-theory each have firm supporters, and each side can find intuitions, arguments, and empirical materials in its favor. This paper's diagnosis is that the root of this stalemate may lie not in insufficient evidence but in the conceptual framework on which the question depends—specifically, in the almost unquestioned premise that "time is an axis."
+
+When a debate remains in place after the evidence has changed substantially, it usually indicates that both sides share an unexamined presupposition. Philosophy of time is exactly like this: whichever camp one belongs to, one almost always assumes that "time is something that arranges all events along a single direction," and disagreement concerns only whether this arrangement is real or psychological, growing or fixed, punctual or relational. What this paper attempts is to set aside this presupposition itself for a while and see whether a description of the world can be built that does not use a unified temporal axis yet still has explanatory power.
+
+2. The Question
+
+The core question of this paper can be formulated as follows:
+
+If the world contains no unified past, present, and future, but only dependency relations among states, can we reinterpret change, memory, prediction, and causation? Is this reinterpretation feasible, and at what cost?
+
+This question is not intended to "prove that time does not exist." On the contrary, it is a conditional inquiry: if we abandon the unified temporal axis, what happens? Its value lies in developing the picture through "absence"—only when we temporarily remove the temporal axis can we see how much unnoticed work the axis does in our conceptual system.
+
+3. Significance
+
+There are three theoretical points of significance. First, it is a follow-up exploration of McTaggart's argument: McTaggart argued for the contradiction of the A-series (past—present—future) and the insufficiency of the B-series (earlier—later), and concluded that time is unreal; this paper does not try to refute that conclusion, but asks "if time is unreal, what structure remains?" and attempts to construct the remaining structure explicitly. This exploration ultimately admits that it does not supply the "becoming" missing from the B-series (Chapter 9). Second, it provides a unified conceptual framework for those phenomena in relativity and quantum theory that appear "temporally anomalous" (no global present, nonlocal correlations). Third, it provides an independently testable reconstruction of change, memory, prediction, and causation—four core concepts usually locked to the concept of time.
+
+4. Scope
+
+This paper is a study in metaphysics and conceptual reconstruction, supplemented by philosophy of physics. It does not address the empirical details of time psychology or the neuroscience of time, nor does it attempt to replace physical time measurement. Its scope is this: within a constrained thought experiment, to test the logical feasibility, explanatory power, and limits of a non-temporal conceptual system.
+
+5. Method
+
+There are three methods. First, conceptual reconstruction: rather than replacing "past, present, future" with three new names, it changes the dependency structure of concepts—first defining basic concepts that do not presuppose time, then deriving the derived concepts from them. Second, layered testing: each new concept is tested along five dimensions—strict definition, difference from the traditional concept, role in the system, phenomena it can explain, and theoretical problems it may generate. Third, pressure testing: actively looking for circular arguments, conceptual smuggling, and explanatory deficits in the new system, rather than defending it.
+
+6. Core Hypotheses and Claims to Be Tested
+
+The two working hypotheses of this paper (drawn from the thought-experimental setup) are:
+
+H1: The world contains no unified past, present, and future, but only dependency relations among different states.
+
+H2: The world is not primarily described as a sequence of events arranged along a temporal axis, but as a holistic structure constituted by states and their dependency relations; dependency is a more general relation than temporal succession, and temporal succession is a special form of dependency.
+
+In addition, this paper tests a stronger claim of priority:
+
+H3: Dependency is more fundamental than temporal succession, and temporal succession is derived from dependency.
+
+It must be emphasized that H1–H3 are hypotheses to be tested, not conclusions. H1 and H2 are the working hypotheses of this paper; H3 is a stronger claim, tested in Pressure Test 11 of Chapter 10, where this paper admits that it has not been established and may even be reversed.
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 2: The Philosophical Foundations of the Traditional View of Time
+═══════════════════════════════════════════════════════════════════════
+
+This chapter is not a survey but a diagnosis. It asks: to which core concepts has the traditional view of time welded "time"? These weld points are precisely what this paper seeks to dismantle. There is an extensive literature on the standard formulations and disputes of the A-theory, the B-theory, eternalism, and presentism (Prior 1967; Mellor 1998; Sider 2001; Dainton 2010); this chapter does not rehearse them one by one, but extracts only the structures relevant to the diagnosis.
+
+1. Past, Present, and Future
+
+The first cornerstone of the traditional view of time is the three modal terms of the A-series: past, present, and future. This vocabulary organizes time into a dynamic structure centered on the present: events flow from the future through the present and sink into the past. McTaggart's famous 1908 argument shows that this structure is contradictory—every event is simultaneously past, present, and future, and these three properties are incompatible with one another; the attempt to resolve the contradiction by introducing "at some time point it is present" generates a new infinite regress.
+
+This paper does not restate the technical details of the argument; it extracts only two points useful here. First, the core of the A-series is the privileged position of "the present." Second, this position itself cannot be consistently expressed in the language internal to the A-series. Together, these two points constitute the first blow to the "unified temporal axis": a temporal axis with a privileged position cannot stabilize that privileged position in language.
+
+2. Time and Change
+
+Traditionally, change is defined as "the same thing having different properties at different time points." This definition makes change parasitic on time: without time points, there are no "different time points," and hence no change. Aristotle, in the Physics, defines time as "the number of motion in respect of before and after," thereby anchoring time to change; conversely, common sense anchors change to time. This produces a definitional circle: time is defined through change, and change through time.
+
+What this paper attempts is to break one half of this circle: to give a definition of change that does not presuppose time (Chapter 5).
+
+3. Time and Causation
+
+The traditional view of causation treats "the cause precedes the effect" as one of the constitutive conditions of the causal relation. Hume analyzes causation as constant conjunction plus temporal priority plus contiguity. Kant treats causation as an a priori category of the understanding, but it still uses the temporal schema (the temporal order in which cause precedes effect) as the framework for its empirical application. Lewis's counterfactual theory appears to escape temporal priority, but it still presupposes a temporal structure of possible worlds to support counterfactual comparison. Contemporary structural causal models (Pearl, Woodward) characterize causation through "invariance under intervention," with direction given by intervention asymmetry—this framework has in fact implicitly abandoned "temporal priority" as the essence of causation, and Chapter 7 will de-temporalize it to the limit.
+
+4. Time and Memory
+
+Traditionally, memory is "the trace left in the present by past experience." This definition contains three inseparable presuppositions: there is a "past"; this past "left" something; and this something is "retained in the present." The directedness of memory (its pointing to the past rather than the future) is treated as direct evidence of time. What Chapter 6 attempts is to detach "directedness" from "pointing to the past" and reduce it to "the direction of informational dependence," thereby giving a model of memory that does not presuppose the past.
+
+5. Time and Prediction
+
+Traditionally, prediction is "the inference of a future state from the past and present." This definition likewise anchors prediction to the temporal axis: it needs "past and present" as the source of premises and "future" as the target of the conclusion. But it is worth noting that, operationally, prediction does not directly use "the future"—it uses a state that is not yet determined plus a set of constraint rules. "The future" is only a metaphor for "the not-yet-determined." Chapter 6 will reduce this metaphor: prediction is constraint-governed derivation of an undetermined state; "future" and "past" are not two independent temporal positions, but names given by a cognitive system to the two directions of a dependency chain—though this naming tracks the physical fact of record asymmetry.
+
+6. Diagnostic Summary
+
+Putting the five sections of this chapter together, a clear structure emerges: the traditional view of time welds "time" to change, causation, memory, and prediction one by one, and each weld point takes the form of "temporal priority." The result is that time becomes the common foundation of these four concepts, while these four concepts in turn support the intuition that "time is real." This is a structure of mutual guarantee, very stable and very difficult to dislodge from within.
+
+The strategy of this paper is not to take a position within this structure, but to try another foundation as a whole. Chapter 3 begins this attempt.
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 3: Basic Assumptions of a World Without a Temporal Axis
+═══════════════════════════════════════════════════════════════════════
+
+1. Conceptual Analysis of the "Unified Temporal Axis"
+
+The phrase "unified temporal axis" actually bundles four distinct commitments:
+
+(1) Globality: all events lie on one and the same axis, and any two events have a determinate temporal relation.
+(2) Linear ordering: the relation on this axis is "earlier than / later than / simultaneous," and it constitutes a total order (any two points are comparable).
+(3) Unified direction: the whole axis has a single direction (past → future).
+(4) Privileged position: there is a "present" that divides the axis into past and future.
+
+These four commitments are logically separable. One can abandon (4) while retaining (1)–(3) (this is eternalism), can abandon (4) and (2) while retaining (1) and (3) (this is treating time as a partial order), or can abandon all of them. The thought experiment of this paper takes the furthest step: all four commitments are temporarily abandoned, to see what remains.
+
+2. Assumptions Suspended, and Suspension Is Not Denial
+
+The assumptions this paper temporarily suspends are:
+
+A1: A unified past, present, and future.
+A2: An absolute temporal axis shared by all events.
+A3: Change necessarily means that states advance along a temporal axis.
+A4: Causation necessarily means temporal succession.
+A5: Memory necessarily means that past events leave traces in the present.
+A6: Prediction necessarily means an advance judgment about a future time point.
+
+It must be declared at once: suspension is not proof of error. This paper does not claim that these assumptions are false; it claims only that they are temporarily not used, to see whether another system with explanatory power can be built. This is the discipline of thought experiment: we may suspend an assumption for the sake of inquiry, just as geometers suspend the parallel postulate in order to study non-Euclidean geometry—this does not amount to asserting that the parallel postulate is wrong.
+
+3. New Basic Assumptions and Claims to Be Tested
+
+The basic assumptions and claims to be tested in this paper are:
+
+H1: The world contains no unified past, present, and future, but only dependency relations among different states.
+H2: The world is not primarily described as a sequence of events arranged along a temporal axis, but as a holistic structure constituted by states and their dependency relations; dependency is a more general relation than temporal succession, and temporal succession is a special form of dependency.
+H3: Dependency is more fundamental than temporal succession, and temporal succession is derived from dependency.
+
+Under H1–H3, several questions emerge that must be investigated first:
+
+(1) Can states be defined independently of the concept of time?
+(2) Can dependency relations among states constitute a complete world-structure?
+(3) Does dependency necessarily have a direction?
+(4) If it has a direction, is that direction the same as temporal direction?
+(5) Can there be circular dependencies among different states?
+(6) Can there be mutual constraints among states?
+(7) Can the overall structure of the world be completely described without a unified temporal axis?
+
+This chapter only raises the questions; Chapter 4 provides the conceptual tools, and Chapters 5, 6, and 7 use these tools to answer them one by one.
+
+4. A Preliminary Methodological Note
+
+Before entering conceptual construction, we must guard against the most common failure mode: renaming "past, present, future" with three new words (such as "source of dependence, hub of dependence, endpoint of dependence") and then claiming to have built a new system. This is not conceptual reconstruction but relabeling. What must really change is the dependency structure of concepts—which concepts are basic, which are derived, and which depend on which in definition. The criterion of this paper is this: if a "new" system can be reduced to the old system by word-by-word substitution, it is not a new system. Every definition in Chapter 4 must pass this test.
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 4: Basic Concepts of State-Dependency Ontology
+═══════════════════════════════════════════════════════════════════════
+
+This chapter constructs the basic conceptual system of SDO. It has seven layers, but this chapter gives strict definitions only for the first six; the seventh layer (the four derived concepts of change, memory, prediction, and causation) is developed in Chapters 5, 6, and 7 respectively. Each layer is tested along five dimensions: strict definition, difference from the traditional temporal concept, role in the system, phenomena it can explain, and theoretical problems it may generate.
+
+Layer 1: State
+
+[Strict definition] A state S is an ordered pair ⟨C, R⟩, where C is a maximal consistent set of obtaining conditions (that is, "a complete or local configuration of the world"), and R is the structural relation internal to C. A state carries no temporal coordinate; two states S1 and S2 are the same state if and only if C1 = C2 and R1 = R2. The "position" of a state is not on a temporal axis but in the dependency structure—it is a node in the dependency graph.
+
+[Difference from the traditional concept] Traditionally, a "state" is always "the state at a certain moment," that is, "state content plus temporal index." SDO deletes the temporal index and retains only the content. This means that the traditional distinction between "the same state occurring twice at different moments" and "two different states" is cancelled—in SDO, sameness of content is sameness of state. This is a deliberate simplification, whose cost is assessed honestly in the pressure tests of Chapter 10.
+
+[Role in the system] A state is the basic unit of SDO's descriptive language. All other concepts (difference, dependency, constraint, stability, change, memory, prediction, causation) can be expressed as relations or properties of states or sets of states. This is a starting point at the descriptive level, not an ultimate ontological priority—whether constraints and laws are more basic than states is treated as a separate question in Chapter 10.
+
+[Phenomena it can explain] The concept of a state is sufficient to express both "the complete configuration of the world at this moment" and "a local configuration of the world."
+
+[Theoretical problem] The greatest risk is that "state" still tacitly presupposes time—does the phrase "obtaining conditions" imply "obtaining at some moment"? This paper's answer is no. "A condition obtains" can be understood as "this condition belongs to the C-set of some state," which requires no temporal coordinate, just as "2 + 2 = 4 holds" requires no temporal coordinate. Genuine temporal presupposition will only sneak back in through "how states are related" (Layers 3 and 4), and will be dealt with separately then.
+
+[Remaining theoretical problem: recurrence and dynamics] Pure content identity has a cost that must be faced: it erases recurrence. A closed finite system undergoes Poincaré recurrence—returning to a configuration arbitrarily close to the initial one; in SDO, the recurrent state and the initial state have the same content and are therefore the same state, so "the world returns to its initial state again" cannot be represented, because "again" requires a temporal index. A partial remedy is to distinguish state types (type, content) from state tokens (token, occurrence in the dependency graph); the same type can be tokened multiple times. But the order structure of tokenings is itself temporal. The honest conclusion is therefore: SDO's static states cannot fully capture dynamics; representing recurrence, cycles, and feedback requires a token structure, and that is precisely time. This paper confines "no temporal index" to the level of state types and acknowledges that the dynamic level still requires a temporal token structure.
+
+Layer 2: State Difference
+
+[Strict definition] The difference Δ(S1, S2) between states S1 and S2 is the asymmetric difference of their contents: Δ(S1, S2) = ⟨C1\C2, C2\C1⟩. Difference is a symmetric relation at the level of content: Δ(S1, S2) = Δ(S2, S1). Two states are "without difference" if and only if C1 = C2 (that is, they are the same).
+
+[Difference from the traditional concept] Traditionally, "difference" is usually understood as "the result of change"—that is, a product requiring a temporal process. SDO reduces difference to a purely contentual relation: two states differ simply because their sets of obtaining conditions differ, without any temporal succession.
+
+[Role in the system] Difference is the raw material of change (Chapter 5) and the minimal unit of information—only where there is difference is there recognizability (Layer 5).
+
+[Phenomena it can explain] The difference between two candidate world-configurations; the different properties of an object under different descriptions.
+
+[Theoretical problem] Difference itself is static. Moving from "difference" to "change" requires an additional structure (direction), and does direction secretly reintroduce time? This is the core difficulty of Chapter 5 and cannot be avoided here.
+
+Layer 3: Dependency
+
+[Strict definition] S2 depends on S1 (written S1 ▷ S2) if and only if the obtaining conditions of S2 are constrained by the obtaining conditions of S1—that is, under some rule, the obtaining of S1 determines or limits the obtaining of S2. Dependency is the general form; it contains at least the following seven specific forms, which this paper must distinguish one by one:
+
+(1) Logical dependence: S2 is logically entailed by S1 (S1 ⊢ S2).
+(2) Structural dependence: S2 is a part or constituent element of S1.
+(3) Conditional dependence: S1 is a necessary or sufficient condition for S2's obtaining.
+(4) Informational dependence: the content of S2 is a function of the content of S1 (encoding, mapping).
+(5) Causal dependence: S2 is produced by S1 (in the sense of intervention stability; see Chapter 7).
+(6) Constraint dependence: the legitimate range of values of S2 is limited by S1; when the constraint is mutual, the two states are jointly limited by a combined constraint, and in that case constraint dependence has no single direction (as in the correlational constraint of quantum entanglement).
+(7) Counterfactual dependence: if S1 did not obtain, S2 would not obtain (Lewis-style).
+
+[Difference from the traditional concept] The traditional view of time treats "the cause precedes the effect" as a constitutive condition of causation, and then tacitly treats all dependence as "source first, result later." SDO rejects this default: dependency relations should not be automatically interpreted as temporal succession. Logical entailment, structural inclusion, and information encoding are not temporal relations.
+
+[Role in the system] Dependency is the core relation of SDO, occupying the place of "temporal order" in the traditional system—but it is more general.
+
+[Phenomena it can explain] Logical inference, structural hierarchy, information transmission, causal production, constraint satisfaction, and counterfactual reasoning are all unified as different forms of dependence.
+
+[Theoretical problem] The sharpest question: does dependence necessarily have a direction? This paper's answer is that some dependencies have a direction (logical entailment, counterfactuals, causation), while others have no direction or a reversible direction (constraint dependence, some structural dependencies). And for directed dependencies, is their direction the same as temporal direction? No—the direction of logical entailment (premise → conclusion) is not temporal direction. We must therefore ask further: what do the direction of causal dependence (cause → effect) and the direction of logical dependence (premise → conclusion) have in common? This question leads to Chapter 7.
+
+Layer 4: Constraint
+
+[Strict definition] A constraint is a restriction on the space of states: it excludes certain states or combinations of states from the legitimate range. The overall structure of the world can be formulated as the set of all states satisfying all constraints (that is, the "solution space"). The compatibility among constraints determines whether the solution space is non-empty.
+
+[Difference from the traditional concept] Traditionally, "why some states can obtain and others cannot" is usually explained by time ("because this state has not yet arrived") or by causation ("because that cause is absent"). SDO reduces "can obtain" to purely structural compatibility: a state "cannot obtain" because it is incompatible with the established constraints, not because it "has not yet occurred."
+
+[Role in the system] Constraint explains the structural character of the world (which configurations are possible and which are not), and it also provides the basis for recognizability at Layer 5 and stability at Layer 6.
+
+[Phenomena it can explain] Physical laws (as global constraints), conservation laws, compatibility relations, and impossible combinations.
+
+[Theoretical problem] Where do constraints come from? If SDO explains everything by constraints and constraints themselves have no source, it may fall into the idle circle of "explaining everything by constraint while no one explains constraint." This paper's treatment is to suspend explicitly the question of the ultimate source of constraints as an external boundary of the system (Chapter 10).
+
+Layer 5: Information Structure and Recognizability
+
+[Strict definition] The information structure of a state S is the part of S's internal content that can be preserved by some mapping (encoding); two states are recognizable if and only if there exists a mapping f such that f(S1) ≠ f(S2). The minimal unit of information is difference (Layer 2); the transmission of information is informational dependence (form 4 of Layer 3). This usage is compatible with Shannon's (1948) measure of information, but does not adopt its starting point of probabilistic uncertainty, because the latter easily re-anchors uncertainty in time.
+
+[Difference from the traditional concept] Traditionally, information is often defined as "reduced uncertainty," and uncertainty is often anchored in the future ("we are uncertain about the future"). SDO reduces information to "difference plus mapping," without presupposing any temporal direction.
+
+[Role in the system] Recognizability is the basis of memory (Chapter 6) and of the concept of an observer (Chapter 9): a system can "recognize" a state if and only if there is a mapping internal to it that can distinguish these states.
+
+[Phenomena it can explain] Encoding, signals, and the capacity for discrimination.
+
+[Theoretical problem] Does "mapping" require a subject who performs the mapping? SDO's answer: a mapping can be purely structural (an isomorphism between one state and another) and does not require a performer. This avoids introducing a subject at the basic level.
+
+Layer 6: Stability and Structural Continuity
+
+[Strict definition] A structure (relational pattern) P is stable in a family of states F if and only if P remains invariant across all states in F (P is an invariant of F). Structural continuity is the property that adjacent states on a dependency chain share some structure P.
+
+[Difference from the traditional concept] Traditionally, "stability" and "persistence" both presuppose time—for something to "persist" means that it is "the same at different times." SDO reduces stability to "the invariance of a pattern across multiple states," without requiring temporal duration: stability is the consistency of a relational structure, not the survival of an entity through time.
+
+[Role in the system] Stability is the non-temporal substitute for material persistence (Chapter 8) and identity (Chapter 5).
+
+[Phenomena it can explain] Conserved quantities, symmetries, and the preservation of structure across states.
+
+[Theoretical problem] What is a "family of states"? For a pattern to remain invariant across certain states, there must first be a "range of state selection," and does the selection of this range secretly use time (for example, "along a dependency chain")? This paper's answer is that a family of states is delimited by dependency relations (all states on a dependency chain), and dependency relations themselves do not presuppose time. Whether this answer holds is examined specifically in the pressure tests of Chapter 10.
+
+[Summary] The first six layers form a gradually constructed ladder: state (entity) → difference (content relation) → dependency (structural relation) → constraint (legitimacy) → information (recognizability) → stability (invariance). Each layer takes the previous layer as raw material. The seventh layer (change, memory, prediction, causation) consists of derived concepts built on these six layers; they are developed in Chapters 5, 6, and 7, and are tested to see whether they can really be logically derived from the basic layers rather than merely placed side by side.
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 5: A Reinterpretation of Change and Stability
+═══════════════════════════════════════════════════════════════════════
+
+1. Traditional Understanding and Its Predicament
+
+Traditionally, change is "the same thing having different states at different time points." This definition has two parts: identity ("the same thing") and temporal difference ("different time points"). Both depend on the temporal axis. What this paper attempts is to provide an equivalent that does not use the temporal axis.
+
+2. Change = Difference + Direction of Dependence
+
+In SDO, change is defined as follows:
+
+Change is an ordered pair (S1 → S2), where S1 ▷ S2 (S2 depends on S1) and Δ(S1, S2) ≠ ∅.
+
+That is, change consists of two components: state difference (Layer 2) and direction of dependence (Layer 3). Two states that are merely different (with difference but no dependence) do not constitute change; only when one state leads to another in the dependency structure is difference elevated to change.
+
+Here we must answer the question left by Section 1 of Chapter 3: where does direction come from? This paper's answer is that direction comes from the asymmetry of dependence, not from a global arrow of time. The direction of logical entailment (premise → conclusion), the direction of information encoding (source → image), and the direction of causation (cause → effect) are all local directions that depend on specific forms of dependence. There is no "Direction" with a capital D—only many local asymmetric dependencies.
+
+3. Genuine Change vs. Mere Difference
+
+From this we can distinguish "genuine change" from "states that are merely different":
+
+—Mere difference: S1 and S2 differ, but are not connected in the dependency structure (or are connected only by a symmetric constraint). For example, two unrelated possible world-configurations.
+
+—Genuine change: S1 and S2 differ, and S1 ▷ S2 (or the two are connected by a dependency chain). For example, "the lit match" depends on "the unlit match," and the two differ.
+
+This distinction is one of the core points of SDO. It shows that change is not another name for difference, but difference oriented within the dependency structure. This also explains why common sense refuses to call "two randomly different states" a change—because no dependency connects them.
+
+4. Must Change Have a Direction?
+
+We must answer honestly: in SDO, change has a direction, but this direction is local and given by specific forms of dependence, not global and given by a temporal axis. The "direction" of a change is simply the direction of the dependency it follows. This means that the same difference can constitute "changes" in different directions along different forms of dependence—this sounds counterintuitive, but it is a necessary consequence of SDO; its physical counterpart is in Chapter 8 (for example, the difference between reversible and irreversible processes).
+
+5. Reachability
+
+Reachability can be defined from dependency relations: state S2 is reachable from S1 if and only if there is a directed dependency chain S1 ▷ … ▷ S2. Reachability is the non-temporal counterpart of "before and after" in SDO. Note that reachability is a partial order (transitive and antisymmetric) and need not be a total order—there exist pairs of states that are mutually unreachable. This corresponds exactly to two spacelike-separated events in relativity (they lie outside each other's causal cones and are mutually unreachable).
+
+6. Identity and Continuity
+
+Traditionally, identity ("is it still the same thing?") depends on temporal duration. In SDO, identity is reconstructed as structural continuity: an entity is "the same" in a family of states F if and only if there is a structure P that remains invariant across all states in F (P is an invariant of F), and the members of F are connected by dependency chains. Identity is not "a thing preserving itself through time," but "the invariance of a structural pattern along a dependency chain."
+
+Accordingly, the SDO restatement of the Ship of Theseus problem is this: the question is not "which ship is the original one," but which structure P we choose as the invariant of "the ship's identity"—the morphological-functional structure (on which the ship whose planks are replaced one by one is the same ship) or the material structure (on which the newly assembled ship is the same as the original pile of planks). The choice of criterion does not depend on time, but on the task (tracking, management, attribution of responsibility).
+
+7. Summary and Remaining Problem
+
+Change has been successfully reconstructed in SDO as "difference + direction of dependence," and identity as "structural invariance." But a sharp remaining problem must be pointed out: is this "direction" of dependence merely another name for temporal order? This is an honest and unavoidable question, deferred to the pressure tests of Chapter 10 for a direct answer—if the answer is yes, SDO degenerates into eternalism plus a causal structure in disguise; if the answer is no, SDO genuinely offers something new. This chapter does not decide the issue.
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 6: A Reinterpretation of Memory and Prediction
+═══════════════════════════════════════════════════════════════════════
+
+1. The Traditional Understanding of Memory and Its Temporal Presuppositions
+
+Traditionally, memory is "the information or trace left in the current cognitive system by past experience." This definition anchors all three features of memory—directedness (pointing to the past), provenance (coming from real experience), and assessability (being capable of being true or false)—in "the past." The task of this chapter is to reconstruct these three features without using "the past."
+
+2. Memory = Informational-Dependence Encoding with a Causal Source
+
+In SDO, memory is defined as follows:
+
+A state S is a memory of state S′ if and only if: (i) S′ ▷ S (S depends on S′ in the sense of informational dependence, that is, the content of S is a function of the content of S′); (ii) the information structure of S contains a structure-preserving mapping (encoding) of S′; (iii) there is a causal history between S and S′, not merely a match of content.
+
+This definition reduces memory to a combination of three basic concepts: informational dependence (form 4 of Layer 3), structural mapping (Layer 5), and causal dependence (form 5 of Layer 3). Condition (iii) is necessary: without it, an imagined state that happens to have the same content as some real scene would also count as memory—this is lucky matching. But it must be admitted at once that condition (iii) introduces the concept of causation, and the non-temporal basis of causal direction is precisely what this paper has not fully resolved (Chapter 7; Pressure Test 4 in Chapter 10). This is a structural dependence of SDO's theory of memory, not a technical detail that can be ignored. Memory does not "point to the past"; it points to its source state along a direction of informational dependence that carries a causal history.
+
+3. Reduction of the Three Features
+
+(1) Directedness: the directedness of memory = the direction of informational dependence. Memory "points to" the state on which it depends informationally, just as a photograph "points to" the scene photographed—not because the scene is "in the past," but because the content of the photograph is a function of the content of the scene. Directedness is thoroughly reduced from "pointing to the past" to "pointing to the source."
+
+(2) Provenance: the source of memory = the other end of the informational-dependence chain that carries a causal history. For a memory to "come from real experience" means that its source state really exists in the world's state structure and that there is a causal history between it and the memory state; for a memory to "have no source" (as in fiction) means that the other end of this chain does not exist, or that its content is not a function of any real state.
+
+(3) Assessability/truth: the truth of memory is determined jointly by two conditions: the fidelity of the encoding mapping and the reality of the causal source. A memory S about S′ is true if and only if S's encoding mapping of S′ is structure-preserving (there is an isomorphism between the content of S and the content of S′) and there really is a causal history between S and S′; a memory is false if and only if the encoding mapping fails to preserve structure, or the claimed source relation does not hold. A case in which there is only content matching but no causal history (lucky matching) is not a true memory, but an imagined state that happens to coincide in content.
+
+4. A Non-Temporal Explanation of False Memory
+
+Traditionally, the puzzle of false memory is that it "feels as if it comes from the past" yet "does not come from the past." SDO's reinterpretation is this: a false memory is a state of encoding mismatch or failed source relation—its information structure claims (through the form of its content) to depend on some source state S′, but this source state either does not exist, or does not match its encoding, or there is no claimed causal history between it and S. The "illusion of directedness" in false memory is not "mistakenly pointing to the past," but "mistakenly pointing along a dependency chain that does not exist to a source that does not exist." This explains why false memory and true memory are indistinguishable in phenomenology—the difference between them lies not in experience but in whether the dependency chain really exists, and whether the dependency chain really exists is a structural fact, not an experiential fact.
+
+5. Memory and Personal Identity
+
+Traditionally, memory is often used to support personal identity (Locke: a person is the same person because they remember themselves). In SDO, this relation is restated as follows: a subject is "the same" if and only if there is an invariant structure P spanning multiple states (Section 6 of Chapter 5), and the self-recognition of this P is partly realized by memory states (informational dependence on one's earlier states). In other words, memory is not evidence of personal identity but a constitutive encoding of personal identity—self-identity is "made" by the informational-dependence structure of memory, not "discovered" by it.
+
+6. Prediction: Constraint-Governed Inference About an Undetermined State
+
+Traditionally, prediction is "the inference of a future state from the past and present." In SDO, prediction is defined as follows:
+
+Prediction is the derivation, starting from a set of known states K and under the constraint structure (Layer 4), of the content of an undetermined state U or of a probability distribution over U.
+
+The key to this definition is that it replaces "the future" with "the undetermined." In SDO, "the future" is not a temporal position but an epistemic state—a state not yet fixed by known constraints. Likewise, "the past" is another epistemic state—a state already used as a premise of derivation and fixed by constraints.
+
+7. Prediction, Uncertainty, and Probability
+
+Special care must be taken: the fact that prediction is no longer defined as "inference about the future" does not mean denying the uncertainty and openness in prediction. SDO must explain uncertainty and probability directly.
+
+Uncertainty = the non-uniqueness of candidate states compatible with known constraints. A state is "uncertain" if and only if multiple mutually incompatible states all satisfy the known constraints, and the available information is insufficient to distinguish them.
+
+Probability = a measure on the set of candidate states satisfying the constraints. Probability is not "the possibility of a future event" (the traditional view), but "the weight distribution of candidate states under given constraints."
+
+Prediction error = the inconsistency between the derived state (or distribution) and a state later fixed by other constraints. Note that "later" is still used here—but SDO's "later" is shorthand for "fixed by other independent constraints in the dependency structure," not temporal succession. Whether this holds is an object of pressure testing.
+
+8. Prediction vs. Deduction, Induction, and Probabilistic Reasoning
+
+Prediction in SDO is a unification of a family of inferences: deduction is the limiting case in which "constraints fully determine a unique candidate state"; induction is the case in which "constraints give only a tendency distribution over candidate states"; probabilistic reasoning is the case in which "candidate-state weights are calculated under a given measure." The three are not three different epistemic activities, but three segments of the same activity (constraint-governed inference) under different strengths of constraint. The difference between prediction and "explanation of an existing state" is no longer "pointing to the future vs. pointing to the past," but a difference in the direction of inference: prediction is "from constraints toward the undetermined end," while explanation is "from the result state back to the source of its dependence"—the two are two directions along the same dependency chain.
+
+9. Record Asymmetry: A Physical Fact That Must Be Acknowledged
+
+In SDO, "past" and "future" are names given by a cognitive system to the two directions of a dependency chain, but this naming is not arbitrary. We have records of the past but no records of the future; this is a record asymmetry, not a naming convention. Record asymmetry is grounded in the thermodynamic entropy gradient: the low-entropy boundary side leaves traces that can be encoded, while the high-entropy open end does not. Names can be swapped; physical asymmetry cannot. Therefore, the asymmetry between memory and prediction is real and thermodynamically grounded; the naming of "past" and "future" tracks this asymmetry, rather than being an arbitrary convention. SDO can explain the structural position of this asymmetry, but it cannot explain the phenomenological pastness of memory—why memory is experienced as "pointing to the past" remains, like the flow of time, an unsolved mystery.
+
+10. Summary
+
+Memory and prediction are both reconstructed in SDO: memory is "informational-dependence encoding with a causal source," and prediction is "constraint-governed derivation of possible states." Together they reveal a corollary of SDO: "past" and "future" are not two independent directions of the world, but names given by a cognitive system to the two directions of a dependency chain; yet this naming tracks the thermodynamically grounded physical fact of record asymmetry, and is therefore not arbitrary. This corollary is tested in the relativity and thermodynamics sections of Chapter 8.
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 7: A Reinterpretation of Causation
+═══════════════════════════════════════════════════════════════════════
+
+1. Traditional Theories of Causation and Their Temporal Presuppositions
+
+This chapter must engage directly with traditional theories of causation, including Hume, Kant, Lewis, and contemporary structural causal models.
+
+Hume reduces causation to constant conjunction, adding temporal priority and spatial contiguity. Hume's key contribution is to see that "causation is not logical necessity"—but he mistakenly assigns the contingency of causation to temporal order for its guarantee.
+
+Kant treats causation as an a priori category of the understanding, a condition of the possibility of experience; but at the empirical level, causation still operates through the temporal schema (the cause precedes the effect in time). Kant's insight is that "causation is a rule that constructs experience," but he binds this rule rigidly to the form of time.
+
+Lewis characterizes causation through counterfactual dependence: "if c had not occurred, e would not have occurred." The advantage of this theory is that it escapes "temporal priority" as the essence—counterfactuals themselves do not require time. But it still presupposes that possible worlds carry a temporal structure to support counterfactual comparison, and it cannot cleanly distinguish causal dependence from "dependence on a common effect."
+
+Structural causal models (Pearl, Woodward) characterize causation through "invariance under intervention": X is a cause of Y if and only if an external intervention on X changes Y, while an intervention on Y does not change X. This framework has in fact liberated causal direction from "temporal priority"—direction is given by the asymmetry of intervention. SDO's view of causation is precisely the de-temporalization of this framework to its limit.
+
+2. Causation = A Special Kind of Dependence
+
+In SDO, causation is defined as follows:
+
+Causation is a dependency relation satisfying two additional conditions: (a) asymmetry—S1 ▷ S2 and not S2 ▷ S1; (b) intervention stability—when S1 is changed externally while other states are held fixed, S2 changes accordingly, but not vice versa.
+
+Condition (a) excludes circular dependence (circular causation is treated separately in Section 7); condition (b) excludes logical and structural dependence (they are not causation, because logical entailment does not satisfy "intervention change"—changing a premise does not "produce" the conclusion but "constitutes" it). SDO thus cleanly distinguishes causal dependence from logical, informational, and structural dependence: causation is "the kind of asymmetric dependence that can be changed by intervention."
+
+3. Distinguishing Cause and Effect Through Structural Constraints
+
+Traditionally, cause and effect are distinguished by "which comes first." SDO distinguishes them by "which has intervention stability with respect to which": the cause is the endpoint that, when intervened on, changes the effect; the effect is the endpoint that, when intervened on, does not change the cause. This distinction does not invoke time. Notably, it corresponds exactly to the "intervention asymmetry of causal direction" in structural causal models, and it explains why we can often judge causal direction without reference to time (for example, in a static data set)—because directional information lies in the dependency structure, not in time.
+
+4. Can Causal Direction Be Established from Counterfactual Dependence?
+
+Yes, but with reservations. Lewisian counterfactual dependence can give causal direction: S1 is a cause of S2 if "if S1 did not obtain, S2 would not obtain" while "if S2 did not obtain, S1 might still obtain." This asymmetry does not invoke time. But counterfactual dependence has a known difficulty: it cannot distinguish "causation" from "common effect" (two effects both counterfactually depend on the same cause, but they are not causes of each other). SDO's treatment is to take counterfactual dependence as one necessary condition of causation and add intervention stability (condition b) as a supplement for sufficiency. Intervention stability excludes "common effects"—because intervening on one effect does not change the other. This combination is SDO's integration of Lewis's theory and structural causal models.
+
+5. Non-Temporal Causal Structure
+
+A core corollary of SDO is that causal structure is essentially non-temporal. A causal structure can be represented as a directed graph: acyclic (a DAG) when there is no feedback, and allowed to contain cycles when there is feedback. Its nodes are states, and its edges are asymmetric dependencies that are intervention-stable. This graph does not need a temporal axis—it can be entirely static (like the structure of a graph), and "time" is only the order we experience when walking along a path in the graph. This corollary is highly consistent with causal set theory in physics (Sorkin): the underlying structure of spacetime is a causal set that is a partial order; time is not a fundamental quantity but emerges from the causal partial order.
+
+6. Structural vs. Causal Dependence
+
+Structural dependence (the whole depends on its parts) and causal dependence (the effect depends on the cause) are strictly distinguished in SDO: structural dependence satisfies asymmetry (the part does not depend on the whole) but does not satisfy intervention stability—you cannot "intervene" on a part to "produce" the whole; the part merely constitutes the whole. Therefore structural dependence is not causation. This distinction explains the long-standing entanglement in traditional philosophy between "constitutive explanation vs. causal explanation": the property of a whole is constituted by its parts (structural dependence), not caused by them (causal dependence).
+
+7. Feedback Systems and Circular Causation
+
+SDO must explain feedback systems and circular causation. The traditional view of time finds circular causation troublesome, because "the cause precedes the effect" does not permit causal cycles. SDO has no such obstacle: a feedback system is a circular dependency structure—S1 ▷ S2 and S2 ▷ S1, where each segment of dependence satisfies intervention stability, but the whole forms a cycle. SDO's explanation is that circular causation violates no law; it merely shows that "causal direction is local and reversible"—at each segment of the cycle, direction is given by local intervention asymmetry; overall there is no single causal direction. This corresponds exactly to the physical fact of homeostatic regulation (thermostats, body temperature, ecosystems): they have no single arrow "from cause to effect," but a mutually sustaining cycle.
+
+8. Common Causes
+
+A common cause (confounding)—C causes both X and Y, so that X and Y are correlated without being causally related—is precisely characterized in SDO: C ▷ X and C ▷ Y, there is no direct dependence between X and Y, but X and Y are informationally correlated (because both depend on C). This explains the structural root of "correlation is not causation": correlation is a by-product of informational dependence (joint dependence on one state), while causation is direct dependence that is intervention-stable. The operational criterion for distinguishing them (intervene on X and see whether Y changes) remains unchanged in SDO and does not invoke time.
+
+9. Causal vs. Correlational Explanation
+
+From this we can cleanly answer "what is the difference between causal explanation and correlational explanation": causal explanation cites direct dependence that is intervention-stable; correlational explanation cites only informational correlation (which may be a common cause or pure coincidence). The former supports counterfactuals ("if not X, then not Y"), the latter does not. This distinction is completed entirely within SDO, without using time.
+
+10. Summary
+
+Causation is reconstructed in SDO as "a special dependence satisfying intervention stability and asymmetry." Its boundaries with logical, informational, and structural dependence are drawn one by one; circular causation, common causes, and the distinction between causation and correlation are all explained without temporal priority. Causal direction is revealed as intervention asymmetry rather than temporal priority—this is consistent with structural causal models, but goes further: SDO abandons even the last assumption that "causal structure must be embedded in time."
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 8: A Reinterpretation of the Physical World
+═══════════════════════════════════════════════════════════════════════
+
+This chapter tests whether SDO can explain the physical world. The discipline is this: every question distinguishes five levels—"scientific conclusion," "theoretical explanation," "SDO reconstruction," "philosophical inference," and "thought experiment"—and never conflates them.
+
+1. Motion
+
+[Scientific conclusion] Objects change position in space.
+[Theoretical explanation] Newtonian mechanics parameterizes motion as a function of position over time; analytical mechanics expresses motion as a trajectory in state space (phase space).
+[SDO reconstruction] Motion = a directed dependency chain in phase space: a series of states S1, S2, …, Sn, where Si ▷ Si+1 (the dependence given by the equations of motion). The key point is that the "order" of the trajectory is given by the direction of the equations of motion (for example, the generation of a Hamiltonian flow), and does not require an external temporal axis to arrange these states. Phase space itself is a state space without a temporal coordinate, and physicists have long performed time-free calculations within it.
+[Philosophical inference] "Time" is the name of the parameter of a phase-space trajectory, not something outside the trajectory.
+[Thought experiment] A timeless physicist who possesses all the states and the equations of motion could fully predict the motion—showing that all the information of motion lies in the dependency structure.
+
+2. Material Persistence
+
+[Scientific conclusion] An object has different properties at different times (position, momentum, temperature) yet is considered the same object.
+[SDO reconstruction] The persistence of an object = structural continuity (Section 6 of Chapter 5): an object is "the same" if and only if there is an invariant structure P (such as mass, charge, chemical composition, or even the continuity of its spatial trajectory) that remains invariant across all the object's states, and these states are connected by dependency chains. The identity of an object is grounded in the state-dependency structure, not in temporal duration.
+[Philosophical inference] Material identity is the preservation of an invariant structure along a dependency chain, not "the survival of an entity through time."
+
+3. Space
+
+[Scientific conclusion] Spatial relations (distance, adjacency, direction) are measurable.
+[SDO reconstruction] Spatial relations do not require a unified temporal axis: they can be entirely contents internal to a single state (the C-set of a state can include conditions such as "a is three meters from b"). Space is a constituent of states, not a container of states. Spatial relations are described in SDO independently of time.
+[Philosophical inference] "Must space and time together constitute the basic structure of the world?"—SDO's answer is no: space is a structure internal to states, while time (as dependency structure) is a relation among states; the two are not at the same level. This creates tension with the relativistic claim of "spatiotemporal unity," which is addressed in Section 5.
+
+4. Thermodynamics and the Arrow of Time
+
+This is the most severe challenge facing SDO and must be handled most carefully.
+
+[Scientific conclusion] The entropy of a macroscopic isolated system never decreases (the second law of thermodynamics); many macroscopic processes are irreversible.
+[Traditional explanation] Entropy increase defines the arrow of time: the past is low-entropy, the future is high-entropy.
+[SDO reconstruction] SDO must explain macroscopic asymmetry without appealing to "past/future." The approach is as follows: macroscopic states in state space are partitioned by entropy; the process of entropy increase is a dependency chain "from a low-entropy macroscopic state to a high-entropy macroscopic state." SDO asks: why does this chain have a single direction (low entropy → high entropy) rather than being bidirectional?
+
+The answer is counting asymmetry plus a boundary condition (the non-temporal version of the "Past Hypothesis," proposed by Albert and developed by Loewer): there are far more high-entropy macroscopic states than low-entropy ones; therefore, given a low-entropy boundary state (a state constrained and fixed as the starting point of a dependency chain), the dependency chain starting from it will, with overwhelming statistical likelihood, lead to a high-entropy state. The so-called "arrow of time" is precisely the direction "from the constrained low-entropy boundary toward the unconstrained high-entropy open end."
+
+[Key point] In this reconstruction, "the past" is reduced to "that special low-entropy boundary state in the dependency structure," and "the future" to "the unconstrained open end of the dependency structure." The irreversibility of entropy increase is not a fundamental temporal direction of the world, but the joint result of two factors: a boundary condition (a low-entropy starting point) plus counting asymmetry (far more high-entropy than low-entropy states).
+[Honest reservation] This reconstruction addresses the directionality of entropy increase, but it presupposes a low-entropy boundary condition—and this boundary condition itself (why one end of the dependency structure is low-entropy) is unexplained within SDO. This is an external boundary in SDO's explanation of thermodynamics; like physicists' lack of an explanation for the Past Hypothesis, SDO does no better, but merely expresses the same unsolved mystery in a different language.
+
+5. Relativity
+
+[Scientific conclusion] Special relativity: simultaneity is relative—whether two events are simultaneous depends on the reference frame; there is no global "present." General relativity: spacetime is curved, and its structure is determined by matter-energy.
+[Theoretical explanation] Spacetime is a four-dimensional Lorentzian manifold; a worldline is the spatiotemporal trajectory of an object; the light cone/causal cone delimits the causal future and causal past of an event (the set of events causally reachable from it).
+[SDO's alignment] Relativity is SDO's strongest ally in physics, for three reasons:
+
+(1) No global present: relativity has already cancelled the "privileged position" (see Chapter 3, Section 1, commitment 4), which is precisely the physical counterpart of SDO's core hypothesis H1. SDO is not opposing physics, but pushing a conclusion already implicit in physics to the metaphysical level.
+
+(2) Causal cone = dependency structure: the relativistic causal cone is not a temporal axis but a partial-order structure—timelike-separated events have a causal order (reachability), while spacelike-separated events have no causal order (mutual unreachability). This is exactly the physical realization of "reachability" in Chapter 5, Section 5: the fundamental causal structure of the world is a partial order, not a total order.
+
+(3) Spacetime structure is not fundamental: in general relativity, spacetime is determined by matter-energy (the Einstein field equations); it is not a background container in which events occur, but a result of event relations. This is consistent with SDO's ontological orientation that "dependency relations precede the spacetime container."
+
+[Boundary that must be clarified] Relativity has not proven that time does not exist. What it proves is "there is no global present" and "spacetime is relational," not "there is no time." Treating relativity as a proof of "the unreality of time" is an overreading. SDO claims only that relativity makes the assumption of a "unified temporal axis" no longer necessary in physics, not that it has been falsified.
+
+6. Quantum Theory
+
+[Scientific conclusion] Quantum states evolve deterministically according to the Schrödinger equation; measurement leads to wave-function collapse (the Copenhagen interpretation); entangled particles exhibit correlations beyond classical locality (violation of Bell's inequality, Bell 1964).
+[Theoretical explanation] The many-worlds interpretation, hidden variables, spontaneous collapse, and other interpretations remain in dispute.
+[SDO's inspiration] Quantum theory offers two inspirations for a non-temporal world-model, but both require restrained interpretation:
+
+(1) Entanglement = dependence without temporal order. The correlations of entangled particles do not decay with distance, do not depend on spatial adjacency, and do not depend on temporal succession (measurement correlations of entangled states are simultaneous and nonlocal). In SDO, entanglement is "a constraint dependence between two states (form 6 of Layer 3)"—a dependence without direction, without time, and without spatial adjacency. Quantum theory provides an example showing that the world's dependency structure need not have a temporal form.
+
+(2) Relative states/relationality. Rovelli's (2018) relational quantum mechanics claims that a quantum state is always defined relative to another system, and that there is no absolute state. This is consistent with SDO's orientation that "states are defined within the dependency structure": states are not absolute but relative—a state exists relative to the states it depends on and the states that depend on it.
+
+[Boundary that must be clarified] Entanglement is not "causal action beyond time." It does not transmit information, does not violate causality, and merely shows that dependency relations can be nonlocal and non-temporal. Interpreting entanglement as superluminal causation or causation beyond time is mistaken. SDO's conclusion is limited to this: entanglement is an instance of "directionless constraint dependence," which broadens the morphological spectrum of "dependence" without making any special claim about causation.
+
+7. Summary
+
+SDO can reconstruct the time-related phenomena in motion, material persistence, space, thermodynamics, relativity, and quantum theory, but in each case it appears as "expressing the same thing in a different language" rather than "giving new empirical predictions." The low-entropy boundary condition in thermodynamics is unexplained in SDO (on a par with the current state of physics); relativity and quantum theory provide SDO with instances of "no global present," "partial-order causal structure," and "directionless constraint dependence." The honest conclusion is this: SDO is compatible with physics, but does not yet provide predictive power beyond existing physical explanations. Its value lies at the conceptual level (Chapter 9), not at the empirical level.
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 9: Comparison with Traditional Philosophy of Time, and New Problems Generated by the New System
+═══════════════════════════════════════════════════════════════════════
+
+1. Item-by-Item Comparison with Traditional Theories
+
+[Temporal realism vs. anti-realism] SDO is neither realism nor anti-realism: it does not deny that the world has a real dependency structure, but it denies that this structure "is time." It shifts the focus of the debate from "whether time is real" to "whether the dependency structure is real"—and the latter is a less controversial and more empirically testable question.
+
+[Eternalism] Eternalism holds that past, present, and future are equally real, and that time is a four-dimensional block universe. SDO is closest to eternalism, but with one key difference: eternalism retains the B-relation "earlier/later" as the fundamental structure of the world, whereas SDO replaces it with the more general "dependence." SDO can therefore be seen as eternalism with the B-relation cancelled, or as relaxing the linear order of eternalism into a partial order or even a general dependency graph. Whether this relaxation yields a substantive gain is discussed in Chapter 10.
+
+[Presentism] Presentism holds that only the present is real. SDO explicitly rejects it: there is no privileged "present" (consistent with relativity).
+
+[Growing block universe] This view holds that the past and present are real, the future is not, and the present continually grows. SDO rejects the dynamic picture of "growth": there is no "present" advancing; only the dependency structure exists as a whole. The "growth" of the growing block universe is reduced in SDO to "the expansion of the cognitive system's 'range covered by known constraints' as it advances along a dependency chain."
+
+[Relational view of time (Leibniz)] This view holds that time is not a substance but a relation among events. SDO is an extreme version of the relational view: not only is time not a substance, but even the relation "earlier/later" is not fundamental—it is replaced by "dependence."
+
+[Process view of time (Whitehead)] This view holds that process is prior to substance, and that time is constituted by the generation of processes. SDO has an affinity with it (both oppose treating static substances as fundamental), but SDO replaces "process generation" with "state-dependence," because the word "generation" still implies time.
+
+[Theories of temporal emergence] These hold that time emerges from a more fundamental non-temporal structure (for example, the emergence of time in quantum gravity). SDO belongs to this family: it holds that time emerges from the dependency structure. The difference is that SDO does not commit to a specific physical mechanism of emergence, but engages only in conceptual reconstruction.
+
+[McTaggart's argument for the unreality of time] McTaggart proves that the A-series is contradictory and that the B-series is insufficient to constitute time, and concludes that time is unreal. SDO's relation to this argument needs precise specification: McTaggart's argument has a second horn—the B-series is insufficient to constitute time because, without the A-series' "becoming," there is no genuine change; a static B-series is merely a static arrangement. SDO's static dependency graph falls exactly into this second horn: it has no becoming, only a static "difference + direction." Pressure Test 3 in Chapter 10 admits that "change" is a replacement rather than an analysis, which amounts to admitting the second horn. SDO therefore does not surpass McTaggart but falls into his second horn: it retains a generalization of the B-relation while losing the becoming that would make it time. SDO is at most a structural description after McTaggart's negative conclusion, not a refutation of him.
+
+[Barbour's static ontology (the nearest predecessor, which must be confronted directly)] Barbour's The End of Time (1999) holds that time does not exist, that reality consists of "time capsules" (Nows) in a static configuration space (Platonia), and that the appearance of time arises from the structure of configurations. This is almost isomorphic to SDO (static states plus structure, with time as an approximate idealization of structure), and is SDO's closest predecessor, which must be confronted directly. Honest comparison: SDO and Barbour share static ontology and the core claim that "time is an emergent appearance"; SDO's incremental contribution is to synthesize Barbour's configuration structure with causal-set partial order, structural causal models, and relational quantum mechanics under the language of a dependency graph. But Barbour faces the same difficulty of "how a static structure yields the appearance of flow" (how a time capsule contains a sense of history), and SDO inherits this unsolved difficulty (Pressure Test 8). SDO's novelty is therefore synthetic, not a new ontology; its phenomenological deficit is homologous with Barbour's.
+
+[Relativity-based philosophy of spacetime] SDO and relativity-based philosophy of spacetime agree on "no global present"; the disagreement is that relativistic philosophy usually still retains "spacetime" as a fundamental four-dimensional structure, whereas SDO claims that even "spacetime" is a projection of the dependency structure.
+
+[Contemporary theories of causation] SDO's view of causation (Chapter 7) is built directly on structural causal models; it is their de-temporalization.
+
+2. Which Traditional Difficulties SDO Resolves
+
+(1) McTaggart's A-series contradiction: there is no longer an A-series, so the contradiction disappears; but the "becoming" deficit of the B-series is not supplied, and SDO falls into the second horn (see above). This is an item with both gains and costs.
+
+(2) The difficulty of locating "the present": the privileged position is cancelled, and the difficulty disappears.
+
+(3) The legitimacy of circular causation: the traditional view of time can hardly accommodate causal cycles, while SDO accommodates them naturally (Chapter 7, Section 7).
+
+(4) The conceptual status of nonlocality: quantum entanglement is an "anomaly" in the traditional view of time, but a normal member of "directionless constraint dependence" in SDO.
+
+3. Which New Difficulties SDO Creates
+
+(1) The phenomenological gap: SDO does not explain at all the subjective experience of "time passing"—it reduces passage to the direction of dependence, but this reduction cannot explain why we experience passage rather than stasis. This is SDO's greatest deficit (discussed in detail in Chapter 10).
+
+(2) Insufficient explanatory power regarding direction: SDO attributes direction to "the asymmetry of local dependence," but does not explain why the macroscopic world exhibits a single dominant direction (the direction of entropy increase). It explains this by a boundary condition plus counting asymmetry, but the boundary condition itself is unexplained.
+
+(3) It may be merely a disguise: if "dependence" ultimately turns out to be merely another name for "temporal order," SDO degenerates into eternalism in disguise. This is the core target of the pressure tests in Chapter 10.
+
+4. New Problems Generated by the New System (the Exploratory Part of This Study)
+
+After SDO is constructed, it generates a set of problems that traditional philosophy of time has rarely addressed directly. The following are the most valuable among them; for each, we explain why traditional concepts have difficulty expressing it, why SDO generates it, whether it has independent value, and what the preliminary answer is.
+
+[New Problem 1] Is there a non-temporal kind of reachability among states?
+
+Traditional "reachability" is always understood as "being reachable sooner or later in time." SDO's reachability (Chapter 5, Section 5) is purely dependency-chain-based: S2 is reachable from S1 if there is a dependency chain S1 ▷ … ▷ S2. This "reachability" does not invoke time. Its independent value lies in providing a more general concept of "before and after" that can unify "temporal before/after" with "logical priority" and "causal priority." Preliminary answer: reachability is more fundamental than temporal before/after; temporal before/after is an instance of reachability under a specific form of dependence (causal dependence).
+
+[New Problem 2] Is there a state that structurally depends on another state but has no temporal before/after at all?
+
+Yes. Logical dependence (the conclusion depends on the premise) is structural dependence without temporal before/after; the correlational dependence of entangled quantum states is also without temporal before/after. Traditional concepts have difficulty expressing this because they tacitly identify "dependence" with "before/after." SDO, by distinguishing the seven forms of dependence (Chapter 4, Layer 3), directly provides affirmative instances.
+
+[New Problem 3] Is it possible for memory not to have a temporal direction in the traditional sense?
+
+Traditional memory necessarily "points to the past." SDO's memory points to the "source state of information" (Chapter 6), and its direction is the direction of informational dependence carrying a causal history. This yields a possibility that traditional theory cannot accommodate: a system's memory can point to a state on which it informationally depends but which, in the traditional view of time, lies "in the future"—for example, in a system with a simultaneous structure (such as a static solution space), there is only dependence between "memory" and "what is remembered," with no before/after. Preliminary answer: the "temporal directionality" of memory is a special case of informational dependence carrying a causal history in a world dominated by causal dependence; it is not the essence of memory.
+
+[New Problem 4] If causation is a special kind of dependency structure, are there multiple different causal directions?
+
+Traditionally there is only one causal direction (cause → effect). SDO allows different forms of dependence to give different directions: logical direction (premise → conclusion), informational direction (source → image), causal direction (cause → effect), and constraint direction (constraint → constrained). These directions need not coincide. Preliminary answer: there are multiple "directions," and "causal direction" is only one of them; a system's "sense of time" comes from which direction it primarily uses to organize action.
+
+[New Problem 5] If there is no unified temporal axis, does individual identity need to be redefined?
+
+Yes. Traditional individual identity = persistence through time. SDO reconstructs identity as structural invariance (Chapter 5, Section 6), without invoking time. Independent value: this allows "identity" to apply to non-temporal entities (mathematical objects, corporations, species), and shifts the debate over "personal identity" from "soul/psychological continuity" to "which invariant structure is maintained."
+
+[New Problem 6] If dependency structures among states can form cycles, is there non-temporal circular causation?
+
+Yes, and there are physical instances (homeostatic feedback). SDO's characterization of circular causation (Chapter 7, Section 7) does not invoke time, and accommodates it more naturally than the traditional "cause precedes effect."
+
+[New Problem 7] If the world as a whole is a dependency structure, is the observer itself merely a local information system within this structure?
+
+This is SDO's most radical new problem. If the world is a dependency structure, then the observer (cognitive system) is also a local part of this structure—a subsystem that performs information mapping (Layer 5). "Observation" is therefore no longer "a subject standing outside the world looking at the world," but "an information mapping from one local part to another within the dependency structure." Preliminary answer: yes. This means that the observer is a local information system, and its subjectivity (as a cut within the dependency structure), its tracking of its own identity, and its dependency relations with the world are three aspects of the same structure, not three independent relations. This requires further research.
+
+[New Problem 8] If there is no unified temporal axis, do the preservation and transmission of information require new theoretical definitions?
+
+Yes. Traditional information theory uses "time" to distinguish sending from receiving. SDO replaces "temporal succession" with "the direction of informational dependence" (source → image). The preservation of information = the structural encoding of one state by another (memory); the transmission of information = the composition of encoding mappings along a dependency chain. Preliminary answer: the concept of information actually becomes purer in SDO—it does not need time, only difference and mapping.
+
+[New Problem 9] Is there a world-structure that cannot be accurately expressed in temporal language?
+
+Yes. Circular dependency structures, directionless constraint dependence (entanglement), and branching dependency graphs cannot be accurately expressed in the language of "linear time"—when forced into linear order by temporal language, they necessarily lose structure. This is precisely why SDO exists: it does not seek to "abolish" temporal language (temporal language remains useful locally), but to provide a more general language for structures that temporal language cannot express.
+
+[An honest statement about novelty] Among the nine problems above, most can be traced in varying degrees to existing discussions—reachability (modal logic), non-temporal memory (the memory paradox in the block universe), relational quantum mechanics (the observer as a relative system), and causal set theory (partial-order causation). This paper does not claim that these problems are "thoughts that have never appeared in the history of human philosophy." Its contribution lies in unifying them under one conceptual system (SDO) and giving a unified derivation, rather than presenting them separately and scattered.
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 10: Theoretical Pressure Tests
+═══════════════════════════════════════════════════════════════════════
+
+This chapter is the paper's self-trial. It examines one by one the difficulties SDO may have, stating honestly what can be resolved and explicitly acknowledging what cannot.
+
+1. Pressure Test 1: Does the concept of state tacitly presuppose time?
+
+Examination: A state is defined as "a set of obtaining conditions and their internal relations," carrying no temporal coordinate. The definition itself contains no time. But there is a hidden risk: when we say "state S1 differs from S2," have we already presupposed "they are at different time points"? This paper's answer is no—difference is a purely contentual relation (Chapter 4, Layer 2) and does not require a temporal position. The real risk lies in "dependence" (Pressure Test 2), not in "state."
+
+[Conclusion] The concept of state basically passes, but the concept of dependence is the real test.
+
+2. Pressure Test 2: Is dependency merely another way of expressing temporal order?
+
+This is the question on which SDO's survival depends. This paper confronts it in four steps.
+
+First step: admit that some dependencies really are temporal order. Causal dependence (cause → effect) in the macroscopic world is almost always accompanied by temporal succession; if SDO's "dependence" had only the form of causal dependence, it would indeed be temporal order in disguise.
+
+Second step: point out that dependence is broader than temporal order. Logical, structural, informational, and constraint dependence are not temporal order—the conclusion's dependence on the premise is not "later in time," and the part's dependence on the whole is not "later in time." Therefore "dependence" is not another name for "temporal order," but its generalization: temporal order is a proper subset of dependence.
+
+Third step: point out that even for directed dependence, its direction is not the same as temporal direction. Is the direction of logical entailment (premise → conclusion) reversible? No, the direction of logical entailment is fixed; but between two propositions that do not entail each other, there is no direction. Temporal order is a total order (any two points are comparable), whereas dependency structure is a partial order or even a general graph (there are incomparable elements and possible cycles). The difference between total and partial order is not a rhetorical difference but a structural one. SDO's claim is precisely this: the fundamental structure of the world is a partial order (or a more general dependency graph), and the temporal axis (a total order) is its idealization under certain local conditions.
+
+Fourth step: honestly assess the weight of this claim. If the fundamental structure of the world is only a partial order, while we experience a total order at the macroscopic scale, then SDO must explain "why the partial order looks like a total order locally." This paper's explanation is that, in regions dominated by a low-entropy boundary condition and local causation, the dependency structure approximates a chain (a total order); the temporal axis is a further idealization of this approximation. This explanation is feasible, but it is approximate and local, not exact.
+
+[Conclusion] "Dependence" is not a disguise for "temporal order"—it is its generalization; but SDO thereby assumes a new obligation: to explain how a total order emerges from a partial order. This obligation is partly fulfilled and partly suspended in Chapter 8, Section 4 (thermodynamics). Two questions need to be distinguished here: that dependence as a relation is broader than temporal order is established; whether the direction of dependence is more fundamental than temporal direction is another question, to be treated in Pressure Test 11.
+
+3. Pressure Test 3: Without a temporal axis, how is change of state defined?
+
+Examination: SDO defines change as "difference + direction of dependence" (Chapter 5, Section 2). This definition does not invoke time. But it must be admitted that it rewrites "change" from "the way a thing is at different times" into "a directed relation between two states," and whether the latter still deserves to be called "change" is a question that can be challenged. If an opponent insists that the original meaning of "change" must include time, then SDO has not "reinterpreted change" but "replaced the concept while still calling it change."
+
+[Conclusion] SDO's definition of change is internally consistent, but its semantics of "change" is a replacement rather than an analysis. This paper accepts this criticism and declares that SDO's "change" is a stipulated technical concept whose relation to ordinary "change" is isomorphic rather than synonymous.
+
+4. Pressure Test 4: If states have no before and after, how are cause and effect distinguished?
+
+Examination: SDO distinguishes cause and effect through intervention asymmetry (Chapter 7, Section 2), without invoking time. But there is a limit that must be faced. Inferring causal structure from purely observational data, under the Markov and faithfulness assumptions, generally determines only a Markov equivalence class (a CPDAG), not a unique directed acyclic graph. The direction of many edges cannot be determined unless additional assumptions are introduced—interventional data, temporal order, or parametric assumptions (such as the non-Gaussianity of LiNGAM). In other words, temporal order is often precisely the additional assumption that breaks directional ambiguity.
+
+A deeper circularity: Pearl's do-operator is defined relative to an already given causal model (a DAG)—do(X) cuts X's incoming edges, and "incoming edges" already presuppose causal direction. Thus intervention asymmetry is a criterion of direction, not a ground of direction; it presupposes the direction it is supposed to provide. SDO has not derived causal direction non-temporally from pure structure; it has presupposed the direction of the structural causal model.
+
+[Conclusion] This item cannot count as passed. SDO succeeds in "detecting direction without invoking time once a causal model is given," but fails in "deriving direction non-temporally." Direction is an external input, not an output of SDO. This is a core limit of SDO, and Pressure Test 11 will treat it further from the opposite side.
+
+5. Pressure Test 5: If memory has no temporal direction, how is the source of memory explained?
+
+Examination: SDO reduces the source of memory to "the other end of the informational-dependence chain that carries a causal history" (Chapter 6, Section 3). This is basically internally consistent, but it inherits the unresolved problem of causal direction (Pressure Test 4): to distinguish true memory from lucky matching, one must appeal to causal history, and the non-temporal basis of causal history has not been established. Moreover, the traditional claim that "memory points to the past" has an irreducible experiential component—memory feels as if it points to the past, and this sense of directedness does not disappear when we switch to the language of "information source." SDO explains the structure of memory but not the phenomenology of memory.
+
+[Conclusion] The structural level basically holds, but depends on causal direction; the phenomenological level is unexplained (combined with Pressure Test 8).
+
+6. Pressure Test 6: If prediction does not point to the future, how are prediction and explanation distinguished?
+
+Examination: SDO distinguishes them by "direction of inference" (Chapter 6, Section 8): prediction moves along a dependency chain from constraints toward the undetermined end, while explanation moves from the result state back to its source. This distinction is clear and operational. But it must be admitted that once "the future" is reduced to "the undetermined end," anything undetermined becomes "the future"—including a part of a static solution space that has not yet been calculated. This blurs the boundary between "prediction" and "calculation."
+
+[Conclusion] Basically passes, but the ordinary meaning of "prediction" (inference about future time) is significantly diluted. This is a cost, not an error.
+
+7. Pressure Test 7: If all states are mutually dependent, does this generate circular argument?
+
+Examination: This is a real risk. If SDO explains everything by dependence, while dependence itself is defined by states and states are located by dependence (Chapter 4, Layer 1), there is a circle. This paper's response has two steps: first, the definitions at the basic level are not circular—states are defined by "content" (without invoking dependence), and dependence is defined by the constraint relations among obtaining conditions (without invoking time); second, circularity appears only in higher-order concepts (identity, memory, causation), and these higher-order concepts are constructed from the basic level. A constructive definition may refer to already defined concepts; this is normal recursive definition, not circular argument.
+
+[Conclusion] The basic level is not circular; the "circularity" at higher levels is recursive definition and is acceptable. But one residue remains: are states and dependence ontologically mutually presupposing (without dependence there is no recognizable state, and without states there is no object to depend on)? This is a remaining problem at the end of the paper.
+
+8. Pressure Test 8: Can SDO explain the phenomenology of the flow of time?
+
+This is SDO's greatest failure, and this paper must acknowledge it explicitly. SDO can reconstruct the structure of time (order, direction, dependence), but it cannot explain at all why time is experienced as flowing—why "the present" seems to move, why we feel ourselves sliding from the past into the future. SDO reduces passage to "the expansion of the cognitive system's range of known constraints as it advances along a dependency chain," but this reduction is a third-person description, not first-person experience. It does not explain why this "advance" presents itself to the experiencer as "passage" rather than as "a static structure unfolding before me."
+
+[Conclusion] SDO goes bankrupt on phenomenology. It is a metaphysics of "temporal structure," not a theory of "temporal experience." This paper does not pretend that it can explain the latter, and explicitly lists "why the advance of structure is experienced as passage" as a question SDO cannot answer and this paper does not pretend to answer.
+
+9. Pressure Test 9: Does SDO offer a genuine explanatory advantage over traditional theories of time?
+
+Honest assessment: at the level of empirical prediction, no—SDO produces no new empirical predictions; it is compatible with existing physics but does not surpass it. At the level of conceptual unification, yes—SDO unifies McTaggart's contradiction, relativity's no global present, quantum nonlocal correlations, the thermodynamic arrow, and circular causation under one framework of "dependency structure." But this "unification" is descriptive, not explanatory: it provides a common language but no new mechanism.
+
+[Conclusion] SDO's value lies at the conceptual level, not the empirical level. Treating it as a theory that "discovers new facts about the world" is an overclaim; treating it as a conceptual engineering project that "provides a more general descriptive language" is the appropriate positioning.
+
+10. Pressure Test 10: Can the new system explain actual physical measurement?
+
+Examination: Physical measurement is always measurement "at some time." SDO reconstructs "measurement at some time" as "an informational-dependence event between a measuring state and a target state." This is internally consistent. But actual physical measurement practice (calibrating clocks, recording time stamps, calculating time intervals) does not change because of SDO—SDO provides no better measurement method and predicts no difference in any measurement result.
+
+[Conclusion] SDO is compatible with actual measurement but makes no contribution. It is a metaphysical reconstruction, not a measurement science.
+
+11. Pressure Test 11: Is the direction of dependence, rather than the reverse, grounded in temporal asymmetry?
+
+A serious counterargument (the Price–Albert–Loewer line) holds that thermodynamic temporal asymmetry is more fundamental than the direction of dependence: the low-entropy boundary grounds record asymmetry (→ the direction of memory), intervention asymmetry (→ the direction of causation, because agents are themselves far-from-equilibrium systems), and encoding asymmetry (→ the direction of information). If this counterargument holds, then the direction of dependence is grounded in temporal asymmetry, not the reverse.
+
+This paper takes this counterargument seriously but does not adjudicate it—it is itself a controversial philosophical position. What this paper must admit is this: SDO's H3 ("dependence is more fundamental than time") has not been established as a priority claim and may well be reversed. According to this counterargument, the low-entropy boundary is not an optional add-on but the ground of all directional dependence. Accordingly, this paper downgrades "dependence is more fundamental" from a claim to an unresolved hypothesis.
+
+[Conclusion] This item does not pass. SDO can show that dependence relations are broader than the temporal axis, but cannot show that the direction of dependence is more fundamental than temporal direction; the ground of direction still lies on the side of temporal asymmetry, or at least has not been excluded from that side.
+
+12. Pressure Test 12: Are constraints the real explanatory items?
+
+Examination: In SDO, constraints (laws and boundaries) actually do the main explanatory work: which states are possible and which are not is determined by constraints; dependency relations are derived from the state space allowed by constraints. The actual flow of explanatory force is: constraints (laws + boundaries) → dependency structure → temporal appearance. If so, SDO is in substance a three-part structure of "laws + states + dependence," and dependence is not the most basic layer.
+
+[Conclusion] This item requires redefining the ontological hierarchy. Dependence is the core relation of SDO's descriptive language, but it is not the ultimate ontological foundation; constraints and laws are at least as basic as dependence. Chapter 4 calls states "the starting point at the descriptive level" rather than "the ultimate ontological priority" precisely in order to accommodate this conclusion.
+
+13. Summary
+
+The results of the twelve pressure tests are not uniform. The concept of state (Test 1) and the distinction between prediction and explanation (Test 6) basically hold; the structural level of memory (Test 5) basically holds but depends on causal direction; the recursion problem at the basic level (Test 7) is acceptable; "dependence is not a disguise for temporal order" (Test 2) holds, but SDO thereby assumes the new obligation of explaining how a total order emerges from a partial order; change (Test 3) is a technical replacement rather than a semantic analysis; causal direction (Test 4) cannot be derived from pure structure—direction is an external input; whether dependence is more fundamental than time (Test 11) has not been established and may be reversed; whether constraints are the real explanatory items (Test 12) requires redefining the ontological hierarchy; phenomenology (Test 8) fails completely; explanatory advantage (Test 9) holds only at the conceptual level; actual measurement (Test 10) receives no contribution. In sum: SDO is broadly internally consistent at the structural level, but has structural deficits in three places—direction, dynamics, and phenomenology. These deficits do not constitute a fatal refutation of the system, but they define its nature: it is a descriptive language, not a proven ontological reduction.
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 11: Conclusion
+═══════════════════════════════════════════════════════════════════════
+
+1. Main Results
+
+This paper has completed a limited thought experiment: temporarily abandoning the unified temporal axis, reconstructing change, memory, prediction, and causation in terms of "state + dependence," and testing its explanatory power for the physical world. The result is a reconstruction of a seven-layer conceptual system (the first six layers are basic concepts, and the seventh layer consists of the four derived concepts of change, memory, prediction, and causation), together with a non-temporal alignment with thermodynamics, relativity, and quantum theory.
+
+2. Answer to the Core Question
+
+"Without a unified temporal axis, can change/memory/prediction/causation still be explained?"—At the structural level, yes (as conceptual reconstruction); at the levels of direction, dynamics, and phenomenology, no, not completely. Direction is an external input; dynamics requires a temporal token structure; phenomenology is untouched.
+
+3. Theoretical Contribution (Honest Positioning)
+
+The contribution is conceptual synthesis and clarification, not an ontology that claims to discover new facts about the world: it unifies scattered temporal anomalies under the language of a dependency graph; it clearly distinguishes seven forms of dependence; and it attributes causal direction to intervention asymmetry (within a given model). These components (B-series theory, causal sets, structural causal models, Barbour, relational quantum mechanics) are not original to this paper; its contribution is their systematization and honest marking of boundaries.
+
+4. Limitations
+
+(1) Directional circularity: intervention and boundaries presuppose direction; SDO does not derive direction.
+(2) The counterargument: temporal asymmetry may ground the direction of dependence; the priority question is unresolved.
+(3) Phenomenological deficit: no explanation of the flow of time (homologous with Barbour).
+(4) Dynamic deficit: static states erase recurrence; feedback and cycles require a temporal token structure.
+(5) Memory deficit: excluding lucky matching requires causal history, and the non-temporal basis of causal history is unresolved; the phenomenological pastness of memory is unexplained.
+(6) Constraint priority: dependence is derived from laws and is not the most basic.
+(7) No new empirical predictions; the low-entropy boundary is unexplained.
+(8) McTaggart's second horn: without becoming there is no genuine change; SDO's "change" is a technical replacement.
+
+5. Directions for Further Research
+
+(1) The ground of asymmetry: where do causal/temporal asymmetries come from (further evaluation of the Price/Albert/Loewer counterargument).
+(2) Formalizing dynamics: state types/token structures that can accommodate recurrence and feedback.
+(3) Phenomenology: an explanation of the flow of time (this paper does not pretend to solve it).
+(4) A deeper comparison with Barbour's time capsules.
+
+6. Final Judgment
+
+Applying the method to itself: this paper interrogates the "temporal axis" and stops at the "dependency structure"; taking one step further back, the bottom of the container is "why are there states? why is there dependence? why does dependence have a direction?" The final judgment is a reversal: the question is not "what remains when time is removed," but "without temporal asymmetry, where does the direction of dependence come from?"—the answer this paper gives (boundaries, intervention) already presupposes what it seeks to cancel. Time may not be reducible to dependence; rather, the direction of dependence itself may require time. This is the core limit that this paper quietly introduces at every step and must finally acknowledge. Recursion has no end; what this paper can do is mark this decision and leave the question of direction open.
+
+═══════════════════════════════════════════════════════════════════════
+References
+═══════════════════════════════════════════════════════════════════════
+
+1. Philosophy of Time
+
+McTaggart, J. M. E. (1908). The Unreality of Time. Mind, 17(68).
+
+Prior, A. N. (1967). Past, Present and Future. Oxford University Press.
+
+Sider, T. (2001). Four-Dimensionalism. Oxford University Press.
+
+Mellor, D. H. (1998). Real Time II. Routledge.
+
+Dainton, B. (2010). Time and Space (2nd ed.). Acumen.
+
+2. Time and Physics
+
+Albert, D. (2000). Time and Chance. Harvard University Press.
+
+Loewer, B. (2012). Two Accounts of Laws and Time. Philosophical Studies, 160(1).
+
+Price, H. (1996). Time's Arrow and Archimedes' Point. Oxford University Press.
+
+Rovelli, C. (2018). The Order of Time. Riverhead Books.
+
+Sorkin, R. D. (2005). Causal Sets: Discrete Gravity. In Lectures on Quantum Gravity. Springer.
+
+Bell, J. S. (1964). On the Einstein Podolsky Rosen Paradox. Physics Physique Fizika, 1(3).
+
+3. Theories of Causation
+
+Hume, D. (1748). An Enquiry Concerning Human Understanding.
+
+Lewis, D. (1973). Causation. Journal of Philosophy, 70(17).
+
+Pearl, J. (2009). Causality (2nd ed.). Cambridge University Press.
+
+Woodward, J. (2003). Making Things Happen. Oxford University Press.
+
+4. Information Theory
+
+Shannon, C. E. (1948). A Mathematical Theory of Communication. Bell System Technical Journal, 27.
+
+5. Process and Relational Philosophy
+
+Whitehead, A. N. (1929). Process and Reality. Macmillan.
+
+Leibniz, G. W. (1715–16). Correspondence with Clarke.
+
+Barbour, J. (1999). The End of Time. Oxford University Press.
