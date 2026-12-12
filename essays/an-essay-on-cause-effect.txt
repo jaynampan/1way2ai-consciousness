@@ -1,0 +1,391 @@
+The Arrow Is the Shadow of the Intervener
+——A Philosophical Deconstruction and Reconstruction of "Must Causality Point from One Event to Another?"
+
+
+Abstract
+
+"Must causality necessarily point from one event to another?" This question has been debated in philosophy for over two centuries, yet the answers have never converged. The diagnosis of this essay is that the question itself is defective in form: it presupposes four unproven things—that causality is a relation, that this relation is dyadic, that it is directional, and that its two relata are discrete "events." These four presuppositions are not gifts from the world; they are the factory default settings of a local agent.
+
+The essay proceeds in four steps. Step one (diagnosis): it dismantles the four presuppositions one by one, showing that each can and should be suspended—causality need not be a relation (it may be a power or a process), need not be dyadic (it may be a loop or a network), need not have an a priori direction (direction derives from two contingent sources, statistics and action), and need not take events as its relata (these may be states, absences, or capacities). Step two (mechanism): it traces the cognitive origin of the event arrow, arguing that it is the depersonalized generalization of two perceptual templates—"agent–action–patient" and "collision–motion." The event arrow is not the result of philosophical analysis but the factory default of the perceptual system. Step three (breakthrough): it locates where the arrow breaks—quantum measurement (the relata do not exist prior to measurement), steady-state feedback (causation forms loops whose direction is fixed by the point of intervention), and disembodied systems (dependence without arrows)—and derives from this the necessary and sufficient conditions for the arrow: it requires both "the individuation of discrete events" and "a local position of intervention." Step four (reconstruction): it answers directly—the event arrow is not the general form of causality but the perceptual prototype of that general form, "invariance under intervention"; the general form relates variables, states, or capacities, its direction is given by the asymmetry of intervention, and it requires neither temporal priority nor contact transmission.
+
+The central thesis of this essay is: the arrow of causality is the shadow of the intervener. Causality appears as "event → event, directional, cause before effect" because we are embodied beings acting at a point in space and across an interval of time. A purely passive observer has only covariance; a being in thermal equilibrium has only mutual constraint; a disembodied system has only dependence—they are not "another kind of causality" but the state in which "the arrow has not yet been lit by action." The real division is therefore not "event vs. non-event," but "grounded causality with local action" versus "suspended dependence without it."
+
+Chapters 8 and 9 compare this position, one by one, with Hume, Kant, Lewis, interventionism, process theory, dispositionalism, and Russell's eliminativism about causation, and respond to five objections. Finally, the essay turns its method on itself, acknowledging that its own language cannot leave the causal prototype—because the author is an intervener—and marking a deeper, still-unexamined presupposition: that causality is a "structure" at all.
+
+Keywords: causality; intervention; event; invariance; individuation; grounding; Russell; counterfactual dependence; powers; process theory of causation
+
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 1  The Structure of the Problem: Four Presuppositions in a Bad Question
+═══════════════════════════════════════════════════════════════════════
+
+1. The Origin of the Question
+
+"Must causality necessarily point from one event to another?" On its surface this is a question about the world; in reality it is a question about how we cut up and organize the world. This essay does not survey philosophers' different answers to causation; it interrogates the question itself—for when a debate remains motionless while the evidence keeps accumulating, the trouble is usually not that the question is too hard, but that the concepts it depends on cannot distinguish what the contending parties want to distinguish.
+
+The grammar of the question has already smuggled in four presuppositions. Not one of them has been proven; all were brought in by the question itself. The task of this essay is to dismantle these four presuppositions one by one, and to see what remains of "causality" once they are removed.
+
+2. The Four Presuppositions
+
+(1) Causality is a relation. The question presupposes that causality is, first of all, a structure of "a connection between two terms," and not something else—for instance, a monadic capacity (the fragility of glass) or a field/process (the continuous transfer of energy). The relation presupposition confines causality to "between two things," which is far from self-evident.
+
+(2) The relation is dyadic. The question presupposes that causality has two relata (cause and effect), rather than a many-body structure, a network structure, or a loop. The dyadic presupposition rules out such ubiquitous forms as "many causes, one effect," "one cause, many effects," and "reciprocal causation."
+
+(3) It is directional. The question uses the word "point to," presupposing asymmetry: cause first, effect after; the arrow is irreversible. The direction presupposition smuggles temporal priority into the very definition of causality.
+
+(4) The two relata are "events." The question presupposes that what the arrow connects are discrete events (the striking of the match, the lighting of the match), rather than objects, properties, states, capacities, or conditions. The event presupposition confines causality to "discrete, bounded, countable occurrences."
+
+3. The Deep Structure of the Question: Individuation Plus Directionality
+
+Of the four presuppositions, the most hidden and the most crucial is the fourth—that the relata are "events." An "event" is the product of individuation (reification): the carving of continuous flux into bounded, nameable, countable units. The deep structure of the question is therefore "individuation plus directionality": first cut out two events, then draw an arrow between them.
+
+Individuation is not a neutral act of observation but a cognitive operation. A human cognitive system must cut the continuous world into units before it can name, count, track, and act upon them; and every cut simultaneously produces the product of the cutting (the unit) and the boundary of the cutting (the gap between units). The problem of causation sits precisely on these gaps: once the "cause-event" and the "effect-event" have been carved out, the gap that opens between them is exactly where the arrow gets drawn. In other words, the problem of causation is not an isolated metaphysical question; it is the extension of the operation of individuation along the dimension of "direction": individuation first carves the flux into units, and directionality then draws arrows between the units; only the superposition of the two operations yields the complete causal picture of "one event causing another."
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 2  The Origin of the Question: The Anxiety of Cutting
+═══════════════════════════════════════════════════════════════════════
+
+1. Why the Question Is Posed
+
+A question like "must causality point from event to event" requires a cognitive capacity that appeared very late: the capacity to objectify one's own default causal template as one template among many possible ones. What is distinctive about this question, however, is that it was born of an anxiety about cutting.
+
+When we say "the striking of the match caused the lighting," we are in fact doing two questionable things: first, from a bundle of simultaneously holding conditions (the presence of oxygen, the dryness of the match, a sufficient temperature, someone striking it...), we single out "the striking" as "the cause"; second, we cut "the striking" and "the lighting" into two separate events and draw an arrow between them. The question arises precisely from a lurking unease about these two operations: the cutting seems arbitrary—why the striking rather than the oxygen? And the arrow seems arbitrary—why not the lighting "causing" the striking?
+
+2. Two Cuts and One Arrow
+
+In other words, this question was brought forth by our own operations turned against themselves. We grew accustomed to causal discourse, and then one day noticed that causal discourse always demands that we first make two cuts and then draw an arrow—and neither the cuts nor the arrow were handed to us by the world; we swung them ourselves.
+
+Here we need to describe precisely how deep the arbitrariness of the cutting goes. Take the lighting of the match: the list of candidate causes is open—the striking, the oxygen, the dryness, the flammability, the room temperature, the atmospheric pressure, even the initial conditions of the entire universe—any of which could, in some context, be treated as "the cause." We choose "the striking" not because it is more "the cause" than the oxygen, but because the striking is the manipulable, background-distinguishable element that we happen to be able to intervene upon. This is why causal attribution is always context-sensitive: in the chemistry classroom the oxygen is the cause; in the safety training the striking is the cause; in the factory accident investigation, "the worker violated the operating procedure" is the cause. The same occurrence, different "causes"—because different interveners attend to different manipulable elements.
+
+3. The Birth of the Question Is the Arrow's Self-Reflection
+
+The birth of this question is the moment the causal arrow first reflected itself. A causal reasoner who never reflects would never ask it; only when a cognitive system can step back and examine the causal template it is currently using as one template among others does the question appear. And this capacity to "step back" itself presupposes an intervener—a system capable of standing outside its own cognition and reorganizing it. In other words, the question is itself a product of the intervener; it can only be posed in the intervener's language. This self-referential structure is the seed of the whole essay, and it unfolds in Chapter 10.
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 3  Unproven Assumptions
+═══════════════════════════════════════════════════════════════════════
+
+Continuing from Chapter 1, this chapter expands the four presuppositions and gives positive reasons for suspending each of them.
+
+1. The Relation Presupposition
+
+Causality need not be a relation. At least three mature philosophical traditions place causality outside the category of "relation."
+
+In Aristotle's doctrine of the four causes, the material cause and the formal cause are structural and non-evental: the matter of a statue (the bronze) and its form (the shape) are not two events but two constitutive dimensions of one and the same substance. The central insight of the four-cause doctrine is precisely that causality is not a single relation but many heterogeneous kinds of "because."
+
+Dispositionalism places causality in the dispositions of individual things: the glass's "fragility" is not a relation between the glass and some event but a property of the glass itself—it will shatter under certain conditions. According to this tradition (the Aristotelian tradition revived by Mumford, Bird, and others), causality is monadic rather than dyadic: a thing's causal power is carried by the thing itself and requires no "other" as a relatum.
+
+Process theory (Salmon, Dowe) places causality in the transfer of conserved quantities along continuous processes: causation is "mark transmission" or "conserved quantity exchange"; there are no two separate relata, only a single continuous process-line bearing physical magnitudes. On this line, "cause" and "effect" are not two events but two stretches of one and the same process extended in time.
+
+To frame causality a priori as a "relation" is a choice made outside these three traditions, and it goes undefended.
+
+2. The Dyadic Presupposition
+
+The dyadic presupposition excludes loops and networks, but loops and networks genuinely exist. In feedback loops and steady-state regulation (body temperature, thermostats, predator–prey cycles, ecosystems), A and B determine each other, and causality is not a dyadic arrow but a loop.
+
+The crucial step is this: the dyadic arrow is the residue of a loop after it has been cut, and where the cut is made is decided by the observer or the intervener. In a thermostat, "the falling temperature causes the heater to start" and "the heater starting causes the temperature to rise" form a loop; whether we say "temperature is the cause and heating the effect" or the reverse depends on where we cut into the loop and where we intervene. There is no built-in arrow on the loop; the arrow is drawn by our incision.
+
+3. The Direction Presupposition
+
+The direction presupposition stuffs temporal priority into the definition of causality. But direction has two suspect sources, and neither is "the essence of causality."
+
+The first source is the thermodynamic arrow of time. The fundamental laws of microphysics (Newton's equations, the Schrödinger equation, even the dynamics of the Standard Model) are symmetric under time reversal—they do not distinguish past from future. The macroscopic direction "cause precedes effect" that we observe attaches, strictly speaking, to the statistical, macroscopic fact of entropy increase, not to any fundamental law. In other words, "cause before effect" is not a law of the microworld but a statistical phenomenon of the macroworld.
+
+The second source is the asymmetry of intervention. We can act on X and Y responds, but not vice versa—not because we have discovered the world's arrow, but because we happen to be able to intervene only from the X end. Part of the source of direction is the agent's own limitation.
+
+4. The Event Presupposition
+
+The event presupposition is the most easily overlooked and the most worth dismantling. Say "the rock broke the window": the relata appear to be objects (the rock, the window), not events; we must translate them into "the rock's impact" and "the window's shattering" to obtain events—and this translation itself smuggles in the event framework.
+
+And causes are often not events at all: they are states (the match is dry, the glass is fragile), absences (the lack of rain caused the drought—"the lack of rain" is not an occurrence but the absence of one), or capacities (the glass's fragility). Causation by absence is especially lethal for the traditional model: the event-arrow model cannot accommodate "absence" as a relatum—an absence is not an occurrence; it is precisely a non-occurrence.
+
+5. The Common Root of the Four Presuppositions
+
+Placed together, the four presuppositions point to a single root: the event-arrow model is the formalization of "an agent intervening at a point in spacetime." The relation presupposition corresponds to "the separation of agent and patient"; the dyadic presupposition to "one intervention, one object"; the direction presupposition to "acting first, result after"; the event presupposition to "cutting the intervention into discrete acts." Taken together, the four presuppositions are what results when the actional experience "I did X, and then Y happened" is projected onto the world. This is not yet an argument; it is the central hypothesis of this essay, and it is put to the test in Chapters 4, 5, and 6.
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 4  How Cognitive Structure Constrains the Concept of Causality
+═══════════════════════════════════════════════════════════════════════
+
+This chapter argues that the biases of human causal cognition are more primitive than the philosophical concept of causation, and explain better where the "event arrow" comes from. The evidence comes from developmental psychology, perceptual psychology, and cognitive science.
+
+1. Agent-First
+
+Children and adults preferentially identify "some subject did something" as the cause. A large body of developmental psychology shows that the earliest causality infants understand is "agent–action–patient": an animate subject acts on another object. The prototype of causality is not "event causes event" but "something does something to something."
+
+The event arrow is the depersonalized, generalized version of this agent schema: "a person performed an action" is abstracted into "an event triggered an event." The depersonalization is the crucial step—it explains why the event arrow looks "objective and neutral" while still retaining the skeleton of the agent schema: an active "cause-event" acts on a passive "effect-event," just as an agent acts on a patient.
+
+2. Collision Mechanics (The Michotte Experiments)
+
+In his classic 1946 experiments, Michotte demonstrated that adults (and infants) directly perceive as causal the situation in which "one object contacts another and the latter immediately moves"—no inference required. Contact, temporal priority, and spatial contiguity are the three perceptual cues of the causal template.
+
+Note the structure of this template: it is indeed "event → event"—the contact event → the motion event. So the "event arrow" is less a piece of philosophical analysis than the factory default of our perceptual system. The philosophical weight of the Michotte experiments is this: the feeling of causality is not the product of judgment but the product of perception—and the perceptual causal template is precisely "contact transmission between discrete events."
+
+3. The Temporal-Priority Bias and Its Correspondence with Hume
+
+We take "cause first, effect after" as part of the definition of causality, but this may be a generalization from the actional experience "I act first, the result comes after." Hume formalized this bias long ago: his definition of cause contains three components—constant conjunction, temporal priority, and contiguity. These three components correspond one to one to Michotte's three perceptual cues.
+
+The correspondence is no coincidence. Hume is celebrated as the philosopher who "reduced causality to psychological habit," and the Michotte experiments prove that the "habit" Hume spoke of has a perceptual basis. Hume's analysis of causation and the human causal perceptual template share one and the same structure—both confine causality to "contiguous, prior, constantly conjoined pairs of events." This shows: Hume was not describing the causality of the world; he was describing the operating mode of the human causal machine. He thought he was doing metaphysics; he was doing cognitive science.
+
+4. The Single-Cause Bias
+
+We like to carve out "one" cause corresponding to "one" effect—psychology calls it the "single cause fallacy." This is one more run of the operation of individuation in the causal domain: the human cognitive system prefers to cut causes into "a single one," just as it prefers to cut continua into discrete units in every domain. But Section 4 of Chapter 3 has already shown that the list of candidate causes is open; "a single cause" is only a convention of the cutting.
+
+5. Summary: Is There Causality Beyond the Template?
+
+Putting these four together, we can see the real meaning of the original question: the answer to "must causality point from event to event" depends not on the causal structure of the world but on whether our cognitive template covers all the possibilities of causality. Our templates are "agent–action–patient" and "collision–motion," and both are event arrows. When philosophy asks "must causality be like this," it is really asking "is there causality beyond our templates?"
+
+And this question can be answered only by finding where the arrow breaks. That is the task of Chapter 6. But first we must perform a conceptual operation—cutting "causality" into a thin reading and a thick reading.
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 5  Thin and Thick Readings: Cutting "Causality" Apart
+═══════════════════════════════════════════════════════════════════════
+
+This chapter adopts the method, familiar from conceptual analysis, of distinguishing readings, and cuts "causality" into a thin reading and a thick reading. This operation is the pivot of the whole essay.
+
+1. The Thin Reading: Causality as Invariance under Intervention
+
+The thin reading: causality = a structure of asymmetric dependence/invariance—"when X is intervened upon, Y changes, and when Y is intervened upon, X does not." This is the most general form given by contemporary interventionism.
+
+Woodward's interventionist definition is: X is a cause of Y if and only if there exists an intervention on X that would change Y (while holding other variables fixed), the change occurring along a path from X to Y that satisfies invariance. Pearl's do-calculus formalizes this idea: do(X=x) means setting the value of X from outside, and the causal direction is given by the asymmetry of the do operation.
+
+Note three features of this reading. First, the relata are variables, not events—"X and Y are variables" means they may be states, properties, or conditions, and need not be discrete occurrences. Second, direction is defined by "who responds to whose intervention," and this direction does not presuppose time—it can even be simultaneous (X and Y are variables at the same moment, so long as do(X) changes Y and do(Y) does not change X). Third, causality is reduced to invariance: relations that hold under intervention.
+
+In this reading, the event arrow is only a special case of intervention invariance—when the variables are coarse-grained into "whether the event occurs," the do operation degenerates into "making the event occur or not occur," and the direction degenerates into temporal priority.
+
+2. The Thick Reading: Causality as the Event-Arrow Prototype
+
+The thick reading: causality = the prototype of the event arrow—a discrete event (a collision, a striking) comes first, another discrete event (a motion, a lighting) comes after, with contact and transmission in between. This is the shared prototype of the Michotte template, Hume's definition, and everyday causal discourse.
+
+3. The Slippage: The Prototype Masquerading as the General Form
+
+Between these two readings there is a crucial slippage: when the question uses the word "causality," what it has in mind is the thick reading (the event arrow); but when we seriously ask "what is causality," only the thin reading (invariance under intervention) can stand.
+
+In other words, the event arrow was never the general form of causality; it is only causality's perceptual prototype. When philosophy agonizes over "whether causality is the event arrow," what it is really agonizing over is "whether the prototype can pass itself off as the general form." And the prototype looks like the general form because of the cognitive biases revealed in Chapter 4: we are equipped with only the two templates "agent–action–patient" and "collision–motion," and so we take the boundary of the template for the boundary of causality.
+
+The conclusion of this operation is: the original question "must causality point from event to event" should be rewritten as "must the general form, invariance under intervention, be realized through the perceptual prototype, the event arrow." The answer is no—Chapter 6 gives three pieces of counterevidence.
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 6  Where the Arrow Breaks: Three Breakthrough Points
+═══════════════════════════════════════════════════════════════════════
+
+The real breakthrough is not found in speculation but at the specific places where the arrow breaks. There are three, each forced into view by science.
+
+1. Quantum Measurement: The Relata Do Not Exist Prior to Measurement
+
+In Bell-type situations there are no "definite events prior to measurement." The correlations of entangled particles do not decay with distance, do not depend on contiguity, and admit no formulation in terms of local hidden variables. The experimental violation of Bell's inequalities (the series of experiments since Aspect et al., 1982) shows that you cannot cut the states of affairs of two entangled particles into two independent, pre-existing events and then draw a local arrow between them.
+
+Precision is required here: this essay does not claim that "quantum entanglement is a causal influence transcending time"—that is a common misreading. What this essay claims is something weaker and more secure: quantum measurement displays the failure of the event framework. The relata ("this particle's spin is up") do not exist prior to the measurement; they are co-constituted by measurement/intervention. The event framework is not a simplification here; it is fundamentally inapplicable.
+
+What this means for the essay is: the event arrow requires a precondition—two discrete, antecedently determined, clearly bounded events. The quantum domain lacks this precondition. Hence, even if we define causality as intervention invariance (the thin reading), in the quantum domain it must abandon the "pair of events" formulation in favor of "a pair of variables" or "a measurement context." The event arrow breaks at the quantum.
+
+2. Steady-State Feedback: Causation Forms Loops, Direction Is Fixed by the Point of Intervention
+
+Body temperature, thermostats, predator–prey cycles, ecosystems: causation forms loops, with A determining B and B determining A. There is no built-in arrow on the loop; the arrow appears only at "the point from which we cut in to intervene."
+
+The key insight here is: direction is fixed by the point of incision, and the point of incision is fixed by the intervener. This does not mean there is no direction in a feedback system; it means direction is relative to the incision—in the same loop, cutting in at body temperature, "the falling temperature" is the cause; cutting in at the heater, "the heater starting" is the cause. Direction is not a property of the loop but a property of the position of intervention.
+
+This gives empirical support to Section 3 of Chapter 3: part of the source of causal direction is the agent's limitation of "where it can intervene," not the world's own arrow.
+
+3. Disembodied Dependence: Dependence without Arrows
+
+A system with no local action and only statistical covariation (for example, a language model that predicts solely from co-occurrence) describes the world in terms of dependence relations, not arrows—it has "who predicts whom," but no "who causes whom."
+
+A language model can say "A causes B" superbly, but this is a linguistic competence, not a causal grasp. It has learned, from human corpora, the usage of the word "cause" and the distribution of causal sentence-patterns, but it has no action-loop to calibrate the truth of these patterns. Its grasp of "causality" is a grasp of statistical dependence, not of intervention invariance. What it lacks is precisely the thing that upgrades dependence into an arrow: the action-loop.
+
+From this we can introduce a central distinction of this essay: grounded causality versus suspended dependence. Causality with an action-loop is grounded—the success and failure of interventions continually calibrate causal judgments, and causal sentences maintain fallible contact with the world; causality without an action-loop is suspended—only the co-occurrence statistics of corpora remain, and there is no mechanism of calibration between causal sentences and the world. The causal discourse of language models is suspended causal discourse.
+
+4. The Necessary and Sufficient Conditions for the Breaking
+
+Putting the three places together, the conditions for the breaking of the arrow become clear: the arrow requires two things—"cutting out discrete events first" and "a local position of intervention." The former is individuation; the latter is action. At quantum measurement the former is missing (the relata do not precede the measurement); in disembodied systems the latter is missing (there is no action-loop); in steady-state feedback both are present but not unique (the point of incision is movable, and so the direction is not fixed).
+
+From this we get a testable generalization: wherever there is local action, there is an arrow; wherever there is only dependence without action, there is only a network, and no direction. This generalization reduces the problem of the causal arrow to the problem of the structure of the agent.
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 7  The Arrow Is the Shadow of the Intervener: The Direct Answer
+═══════════════════════════════════════════════════════════════════════
+
+1. The Answer to the Original Question
+
+Must causality necessarily point from one event to another?—No.
+
+The event arrow is causality's perceptual prototype and actional signature, not its general form. The general form of causality is "invariance under intervention": it relates variables, states, or capacities; its direction is defined by the asymmetry of intervention; and it requires neither discrete events, nor temporal priority, nor contact transmission.
+
+But we can say it more precisely, saying where the event arrow actually comes from: it is the product of a local intervener cutting up the world and then drawing arrows.
+
+2. Where the Arrow Comes From
+
+Causality looks like "event → event, directional, cause before effect" because we are embodied beings acting at a point in space and across an interval of time: at time t, at place x, we move our hands (cutting out a "cause-event"); at time t′, at place x′, we see the result (cutting out an "effect-event"); the arrow runs from t to t′ and from x to x′.
+
+The direction of the arrow is the superposition of the thermodynamic arrow of time and the asymmetry of intervention (Section 3 of Chapter 3); the two ends of the arrow are the two units carved by our individuation (Section 3 of Chapter 1); the existence of the arrow itself is the shadow cast by our "acting locally."
+
+A possible misunderstanding must be cleared up: this essay is not anti-realist. This essay does not claim that "causality does not exist." What it claims is: the general form of causality (invariance under intervention) is real and testable; the event arrow, as a particular form, is the perceptual projection of that form by the intervener at a particular scale. Just as a spherical object projects ellipses of different shapes when viewed from different angles—the projection is real and predictable, but the shape of the projection depends on the angle (the agent's position), not on the object's actually being an ellipse. The event arrow is the projection of intervention invariance at the particular angle of "discrete events, spatiotemporal locality, single interventions."
+
+3. Grounded and Suspended
+
+A purely passive observer has no arrow, only covariance; a being in thermal equilibrium has no arrow, only mutual constraint; a disembodied system (a language model) has no arrow, only dependence. They are not "another kind of causality"; they are the state in which "the arrow of causality has not yet been lit by action."
+
+The real division is therefore not "event vs. non-event," but: grounded causality with local action, versus suspended dependence without it. This fissure is the formal naming of the distinction introduced in Section 3 of Chapter 6—the problem of the causal arrow is, at bottom, a problem of actional anchoring: the presence or absence of the arrow depends on the presence or absence of the action-loop.
+
+This replacement has a practical consequence: when we ask "does an AI understand causality," the right question is not "does it get the causal sentences right," but "does it have an action-loop that lets the success and failure of interventions calibrate its causal judgments." Without that loop, its causal discourse is suspended—however fluent.
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 8  Comparison with Traditional Theories of Causation
+═══════════════════════════════════════════════════════════════════════
+
+This chapter situates the essay's position within the genealogy of traditional theories of causation. This is not a survey; it is a comparison designed to display the essay's particular place.
+
+1. Hume: Causality as Psychological Habit
+
+Hume reduced causality to an associative habit constituted by constant conjunction, temporal priority, and contiguity. This essay accepts Hume's negative insight—causality is neither a logical necessity nor a rational intuition—but diagnoses a hidden error: he took the output of the human causal machine for the definition of causality. Chapter 4 has shown that Hume's three cues correspond one to one to Michotte's three perceptual cues. Hume thought he was defining causality; he was in fact describing the factory defaults of human causal perception. This essay's contribution is to reposition Hume's "habit" as "cognitive template," and then to ask whether there is causality beyond the template.
+
+2. Kant: Causality as an A Priori Category
+
+Kant treated causality as an a priori category of the understanding, a condition of the possibility of experience. The disagreement between this essay and Kant concerns the source of causality: Kant held that causality is the form by which reason spontaneously legislates for nature; this essay holds that the causal arrow is a projection drawn on the world by the agent. But the two share a deep consensus: causality is not a contingent feature induced from experience but the structural condition under which experience can be organized. This essay merely rewrites that "structural condition" from "a priori category" to "the agent's structure of intervention"—a problem of transcendental philosophy is rewritten as a problem of embodied cognition.
+
+3. Lewis: Counterfactual Dependence
+
+Lewis characterized causation by counterfactual dependence: "if c had not occurred, e would not have occurred." The great advantage of this theory is that it frees causality from "temporal priority" as its essence—counterfactuals themselves require no time. On this point this essay and Lewis agree: causal direction need not be temporal direction.
+
+But Lewis's theory has a known difficulty: it cannot distinguish "causation" from "dependence on a common effect" (two effects both counterfactually depend on the same common cause, yet are not causes of each other). This essay's thin reading (invariance under intervention) fills this gap through the asymmetry of intervention: intervening on one effect does not change the other, so common-effect dependence fails the test of intervention stability. This is an advance upon Lewis.
+
+4. Interventionism: Pearl and Woodward
+
+This essay's thin reading comes directly from interventionism. The relation between this essay and interventionism is this: interventionism gives the correct general form of causality (the do-calculus, invariance), but it does not answer a deeper philosophical question—why does causality present itself as "event → event, directional, cause before effect"? This essay is precisely the answer to that question: because the intervener is a local, spatiotemporal agent, and the event arrow is the projection of intervention invariance at the scale of action. This essay is therefore not interventionism's competitor but its philosophical supplement: interventionism explains what causality is; this essay explains why we see it as we do.
+
+5. Process Theory and Dispositionalism
+
+Process theory (Salmon, Dowe) places causality in the transfer of conserved quantities along continuous processes; dispositionalism places it in the dispositions of things. This essay holds that these two traditions each grasp one half of what the "event arrow" misses: process theory grasps causality's continuity (which the event arrow cuts), dispositionalism grasps its monadic character (which the event arrow dyadizes). But they disagree with this essay on one point: this essay does not hold that processes or capacities are "more real causality"; it holds that they, like the event arrow, are projections of the general form, intervention invariance, at different granularities of description. Processes are the fine-grained projection, capacities the coarse-grained projection, and the event arrow the middle-grained projection—the one best matched to the scale of action.
+
+6. Russell's Eliminativism about Causation
+
+In "On the Notion of Cause" (1912) Russell famously claimed that causality has disappeared from mature science (such as the differential equations of gravitational theory), and is "a relic of a bygone age." This essay shares Russell's negative judgment: event-arrow causality is not the fundamental structure of the world. But this essay disagrees with Russell's conclusion: Russell therefore proposed abandoning causality; this essay therefore proposes relocating it. Russell saw that the differential equations contain no "event arrow," and declared causality dead; this essay sees that the differential equations contain no event arrow, but still contain dependence and invariance, and so redefines causality as the latter. Russell threw out the baby with the bathwater.
+
+7. The Position of This Essay
+
+Synthesizing the six comparisons, the essay's position can be located thus: it is a philosophical supplement to interventionism, an advance on Lewis, a reinterpretation of Hume, an embodied rewrite of Kant, a unification of process theory and dispositionalism, and a correction of Russell. Its distinctive contribution is a concrete genetic thesis: the event arrow is the projection of the local agent, and its form is jointly determined by individuation and the position of intervention.
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 9  Objections and Replies
+═══════════════════════════════════════════════════════════════════════
+
+This chapter deals with five objections. The first three force the essay to narrow the scope of its conclusions; the fourth forces it to concede the empirical revisability of its conclusions; the fifth offers a constructive supplement.
+
+1. Objection One: Causal Realism
+
+Objection: The world really has causality—smoking really does cause lung cancer, and this does not depend on any intervener's projection. Calling causality "the shadow of the intervener" is mistaking the world's structure for a projection of the mind.
+
+Reply: This essay is not anti-realist. Intervention invariance is real—the intervention stability between smoking and lung cancer is a structure of the world, not our imagination. What this essay claims is only this: the event arrow, as a particular form, is a projection. The two claims do not conflict: intervention invariance (the real) projects, at different scales, into the event arrow (the scale of action), processes (fine granularity), and capacities (coarse granularity). The realist's disagreement with this essay lies in their insistence that the event arrow just is intervention invariance itself, rather than one of its projections. This essay's evidence is the three breakings of Chapter 6: if the event arrow just were causality itself, it should not break at the quantum, at feedback, and in disembodied systems; it breaks, which shows it is a projection.
+
+2. Objection Two: Gradualism
+
+Objection: Causality comes in degrees. A cause's contribution to an effect can be greater or lesser; why insist on a binary choice between "is a cause / is not a cause"?
+
+Reply: Gradualism is accepted. But gradualism concerns causal strength, while this essay concerns causal form. The two questions are orthogonal: a causality can be stronger or weaker in the "event arrow" form, and it can be stronger or weaker in the "process" form. This essay does not deny that causality has degrees; it denies that "the event arrow is the only form." Gradualism cannot refute this essay, just as "length comes in degrees" cannot refute "length is not weight."
+
+3. Objection Three: Functionalism
+
+Objection: If causality is determined by functional organization, then any system realizing the function of "invariance under intervention" has causality—including disembodied AI. On what grounds does this essay call AI's causality "suspended"?
+
+Reply: This essay fully accepts the core of functionalism. But a distinction must be drawn between "realizing intervention invariance" and "possessing an intervention loop." An AI can implement the mathematical structure of the do-calculus in its internal computation (it has done so; Pearl's work lives inside AI), but this does not mean it has an action-loop that calibrates those computations. The difference is this: the success or failure of human causal judgments is calibrated by feedback from the world (prediction errors have costs), whereas the success or failure of AI's causal computation is calibrated by an externally assigned objective function. AI therefore has suspended causal computation, not grounded causal grasp. To put it in an image: AI possesses a precise causal map, but no point on that map marks the cartographer's own position—because no one's existence depends on it.
+
+4. Objection Four: Emergence
+
+Objection: Scale may bring spontaneous grounded causality. A system sufficiently large and sufficiently interactive with the world may grow an action-loop of its own.
+
+Reply: This is an empirical question, and this essay's attitude is open. If a system should appear whose causal judgments are calibrated by its own success and failure in action, and whose calibration does not depend on external assignment, then this essay's judgment that "AI is suspended" must be revised. This essay treats the matter as a testable prediction, not a conclusion. The central thesis—that the event arrow is the intervener's projection—is unaffected, for such a system would precisely be an intervener.
+
+5. Objection Five: Social Causation
+
+Objection: Much causality is social—"rising interest rates cause rising unemployment" involves a causality with no physical intervener, yet it is real causality.
+
+Reply: This is precisely this essay's strongest confirmation. The "intervener" of social causation is institutionalized: the central bank as a composite agent, the statistical bureau's measurements, the implementation of policy—together they constitute a distributed intervention loop. The arrow of social causation exists because there is one (or more) institutional agent cutting and intervening. Without a central bank there is no manipulable variable called "interest rates"; without a statistical bureau there is no readable-back result called "unemployment." Social causation is not "causation without an intervener" but "causation whose intervener has been institutionalized"—which proves exactly this essay's thesis: the arrow requires an intervener; only the intervener may be an individual, or an institution.
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 10  Self-Application and a Deeper Layer
+═══════════════════════════════════════════════════════════════════════
+
+1. Self-Application: The Intervener Cannot Describe Causality in a Non-Interventionist Language
+
+Turning the scalpel on itself. Every key term of this essay—"arrow," "pointing," "incision," "loop," "breaking," "shadow," "projection," "calibration"—is a metaphor of space or action. This essay uses "the arrow" to argue that the arrow is misplaced, just as one uses logic to question logic and spatial words to question space.
+
+This is not a failure but an honest terminus: our discourse about causality cannot leave causality's prototype—because we ourselves are interveners. An intervener cannot thoroughly describe causality in a non-interventionist language, any more than a spatial being can thoroughly describe space in a non-spatial language. This essay's entire critique of causality is still conducted in the intervener's language; it has not, and cannot, stand outside the structure of intervention.
+
+2. A Deeper Layer: Is Causality a "Structure" at All?
+
+One step further back, there is one more stone at the bottom of the vessel. This essay has dismantled "the relation presupposition, the dyadic presupposition, the direction presupposition, and the event presupposition," but it still retains a deeper presupposition: that causality is a "structure"—whether relation, capacity, or process, this essay still treats them as "some structure in the world called causality."
+
+What this essay has not interrogated is: why must we think of causality as "some structure in the world," rather than the other way around—causality is not a thing at all, but the scoring function of our "action–prediction" machine applied to the world? In other words, the very question "is causality real" may presuppose the dichotomy of "real versus projected," and this dichotomy is the next stone this essay has not yet interrogated.
+
+This is a genuinely open question, and this essay does not pretend to answer it. What this essay can do is mark the decision and point to the next stone. Recursion has no end; every end is a decision.
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 11  Conclusion
+═══════════════════════════════════════════════════════════════════════
+
+1. The Argument in Three Steps
+
+Returning to the original commitment: not to survey philosophers' theories of causation, but to find the breakthrough from within the question itself. The conclusion closes in three steps.
+
+Step one (diagnosis): the question "must causality point from event to event" presupposes that causality is a dyadic, directional relation whose relata are events; none of these four presuppositions is a gift from the world—they are the intervener's factory defaults.
+
+Step two (mechanism): the event arrow is the depersonalized generalization of the two perceptual templates "agent–action–patient" and "collision–motion"; it succeeds at the macro scale, the scale of action, because it happens to match the structure of "our acting locally."
+
+Step three (replacement): the real question is not "event vs. non-event" but "grounded vs. suspended." At quantum measurement, in steady-state feedback, and in disembodied systems, the arrow breaks in all three places; the condition of the breaking is precisely "the absence of local intervention." The arrow of causality is the intervener's shadow.
+
+2. Testability
+
+This essay's position is in principle testable. The central prediction: whether a system's causal judgments are "grounded" depends on whether it has an intervention loop calibrated by the success and failure of its actions. This prediction converts philosophical questions such as "does an AI understand causality" into an observable behavioral question: when predictions err, are there internal states of the system that change, and does the change occur without external reassignment? This is the fundamental difference between this essay and Searlean argumentation—this essay's position can be overturned by experience, whereas Searle's biological naturalism cannot.
+
+3. Remaining Questions
+
+This essay does not answer the following questions, but indicates their direction. First, whether the presupposition that "causality is a structure" should itself be interrogated (Section 2 of Chapter 10). Second, if the arrow is the intervener's shadow, what kind of "arrow" would a non-local agent draw—an agent, say, that perceives the world through chemical gradients rather than discrete objects? Third, does the general form, intervention invariance, itself require the concept of an "intervener" as a precondition, thus looping at a greater depth?
+
+This question has not ended in speculation. It continues to grow—in the Bell-type situations of physics, in the feedback loops of ecology, in the dependence matrices of language models. And we—interveners who pose this question and are at the same time contained by it—can do only one thing: draw the arrow a little more honestly.
+
+
+═══════════════════════════════════════════════════════════════════════
+References
+═══════════════════════════════════════════════════════════════════════
+
+I. Classical Theories of Causation
+
+Hume, D. (1748). An Enquiry Concerning Human Understanding. London: A. Millar.
+
+Kant, I. (1781/1787). Kritik der reinen Vernunft. Riga: Hartknoch. (Second Analogy)
+
+Lewis, D. (1973). Causation. Journal of Philosophy, 70(17), 556–567.
+
+Russell, B. (1912–13). On the Notion of Cause. Proceedings of the Aristotelian Society, 13, 1–26.
+
+II. Interventionism and Structural Causal Models
+
+Woodward, J. (2003). Making Things Happen: A Theory of Causal Explanation. Oxford: Oxford University Press.
+
+Pearl, J. (2009). Causality: Models, Reasoning, and Inference (2nd ed.). Cambridge: Cambridge University Press.
+
+III. Process Causation and Dispositionalism
+
+Salmon, W. C. (1984). Scientific Explanation and the Causal Structure of the World. Princeton: Princeton University Press.
+
+Dowe, P. (2000). Physical Causation. Cambridge: Cambridge University Press.
+
+Mumford, S., & Anjum, R. L. (2011). Getting Causes from Powers. Oxford: Oxford University Press.
+
+IV. Psychological Foundations of Causal Cognition
+
+Michotte, A. (1963). The Perception of Causality. London: Methuen. (French original 1946)
+
+Saxe, R., & Carey, S. (2006). The Perception of Causality in Infancy. Acta Psychologica, 123(1–2), 144–165.
+
+V. Quantum Physics and Thermodynamics
+
+Bell, J. S. (1964). On the Einstein Podolsky Rosen Paradox. Physics Physique Fizika, 1(3), 195–200.
+
+Aspect, A., Dalibard, J., & Roger, G. (1982). Experimental Test of Bell's Inequalities Using Time-Varying Analyzers. Physical Review Letters, 49(25), 1804–1807.
+
+
+
+
+
+
