@@ -1,0 +1,1280 @@
+The Limits of Human Logical Systems and the Possibility of Rational Inference
+—A Philosophical Inquiry into Logical Pluralism, the Boundaries of Reason, and the Completeness of Inference
+
+
+═══════════════════════════════════════════════════════════════════════
+ABSTRACT
+═══════════════════════════════════════════════════════════════════════
+
+This essay is organized around one fundamental question: do the logical systems that human beings have discovered, constructed, and used exhaust all possible forms of rational inference? Rather than presupposing an answer, the essay first decomposes this question into the five distinct questions it actually conflates (systems already mastered / systems currently constructible / logically possible systems / reasoning actually practiced / all possible forms of rational inference), and then examines them one by one.
+
+The essay's independent position is a normative-practice account of the "constraint–commitment" kind: rational inference is neither a mysterious psychological capacity nor a contemplation of Platonic laws of logic, but a transition between commitments undertaken by a commitment-bearing system under constraints. A logical system is a formal model of such a constraint structure. Constraints come in two layers: universal constraints that constitute the practice of "giving and asking for reasons" itself (thin, prior to any particular logic), and domain constraints that vary from field to field (thick, generating particular logics). This two-layer structure explains, simultaneously, why monism grasps something real (universal constraints are indeed valid everywhere), why pluralism also grasps something real (domain constraints genuinely vary by domain), and why open-endedism is correct (the space of constraint structures is constructively inexhaustible).
+
+The essay rigorously distinguishes Gödel's completeness theorem from his incompleteness theorems, Tarski's undefinability theorem, and Turing–Church undecidability, arguing that these three kinds of results each delimit a different capacity of fixed formal systems, and none of them directly proves that "rational inference cannot be formalized." The openness of logic is a broader and more fundamental thesis that these theorems cannot prove on its behalf. The essay's final claim: existing logical systems have not been proved to exhaust rational inference, and the space of constraint structures is constructively open; yet this openness is practical and constructive—neither mere epistemic ignorance nor Platonic ontological abundance. The essay supplies criteria for evaluating new forms of inference, addresses the circularity and the meta-logical regress, and explicitly marks which claims are proved, which are reasonable inferences from existing knowledge, and which remain unproven hypotheses.
+
+Keywords: logical pluralism; rational inference; logical consequence; normative practice; constraint structure; commitment dynamics; Gödel's incompleteness; Tarski's undefinability; decidability; the openness of logic; the limits of formalization
+
+
+═══════════════════════════════════════════════════════════════════════
+PREFATORY MATTER: RESEARCH PLAN AND METHOD
+═══════════════════════════════════════════════════════════════════════
+
+1. Research Plan and Chapter Structure
+
+Chapter 1　Introduction: the fundamental question, the five sets, the logical relations among the ten research questions, methodology.
+Chapter 2　The ontological status of logic: law, instrument, or normative practice?
+Chapter 3　Classical logic and the problem of its universal necessity.
+Chapter 4　The genealogy of non-classical logics: intuitionistic, many-valued, paraconsistent, relevant, modal, probabilistic, non-monotonic.
+Chapter 5　Beyond deduction: induction, abduction, defeasible reasoning, analogy, and model-based reasoning.
+Chapter 6　The limits of formalization: the precise meaning of Gödel, Tarski, and Turing, and common misuses.
+Chapter 7　Distinguishing the core concepts: validity, rationality, justification, completeness, expressive power, decidability.
+Chapter 8　Competing theories: a fair analysis of exhaustivism (A), pluralism (B), and open-endedism (C).
+Chapter 9　The original theory: the constraint–commitment dynamics framework.
+Chapter 10　Key difficulties: circularity, relativism, the meta-logical regress, the modal fallacy.
+Chapter 11　Conclusion and independent position: answers to the ten questions, epistemic grading, the nature of openness.
+References.
+
+2. Core Argument Map
+
+Main argument (running through the essay):
+P1　"Rational inference" is a normative concept, not a psychological concept and not a formal concept. (Chapters 2, 7)
+P2　Every normative practice has constitutive constraints; the practice of "giving and asking for reasons" is no exception. (Chapters 2, 9)
+P3　Constitutive constraints come in two layers: universal constraints (conditions of the practice as such) and domain constraints (the structure of particular domains). (Chapter 9)
+P4　Concrete logical systems are formal models of constraint structures; different models capture constraints at different layers. (Chapters 3, 4, 9)
+P5　The space of constraint structures is constructively inexhaustible (new constraint structures can always be constructed). (Chapters 6, 9)
+P6　Whether a constraint structure corresponds to "genuinely rational inference" is a substantive question that cannot be settled a priori. (Chapters 9, 10)
+C1　Existing logical systems have not been proved to exhaust rational inference, and the space is constructively open. (Chapter 11)
+C2　The openness is practical and constructive—neither mere epistemic ignorance nor Platonic ontology. (Chapter 11)
+C3　The two-layer structure avoids relativism: universal constraints are valid everywhere; domain constraints are answerable to the structure of their domains. (Chapters 9, 10)
+
+Auxiliary arguments (clearing the ground):
+A1　Gödel's completeness theorem ≠ the incompleteness theorems; Tarski ≠ Turing; none of the three proves that "inference cannot be formalized." (Chapter 6)
+A2　"Exhaustiveness cannot be proved" ≠ "not exhaustive"; openness requires an independent argument and cannot be inferred from unprovability. (Chapter 10)
+A3　The normativity of logic does not mean logic is a psychological rule of reasoning (Harman's point). (Chapters 2, 7)
+
+3. Methodology
+
+(1) Conceptual stratification: for each core concept, first distinguish its multiple senses, then examine which senses entail which; equivocation across layers is forbidden.
+(2) Immanent critique: for each competing position, first restate it in its strongest form, then locate tensions from within it—never weaken an opponent in order to support one's own view.
+(3) Transcendental articulation: the argument for universal constraints is not a deductive proof but an articulation of the constitutive conditions of the practice; the essay explicitly marks the status and limits of this argument.
+(4) The form–practice distinction: formal systems are always treated as models of a practice, never as its foundation; this is how the meta-logical regress is handled.
+(5) Epistemic grading: every major claim is marked as "proved / reasonable inference / hypothesis."
+
+4. Citation Conventions
+
+Citations follow the uniform Chinese format "Author (Year), Title"; for foreign works the standard translated title is given together with the original title and year; journal articles are cited by author, title, and year. All references are real and verifiable. Page numbers that could not be verified are not given; direct quotations are never fabricated; paraphrases are marked as paraphrases.
+
+
+═══════════════════════════════════════════════════════════════════════
+CHAPTER 1　INTRODUCTION: THE FUNDAMENTAL QUESTION AND THE CONCEPTUAL TERRAIN
+═══════════════════════════════════════════════════════════════════════
+
+1. The Fundamental Question and Its Ambiguities
+
+The fundamental question: do the logical systems that human beings have discovered, constructed, and used exhaust all possible forms of rational inference?
+
+On its face the question is simple; in fact a single sentence compresses five different sets and at least four distinct interrogations. Unless these are separated first, any answer will equivocate.
+
+Five sets that must be distinguished:
+S1　Logical systems human beings have already mastered (historical, given: the syllogism, classical logic, the non-classical logics already studied).
+S2　Formal logical systems human beings can currently construct (a matter of capacity, present-tense: systems we can write down given existing mathematical and computational tools).
+S3　Logical systems that could exist in principle (modal: every possible constraint structure, whether or not human beings can construct it).
+S4　Forms of rational inference human beings actually use (practical, descriptive: the induction, abduction, analogy, and defeasible reasoning actually carried out in everyday life and science).
+S5　All possible forms of rational inference (normative, global: reasoning legitimately carried out by any possible cognizing subject in any possible domain).
+
+Four distinct interrogations:
+Q-a　Does S1 cover S4? (Do established theories cover actual reasoning—a descriptive question.)
+Q-b　Does S2 cover S5? (Does the constructible cover everything possible—a question of capacity.)
+Q-c　Can we prove that S1 (or S2) exhausts S5? (An epistemological question.)
+Q-d　Is S5 a closed totality or an open space? (A modal/ontological question.)
+
+Ordinary formulations conflate Q-a through Q-d. The essay's central methodological discipline is: every claim must specify which Q it answers and which two sets it concerns. For example, the sentence "Gödel's theorem proves logic incomplete" simultaneously conflates the senses of completeness (Chapter 7), conflates Q-c with Q-d (Chapter 10), and conflates S2 with S5.
+
+2. The Logical Relations among the Ten Research Questions
+
+The ten research questions are not listed side by side; they have a dependency structure:
+
+The first question (is logic a law or an instrument) is the ontological foundation and determines how the second question (the universal necessity of classical logic) is to be posed.
+The second and third questions (does divergence mean that rationality has many forms) together constitute the monism/pluralism dispute (Chapter 8).
+The fourth (must rational inference be formalizable) and fifth (does formal logic exhaust actual reasoning) questions concern the limits of formalization (Chapters 5 and 6).
+The sixth question (are there inferential structures that cannot be expressed) is a question of expressive power (Chapter 7).
+The seventh question (do cognitive capacities limit the discovery of new logics) is a question of capacity, connecting S2 and S3.
+The eighth question (can exhaustiveness be proved) is Q-c; the ninth (if it cannot be proved, is there reason to regard logic as open) is the transition from Q-c to Q-d—and it is precisely here that the modal fallacy must be guarded against.
+The tenth question (can a more general framework be built) is a constructive task (Chapter 9).
+
+The crucial node in the dependency structure lies between the eighth and ninth questions: the move from "exhaustiveness cannot be proved" to "logic should be regarded as open" is not a logical implication but an inference requiring an independent argument. Chapter 10 is devoted to this node.
+
+3. Why Human Beings Ask This Question
+
+The philosophical method demands an investigation into the genesis of a question. Why do human beings ask whether logic exhausts inference?
+
+The surface answer: because we have constructed many logics and found that they disagree with one another (classical logic says the law of excluded middle is universally valid; intuitionism says it is not), it is natural to ask "which one is right, or are they all right, or are they all insufficient?"
+
+The deeper answer: because logic occupies a uniquely self-referential position. We use logic to evaluate logic. To judge whether a new form of inference is rational, we apparently must employ some standard of inference; and that standard is either an existing logic (circular) or something not yet vindicated (ungrounded). The anxiety of the logic problem is, at bottom, the anxiety that "the evaluator cannot step outside what is being evaluated." This has the same structure as every self-referential question: any question that uses an operation to interrogate that very operation—asking about individuation by means of individuation, about tracking by means of tracking—has this structure. The logic question is the summit of this recursion: the questioner asks about inference by means of inference.
+
+But the essay insists on a crucial distinction: inescapability ≠ unaskability. Using inference to evaluate inference cannot be escaped in use, but it is fully capable of being objectified in mention. Misreading "cannot be escaped" as "cannot be asked," and then misreading that as "the question is illegitimate," is a chain of fallacies. This essay does not make that mistake: the question is perfectly legitimate; only, its answer does not lie at the level it presupposes.
+
+4. Chapter Summary and Argumentative Positioning
+
+This chapter has established the conceptual terrain of the whole essay: five sets, four interrogations, the dependency structure of ten questions. Every subsequent chapter works on this terrain, marking at each point which sets and which interrogations are in play. The epistemic status of this chapter's claims: the conceptual distinctions are methodological stipulations (prescriptions); the genetic analysis of the question is a reasonable inference.
+
+5. A Road Map of the Essay
+
+Chapter 2 interrogates the ontological status of logic and proposes the normative-practice account (logic is a formal model of a practice). Chapter 3 examines classical logic and its universal necessity, distinguishing necessity, apriority, and normativity. Chapter 4 lays out the genealogy of non-classical logics, unifying them under the perspective of structural rules. Chapter 5 treats reasoning beyond deduction (induction, abduction, defeasible reasoning, analogy) and introduces the formalization gradient. Chapter 6 precisely delimits the scope of Gödel, Tarski, and Turing and clears away common misuses. Chapter 7 distinguishes twelve core concepts and their inferential relations. Chapter 8 fairly analyzes the three positions of exhaustivism, pluralism, and open-endedism. Chapter 9 constructs the original constraint–commitment framework (the U/D two layers, formalization, evaluation criteria). Chapter 10 addresses seven key difficulties. Chapter 11 gives the independent position and the epistemic grading.
+
+
+═══════════════════════════════════════════════════════════════════════
+CHAPTER 2　THE ONTOLOGICAL STATUS OF LOGIC: LAW, INSTRUMENT, OR NORMATIVE PRACTICE
+═══════════════════════════════════════════════════════════════════════
+
+1. How the Question Is Posed
+
+The first question: is logic an objective law of reason existing independently of us, or a formal instrument created by human beings? This binary itself requires interrogation: it presupposes that "law" and "instrument" exhaust the options. This chapter argues for a third and more adequate picture: logic is a formal model of a normative practice.
+
+2. Logical Realism: Logic as Objective Law
+
+The strongest form of logical realism (Frege, the early Wittgenstein, Gödel) holds that the laws of logic are objective, mind-independent truths describing the most general structure of reality.
+
+Frege's anti-psychologism (the precise argument): in The Foundations of Arithmetic (1884) and "The Thought" (1918), Frege distinguishes the psychological act of thinking (subjective, causal) from the thought-content (Gedanke: objective, non-spatiotemporal). Logic is not a psychological law of thinking—that would be psychology—but the law of truth. Psychologism mistakes "how people actually think" for "how they ought to think," conflating the descriptive with the normative. Thoughts inhabit a "third realm"—neither physical nor mental. The laws of logic are objective because they concern truth, and truth is independent of whether we believe.
+
+The early Wittgenstein (Tractatus Logico-Philosophicus, 1921): logical propositions are tautologies (6.1) and say nothing (6.11); logic displays the logical form of the world (6.124) and is the world's scaffolding. Logic is prior to experience but does not describe a separate realm. This is a realism different from Frege's: the necessity of logic is the necessity of the form of the world.
+
+Gödel's Platonism: logical and mathematical truths are objective facts about abstract objects, graspable by rational intuition.
+
+The strength of this position: it explains the normative force of logic—why we "ought" to reason logically rather than merely "habitually" do so. If logic were a mere instrument, why would violating it be an error rather than a mere inconvenience?
+
+The difficulties of this position:
+(1) The problem of epistemic access (the logical version of Benacerraf's 1973 problem for mathematical truth): if the laws of logic are causally inert abstract objects, how do we know them? Causal theories of knowledge conflict with Platonism.
+(2) It struggles to explain the diversity of logic—if logic is uniquely objective, why do there exist multiple, mutually inconsistent yet internally coherent systems?
+(3) It reifies "logic" into a single domain, whereas Chapter 7 will argue that "logic" is an umbrella term.
+Note the distinction: logical realism (logical truths are objective) does not entail logical monism (there is only one correct logic). A realist can be a pluralist (many objective consequence relations). Chapter 8 exploits this distinction.
+
+3. Logical Instrumentalism/Conventionalism: Logic as Formal Instrument
+
+The principle of tolerance from Carnap's Logical Syntax of Language (1934/1937, §17): "In logic there are no morals. Everyone is at liberty to build up his own logic, i.e., his own form of language, as he wishes." Logical syntax is a convention about the forms of language; there is no "uniquely correct logic," only forms of language suited to different purposes. This is conventionalism in its strong form: logic is a syntactic convention, not truth. Its philosophical background is logical empiricism (Carnap, Ayer): analytic/logical truths are products of a linguistic framework, opposed to synthetic empirical truths; logical empiricism attempted to demarcate by the verification principle and to condemn metaphysics as meaningless. This essay does not adopt its verificationism, but it does adopt its insight into the conventionality and diversity of logic.
+
+Quine's revisionism ("Two Dogmas of Empiricism," 1951; Philosophy of Logic, 1970; "Carnap and Logical Truth," 1960): the analytic/synthetic distinction cannot be sustained; no sentence is immune to revision; logic is continuous with empirical knowledge, a relatively central node in the web of belief. Logical propositions can in principle be revised under empirical pressure. The quantum-logic proposal (Putnam 1968; Birkhoff–von Neumann 1936): the propositional lattice of quantum mechanics is non-distributive, apparently refuting the distributive law empirically—logic could be revised by experience.
+
+The difference between conventionalism and Quine's naturalism: Carnap's conventionalism still treats logic as a priori (a conventional linguistic framework), while Quine dissolves the a priori/empirical boundary. Both oppose logical realism, but by different routes.
+
+The strength of this position: it explains the revisability and diversity of logic, and avoids the realist's problem of epistemic access.
+
+The difficulties of this position:
+(1) It struggles to explain logic's normative force—if logic is mere convention, why is violating it an error? Conventions can be changed; errors cannot.
+(2) Thorough instrumentalism slides into relativism: if any convention is as good as any other, inference has no right or wrong.
+(3) Quine's revisionism faces the circle of "what logic do you revise logic with" (Chapter 10).
+(4) The quantum-logic proposal itself is contested (and has largely been abandoned): describing quantum phenomena with a classical metatheory does not require a non-classical object logic. This essay does not rely on quantum logic as decisive evidence that "logic can be revised."
+
+4. The Third Picture: Logic as a Formal Model of a Normative Practice
+
+This essay claims: logic is neither an objective law contemplated from outside nor an arbitrary instrument, but a formal model of the normative practice of "giving and asking for reasons."
+
+The key points of this picture:
+(1) Reasoning is, first, a practice—an activity in which subjects demand reasons from one another, give reasons, and evaluate them. Sellars (Empiricism and the Philosophy of Mind, 1956, §36): to characterize a state as "knowing" is not to give it an empirical description but to place it in "the logical space of reasons, of justifying and being able to justify what one says." Brandom (Making It Explicit, 1994): normative practice is the "game of giving and asking for reasons," characterized by the scorekeeping of commitments and entitlements. This practice precedes any formal system.
+(2) The practice has constitutive constraints: what counts as a good reason, what counts as a legitimate transition, what counts as a rebuttal. These constraints are not arbitrary (otherwise the practice collapses), nor are they Platonic (otherwise diversity could not be explained).
+(3) The distinction between constitutive and regulative norms: constitutive norms constitute the activity itself (the rules of chess constitute chess—without them there is no chess); regulative norms regulate a pre-existing activity (traffic rules regulate driving). This essay claims that the universal constraints U of logic are constitutive: without them there is no activity of "giving reasons" at all. This explains normative force without Platonism.
+(4) Concrete logical systems are formal models of certain structures among these constraints. Classical logic models the constraint of truth-preservation; intuitionistic logic models the constraint of constructive warrant; paraconsistent logic models the constraint of tolerating local inconsistency.
+(5) Logic's normative force derives from the practice's constitutive constraints—not from mind-independent laws, and not from convention. Violating logic is an error because it violates the conditions that make the practice of "giving reasons" possible.
+
+This picture absorbs the true elements of both realism and instrumentalism: realism is right that logic has non-arbitrary normative force; instrumentalism is right that logic is constructible, revisable, and plural. Both go wrong by conflating the model with what is modeled: realism treats the model as the thing modeled (taking formal systems to be the objective laws themselves), while instrumentalism treats the thing modeled as the model (taking the practice to be an arbitrary convention).
+
+An honest note on inheritance: this picture is substantially indebted to Sellars, Brandom, and Wittgenstein (the hinge propositions and forms of life of On Certainty); it is not original ex nihilo. This essay's addition is to integrate it with the U/D two layers, the formal model of constraint structures, and constructive openness into one systematic framework (Chapter 9), and to address the meta-logical regress explicitly (Chapter 10).
+
+5. The Normativity of Logic: Harman's Point and Three Senses
+
+Harman's point (Change in View, 1986): the consequence relation of logic is not a rule of reasoning. Logic says "if P then Q," but it does not tell you "if you believe P you ought to believe Q"—perhaps you ought to abandon P instead. Logic is a theory of consequence, not a theory of belief revision.
+
+MacFarlane (2004) distinguishes three senses in which logic might be normative for thought: (i) logic provides rules of thinking; (ii) logic provides standards for evaluating thinking; (iii) logic provides directives for thinking. Harman's point shows that (i) and (iii) are problematic (consequence does not directly issue directives for belief revision), but (ii) can be retained (logic evaluates the goodness of arguments).
+
+Steinberger's distinction of three ways in which logic might be normative further refines this debate. This essay's position: logic is primarily evaluative (ii)—it characterizes the structure of legitimate transitions; rational inference (how belief may legitimately change) is broader than logical consequence, including induction, abduction, and the defeasible (Chapter 5).
+
+This distinction is crucial for the essay: part of the answer to the fifth question (does formal logic exhaust actual reasoning) follows from it—logical consequence is only one dimension of rational inference. Identifying logic with the whole of reasoning is the root of the mis-answer to the fifth question.
+
+6. Chapter Conclusion and Status
+
+This chapter claims: logic is a formal model of a normative practice. Status: this is a philosophical position (a reasonable inference), not a proved theorem. Its defense is that it explains normative force and diversity at once while avoiding the difficulties of realism and instrumentalism respectively; its debts (Sellars, Brandom, Wittgenstein) have been honestly marked. Chapter 9 will formalize this position as the constraint–commitment framework.
+
+
+═══════════════════════════════════════════════════════════════════════
+CHAPTER 3　CLASSICAL LOGIC AND THE QUESTION OF ITS UNIVERSAL NECESSITY
+═══════════════════════════════════════════════════════════════════════
+
+1. The Historical Starting Point and the Formal Structure of Classical Logic
+
+The Aristotelian syllogism (Prior Analytics): the first formal logical system. Four categorical propositions—A (every S is P), E (no S is P), I (some S is P), O (some S is not P); a syllogism derives a conclusion from two premises sharing a middle term, in three figures, with valid moods such as Barbara (AAA-1) and Celarent (EAE-1). It dominated Western logic for nearly two thousand years. Its limitations: it handles only class-inclusion over monadic predicates and cannot handle relations (polyadic predicates), quantifier nesting, or propositional connectives. Frege's Begriffsschrift (1879) broke through these limits with quantifiers and truth-functions, opening modern mathematical logic. The syllogism can be embedded in the monadic-predicate fragment of first-order logic; it is therefore a fragment of classical logic, not a rival. Its historical dominance shows that the content of logic expands with construction—from the syllogism to predicate logic to non-classical logics, the family of logics has kept growing, which is historical evidence for constructive openness.
+
+Classical propositional logic: characterized by bivalence (true/false) and truth-functional connectives. A Hilbert-style axiomatization (example):
+A1: A → (B → A)
+A2: (A → (B → C)) → ((A → B) → (A → C))
+A3: (¬B → ¬A) → (A → B)
+Rule: modus ponens (from A and A→B, derive B).
+Characteristic theorems: excluded middle (A ∨ ¬A), non-contradiction (¬(A ∧ ¬A)), explosion (A ∧ ¬A ⊢ B), double-negation elimination (¬¬A ⊢ A).
+Semantics: a truth valuation v: propositional variables → {T, F}; connectives by truth tables. A tautology = true under every valuation.
+Algebra: the Lindenbaum algebra is a Boolean algebra.
+
+Classical first-order predicate logic: adds quantifiers (∀, ∃), variables, a domain of individuals, and predicate/function symbols. Tarskian semantics (model theory): a model M = (D, I), D a non-empty domain of individuals, I interpreting the non-logical symbols. Satisfaction is defined by recursion.
+Metatheorems (precise): soundness (provable ⟹ valid), completeness (valid ⟹ provable; Gödel 1929), compactness (a set of sentences is satisfiable ⟺ every finite subset is), Löwenheim–Skolem (satisfiability implies a countable model).
+Decidability: propositional logic is decidable (truth tables); first-order logic is undecidable (Church 1936), though its validities are recursively enumerable.
+
+A crucial distinction (which must be precise): the object of Gödel's completeness theorem (1929) is first-order logic (the set of validities); the object of the incompleteness theorem (1931) is systems containing arithmetic (the set of arithmetical truths). That first-order logic is complete does not mean that arithmetic systems are complete. Confusing the two theorems is the most common error (detailed in Chapter 6).
+
+2. Three Senses of "Universal Necessity," and Apriority
+
+The second question: does classical logic have universal necessity? "Necessary" has at least three senses, to be distinguished from "a priori":
+(1) Logical necessity: true in all models/possible worlds. The theorems of classical logic are so by definition (relative to classical semantics).
+(2) Metaphysical necessity: holding in any possible structure of reality. This is stronger and dubious—do quantum mechanics, inconsistent information, and constructive mathematics constitute counterexamples?
+(3) Epistemic necessity/normativity: any rational subject in any cognitive situation ought to comply. This is strongest and most dubious—are finite agents, believers with inconsistent commitments, and probabilistic believers all bound by classical logic?
+
+Necessity ≠ apriority (Kripke, Naming and Necessity, 1980): there is the necessary a posteriori (water = H2O is necessary though knowable a posteriori) and the contingent a priori (the length of the standard meter bar). Hence "classical logic is necessary" and "classical logic is a priori" are two independent questions.
+
+The question of apriority: Kant held logic to be a priori (the form of thought); Quine denied the a priori/empirical boundary; Dummett held that the justification of logic involves the theory of meaning. This essay's practice-based position: the U layer is constitutive ("a priori" in the sense of transcendental articulation—the condition of the practice), while the D layer is domain-relative (empirically revisable).
+
+The core fallacy: smuggling the necessity of sense (1)—which holds by definition relative to classical semantics—into the universal normativity of sense (3). Classical logic is necessary in sense (1) but not obviously so in senses (2) and (3). This smuggling is the core of classical logic's universalism.
+
+3. Challenges to Classical Logic
+
+Intuitionism (Brouwer; Heyting 1956; Dummett 1977/1991): rejects the universal validity of the law of excluded middle. Dummett's two arguments:
+(1) The manifestability argument: understanding a proposition must be manifestable in use; if meaning were verification-transcendent truth conditions, understanding could not be manifested; hence meaning must be given by proof/assertibility conditions.
+(2) The acquisition argument: we learn language from finite samples and cannot grasp verification-transcendent truth conditions; hence meaning must be given by manifestable proof conditions.
+This is not "classical logic is wrong" but "the truth-conditional semantics of classical logic is not the only semantics."
+
+Paraconsistent logic (Priest 1979/1987; da Costa): rejects explosion. Motivation: the liar paradox, inconsistent databases, conflicts of law—inconsistent information should not make reasoning collapse. The strong claim (true contradictions exist) and the weak claim (tolerating inconsistency is legitimate) must be separated (Chapter 4).
+
+Relevant logic (Anderson & Belnap 1975): rejects the paradoxes of classical implication (A ∧ ¬A ⊢ B; A ⊢ B ∨ ¬B), requiring content-relevance between premises and conclusion (variable sharing).
+
+Quantum logic (Birkhoff & von Neumann 1936; Putnam 1968): the propositional lattice of quantum theory is non-distributive, apparently challenging distributivity empirically. This is a proposal that "logic can be revised by experience," but it is contested (and largely abandoned; a classical metatheory can describe quantum phenomena). This essay does not rely on it as decisive evidence.
+
+What the challenges share: they do not aim to "overthrow" classical logic but to show that certain of its features (bivalence, explosion, irrelevant implication, distributivity) are particular modeling choices, not universal conditions of rationality.
+
+4. The Defense of Monism and the Dispute over Revising Logic
+
+Williamson's monism (The Philosophy of Philosophy, 2007): classical logic is the uniquely correct logic; logic is the science of the most general features of reality. Non-classical logics are either mistaken or mere fragments/notational variants of classical logic. The strength of the argument: a classical metatheory can model any non-classical system.
+
+Priest's monism (unlike Williamson's): LP (or a similar paraconsistent logic) is the uniquely correct logic, because true contradictions exist (dialetheism). Hence there is more than one monism—Williamson's classical monism against Priest's paraconsistent monism. The dispute is not merely "monism versus pluralism" but also "if monism, which one?"
+
+This essay's reply (deepening): the universality of modeling at the meta-level does not entail the uniqueness of norms at the object level. "Describing" a paraconsistent system within classical metatheory does not mean that paraconsistent reasoning is illegitimate in practice. Williamson equates "can be classically described" with "classically correct"—an unargued leap. Both monisms attempt to promote some D-layer logic to universality; this essay's U/D two layers refuse that promotion.
+
+The dispute over revising logic: can logic be revised?
+Quine: yes (a web of knowledge with no immune node).
+Dummett: revising logic involves revising the theory of meaning; it is not a purely empirical matter.
+Williamson: classical logic cannot be revised (it is the precondition of any revision).
+This essay's position: the U layer cannot be revised (it constitutes the conditions of the practice); the D layer can (domain constraints change with domain knowledge). This distinguishes "the unrevisable core of logic" from "the revisable modeling of logic," dissolving the standoff between Quine and Williamson.
+
+5. Assessment of the Chapter
+
+Classical logic is semantically complete and extraordinarily general as a modeling tool, but its "universal necessity" holds only in the sense of logical necessity (sense 1); in the metaphysical and epistemic senses it is one among many rational constraint structures, not the only one. Necessity ≠ apriority ≠ universal normativity; the three must not be interchanged.
+
+U/D placement: classical logic = U + D-classical (bivalence, truth-preservation, explosion, monotonicity). Its universality is the universality of the U layer (shared by any logic), not the universality of D-classical (which is one domain constraint). Mistaking the classical D for the universal is the root of monism.
+
+Status: the metatheorems (completeness, compactness, etc.) are proved; the distinction among necessity/apriority/normativity is established conceptual clarification; "classical logic is not the only rational one" is a reasonable inference (based on the coherence and applicability of the non-classical logics); "the two-layer structure" is this essay's theoretical hypothesis (defended in Chapter 9).
+
+═══════════════════════════════════════════════════════════════════════
+CHAPTER 4　THE GENEALOGY OF NON-CLASSICAL LOGICS
+═══════════════════════════════════════════════════════════════════════
+
+For each system this chapter gives its basic definition, formal structure, scope of application, philosophical significance, and relation to the core question. The aim is not a survey but to show that each non-classical logic is a model of a certain kind of constraint structure, supplying material for the two-layer framework of Chapter 9.
+
+1. Intuitionistic Logic
+
+Basic definition: rejects the universal validity of the law of excluded middle (P ∨ ¬P) and double-negation elimination (¬¬P ⊢ P). Its core is not "classical logic is wrong" but that "truth" is replaced by "constructive provability."
+
+Formal semantics (three layers):
+(1) The BHK interpretation (proof-conditions semantics): a proof of A∧B is a pair of proofs; a proof of A∨B is the proof of one disjunct plus a marker; a proof of A→B is a construction transforming any proof of A into a proof of B; ¬A is A→⊥; a proof of ∃x A(x) must supply a witness t together with a proof of A(t); a proof of ∀x A(x) must supply a construction producing a proof of A(x) for each x.
+(2) Heyting algebras: a bounded lattice with relative pseudocomplement a→b = the greatest c such that a∧c ≤ b; ¬a = a→0. In general a∨¬a ≠ 1 (the top). A Boolean algebra is a Heyting algebra satisfying a∨¬a = 1. Classical logic is thus a special case of intuitionistic logic (adding excluded middle).
+(3) Kripke semantics: a partial order (W, ≤) of "stages of knowledge," with monotone valuations (if w⊩p and w≤v then v⊩p); w⊩A→B iff for all v≥w, v⊩A entails v⊩B; w⊩¬A iff for all v≥w, v⊮A. Persistence lemma: truth is preserved monotonically along the order. Intuitionistic logic is sound and complete with respect to both Kripke frames and Heyting algebras.
+
+Proof theory: the key to Gentzen's LJ (the intuitionistic sequent calculus) is the single-conclusion restriction—sequents have the form Γ ⊢ A (at most one formula on the right), whereas the classical LK allows multiple conclusions Γ ⊢ Δ. This restriction is the proof-theoretic essence of intuitionism. Natural deduction NJ characterizes it equally. Cut elimination and normalization hold.
+
+Key theorems and properties:
+The disjunction property: if ⊢ A∨B, then ⊢ A or ⊢ B (classical logic lacks this).
+The existence property: if ⊢ ∃x A(x), then for some term t, ⊢ A(t).
+The Gödel–Gentzen negative translation: classical logic embeds into intuitionistic logic (A is classically provable iff its double-negation translation A^g is intuitionistically provable). This matters greatly for the monism dispute: in a sense, classical logic is "contained in" intuitionistic logic.
+Decidability: propositional intuitionistic logic is decidable (PSPACE-complete; Statman); first-order intuitionistic logic is undecidable.
+
+Scope: constructive mathematics, type theory (Martin-Löf 1984), computer science (the Curry–Howard correspondence: propositions as types, proofs as programs).
+
+Philosophical significance: Dummett (1977/1991) elevates intuitionism into a theory of meaning—to understand a proposition is to grasp its proof conditions, not its transcendent truth conditions. This challenges the universality of classical truth-conditional semantics and opens the debate over "whether meaning must be manifestable."
+
+Relation to the core question (U/D placement): intuitionism models D-constructive constraints—what is preserved is constructive warrant, not truth. The U layer is still satisfied (non-triviality, reflexivity, composability). It shows that "truth-preservation" is not the only constraint of rational inference. The negative translation shows that the relation between the classical and the intuitionistic is a modeling relation, not a matter of who is right—supporting Chapter 8's critique of both monisms.
+
+2. Many-Valued Logics
+
+Basic definition: more than two truth values. But "many-valued" conceals important internal distinctions and cannot be treated indiscriminately.
+
+Formal semantics (key systems):
+(1) Łukasiewicz's three-valued Ł3: values {0, ½, 1}; ¬x = 1−x; x∧y = min(x,y); x∨y = max(x,y); x→y = min(1, 1−x+y). Designated value {1}. Since ½∨¬½ = ½ ≠ 1, excluded middle fails; non-contradiction fails likewise.
+(2) Łukasiewicz's infinitely valued Ł∞: values in [0,1], operations as above; algebraic semantics given by MV-algebras (Chang).
+(3) Kleene's three-valued K3: values {0, ½, 1}, where ½ represents "undefined/gap." Strong Kleene tables: ¬½=½, ½∧½=½, ½∨½=½. Designated value {1}. K3 is paracomplete (it rejects excluded middle), not paraconsistent.
+(4) Fuzzy logics: based on Ł∞; Hájek's (1998) BL (basic logic) and MTL (monoidal t-norm logic) model vagueness with continuous t-norms. Gödel–Dummett logic: x→y = 1 if x≤y, else y; validates prelinearity (A→B)∨(B→A). Different t-norms yield different fuzzy logics.
+
+One precise point (the duality of K3 and LP): K3 and Priest's LP share the same truth tables and differ only in designated values—K3 designates {1} (the paracomplete side), LP designates {½,1} (the glut, both-true-and-false, paraconsistent side). One algebra, two consequences. This shows precisely that a consequence relation is determined not only by truth tables but also by the normative choice of "which values count as success"—the latter is a normative choice, not an algebraic fact.
+
+Decidability: Ł3 is decidable; propositional Ł∞ is decidable (coNP-complete); first-order Ł∞ is not recursively axiomatizable (Scarpellini).
+
+Scope: future contingents (Aristotle's sea battle), vague predicates ("tall," "heap"), uncertainty.
+
+Philosophical significance: it challenges the principle of bivalence. But note: many-valued logics can usually be modeled in a classical metatheory, so their "non-classical" status is disputed (Williamson would call them notational variants). This essay's reply: the generality of modeling does not cancel the difference in object-level constraints; moreover, the K3/LP duality shows that the choice of designated values is a genuine normative divergence, not mere notation.
+
+Relation to the core question (U/D placement): bivalence is a modeling choice, not a universal condition of rationality. But most many-valued logics preserve a form of "designated-value preservation" (a generalization of truth-preservation), and are thus closer to the classical than the paraconsistent. Not every "many-valued" system corresponds to a real inferential structure—evaluation under N2 of Chapter 9 is required (does the domain have real gappy/vague structure?).
+
+3. Paraconsistent Logics
+
+Basic definition: rejects explosion (P ∧ ¬P ⊢ Q), so that local inconsistency does not trivialize. Crucially: paraconsistent logics are non-trivial—that is precisely their point (distinguishing them from trivialism).
+
+Formal semantics (key systems):
+(1) Priest's LP (Logic of Paradox, 1979): values {0, ½, 1}, where ½ = both true and false (a glut); designated values {½, 1}. Truth tables identical to strong Kleene. Explosion fails: P∧¬P can take ½ (designated) while Q takes 0 (undesignated), hence P∧¬P ⊭ Q. But LP retains excluded middle: A∨¬A is always designated (when A=½, ¬A=½, and the disjunction = ½, designated). Hence LP = gluts + excluded middle; K3 = gaps + no excluded middle. The two are duals.
+(2) da Costa's C-systems (C1, C2, …, Cω): a hierarchy internally expressing "consistency" °A; classical reasoning is recovered for "well-behaved" (consistent) formulas. The gently explosive approach: inconsistency is quarantined, not allowed to pollute the whole.
+(3) Adaptive logics (Batens): dynamic proof theory, "derivability at a stage"; a lower limit logic LLL plus an upper limit logic ULL; classical rules apply defeasibly unless an inconsistency is detected.
+(4) Non-adjunctive paraconsistent logics (Jaśkowski's discussive logic D2): rejects conjunction introduction (A, B ⊢ A∧B) to block explosion.
+
+Proof theory and decidability: LP is decidable, sound and complete for its semantics; it has multiple-conclusion sequent calculi and natural deduction. The relevant logics R and E are also paraconsistent.
+
+Scope: inconsistent databases, semantic paradoxes (the liar), conflicts of law, formalizing dialectic, naive set theory.
+
+Philosophical significance (separating strong from weak): Priest (In Contradiction, 1987) holds that true contradictions exist (dialetheism)—an extremely strong metaphysical claim, which this essay does not adopt in full. This essay adopts the weaker methodological insight: tolerating local inconsistency is a legitimate constraint on reasoning, since actual information is often inconsistent and reasoning should not collapse. The strong claim (true contradictions exist) and the weak claim (inconsistency-tolerance is a legitimate norm) must be separated; this essay takes only the latter.
+
+Relation to the core question (U/D placement): explosion is a D-layer choice, not a U-layer condition. Paraconsistent logic respects U1 (non-triviality) while rejecting the classical explosion rule. This shows precisely that U (non-triviality) and D (explosion or not) are two layers: rejecting some D-rule is not violating U. This is a clean illustration of the two-layer framework.
+
+4. Relevant Logic
+
+Basic definition: requires content-relevance between premises and conclusion, rejecting the paradoxes of classical implication (such as P→(Q→Q) and (P∧¬P)→Q).
+
+Formal structure:
+(1) The Anderson–Belnap systems R (relevant logic, with distribution) and E (entailment: R plus necessitation).
+(2) The variable-sharing property: if ⊢ A→B, then A and B share a propositional variable. This precisely blocks irrelevant implication.
+(3) Routley–Meyer semantics: modeled by a ternary relation R (combining two information states into a third) and the star operator *. The negation clause is precise: w⊩¬A iff w*⊮A. The truth conditions of implication are given by the ternary relation R (the information states of the premises must combine, via R, so that the conclusion holds).
+(4) The substructural route: relevant logic R is roughly classical logic minus weakening (irrelevant premises cannot be added); linear logic (Girard 1987) further removes contraction; the Lambek calculus further removes exchange (non-commutative). Relevance thereby receives a proof-theoretic characterization: premises must genuinely be used.
+
+Proof theory: sequent calculi with restricted structural rules; display logic (Belnap, Restall) provides a unified proof-theoretic framework.
+
+Decidability (honestly marked): the decision problem for relevant logics is complicated—some fragments are decidable, some undecidable (Urquhart proved certain relevant logics undecidable); the decidability of R in full remains a long-standing open problem. This essay makes no blanket pronouncement.
+
+Scope: intuitions about implication, information flow, avoiding irrelevant premises, resource-sensitive reasoning.
+
+Philosophical significance: the monotonicity of classical consequence (adding premises never removes conclusions) and its permissiveness about irrelevance are unreasonable in some contexts. Relevant logic characterizes the constraint that "premises are genuinely used for the conclusion."
+
+Relation to the core question (U/D placement): the structural parameters of consequence (monotonicity, contraction, weakening, relevance) are variable modeling dimensions. Relevant logic retains U3 (composability) but restricts the form of cut—echoing Chapter 9's formulation of U3: practical composability does not amount to full cut. Relevant logic is a concrete illustration of that precise formulation.
+
+5. Modal Logic
+
+Basic definition: adds the operators of necessity (□) and possibility (◇), capturing the "modal dimension" of truth.
+
+Formal semantics (Kripke 1963): a frame (W, R), a model (W, R, V). w⊩□A iff for all v, Rwv entails v⊩A; w⊩◇A iff for some v, Rwv and v⊩A.
+
+The correspondence of axioms and frame conditions (precise):
+K: □(A→B)→(□A→□B)—all frames.
+T: □A→A—reflexivity.
+4: □A→□□A—transitivity.
+5: ◇A→□◇A—Euclideanness.
+B: A→□◇A—symmetry.
+D: □A→◇A—seriality (deontic logic).
+S4 = K+T+4 (reflexive and transitive); S5 = K+T+5 (an equivalence relation). Every normal modal logic is sound and complete for its frame class (canonical model construction).
+
+Provability logic GL (Gödel–Löb): □ reads "provable in PA"; Löb's axiom □(□A→A)→□A; frames are transitive and conversely well-founded (no infinite ascending chains). Solovay's theorem: GL exactly captures provability in PA. GL is decidable. This is the precise connecting point between modal logic and Chapter 6's Gödel theorems.
+
+Decidability: propositional K, T, S4, S5 are all decidable (S5 is NP-complete, S4 PSPACE-complete); first-order modal logic is generally undecidable.
+
+Scope and branches: epistemic logic (Hintikka 1962; knowledge often modeled by S5, with the KK thesis corresponding to axiom 4); doxastic logic; deontic logic (von Wright 1951, D); temporal logic (Prior's 1957 G/H/F/P; Pnueli's 1977 linear temporal logic LTL; branching-time CTL); dynamic epistemic logic (van Benthem, information update).
+
+Philosophical significance: modal logic shows that many operator-constraints can be layered on one base, each corresponding to a dimension of inference. Kripke's Naming and Necessity (1980) distinguishes epistemic from metaphysical necessity.
+
+Relation to the core question (U/D placement): rationality involves more than truth-preservation: also preservation of knowledge, obligation, temporal position, and provability. The multidimensionality of the modal family supports the richness of S5, and GL shows that modal logic can precisely characterize metamathematical notions (provability)—strong evidence for "logic as a model of constraint structures."
+
+6. Probabilistic Logic / Probabilistic Reasoning
+
+Basic definition: replaces bivalence with probability (degrees of confidence). It is not a truth-functional logic but a normative theory of reasoning.
+
+Formal structure:
+(1) A probability function P: L → [0,1] satisfying the Kolmogorov axioms (non-negativity, normalization, additivity).
+(2) The Dutch book argument (Ramsey 1926; de Finetti 1974): incoherent credences expose one to sure losses. Synchronic coherence = the probability axioms; diachronic coherence = conditioning (Bayesian updating P_new(H) = P_old(H|E)).
+(3) Cox's theorem (1946): plausible reasoning satisfying certain basic requirements must be probability.
+(4) Adams' probability logic: defines "probabilistic validity" (p-validity)—the uncertainty of the conclusion does not exceed the sum of the uncertainties of the premises. This is a genuine consequence relation, applicable to uncertain reasoning.
+(5) The accuracy-based vindication (Joyce 1998; Pettigrew 2016): non-probabilistic credences are dominated in accuracy (e.g., Brier score) by some probabilistic credence, so probabilism can be vindicated from accuracy.
+
+Bayesian confirmation: E confirms H iff P(H|E) > P(H).
+
+The dispute over its status as "logic": probability is a norm for credence, not truth-preservation. But Adams shows it has a consequence relation. This essay treats it as one kind of constraint structure: a credence constraint. It is not a Tarskian consequence relation—echoing the caveat of Chapter 9, section 10 (the formal models of constraint structures are diverse and not limited to consequence relations).
+
+Scope: reasoning under uncertainty, scientific confirmation, decision, statistical learning.
+
+Relation to the core question (U/D placement): rational inference includes the dimension of uncertainty, which classical logic does not cover. This is explicit evidence that S4 exceeds S1. Probabilistic constraints are one kind of D layer whose formal model (a probability measure) differs from deductive consequence—showing the diversity of formal models under the unifying concept "constraint structure."
+
+7. Non-Monotonic Logic and Defeasible Reasoning
+
+Basic definition: conclusions can be retracted as new information arrives. Formally it violates monotonicity (weakening): Γ ⊢ A but Γ, B ⊮ A.
+
+Formal structure (key systems):
+(1) Reiter's default logic (1980): default rules α:β/γ (if α holds and β is consistent, derive γ). Semantics by "extensions" (fixed points); a theory may have multiple extensions.
+(2) McCarthy's circumscription (1980): minimize the extension of abnormality predicates (minimizing abnormality of "normal" things).
+(3) Pollock's defeasible reasoning: distinguishes rebutting defeaters (attacking the conclusion) from undercutting defeaters (attacking the inferential link).
+(4) Dung's abstract argumentation frameworks (1995): (Args, attack), with grounded/preferred/stable extensions.
+(5) The KLM framework (Kraus–Lehmann–Magidor): preferential and ranked models; systems P and R; cumulativity and cautious monotonicity.
+
+Proof theory and semantics: computing extensions of default theories is generally undecidable; some semantics of argumentation frameworks are computable. Non-monotonic consequence is not Tarskian consequence (it violates monotonicity): another kind of formal model of constraint structure.
+
+Scope: commonsense reasoning ("birds fly, but penguins don't"), law, diagnosis, everyday belief revision.
+
+Philosophical significance: classical monotonicity does not suit defeasible reasoning in commonsense and science. Rationality includes the structure "infer under normality, retract under exception."
+
+Relation to the core question (U/D placement): monotonicity is a D-layer choice, not a U-layer condition. Non-monotonic logics retain U3's practical composability, but composition is defeasible—confirming again U3's practical-layer formulation (practical composability ≠ full cut/monotonicity). This is among the strongest evidence that S4 exceeds classical S1.
+
+8. Synthesis: The Family of Logics under the Perspective of Structural Rules
+
+This section unifies the logics under one precise picture, supplying material for Chapter 9's formalization. Core insight: the differences within the family of logics are, first of all, differences of structural rules and semantic choices.
+
+Classification by structural rules (deductive logics):
+Classical logic: retains all structural rules (weakening, contraction, exchange, cut) + excluded middle + explosion.
+Intuitionism: retains the structural rules but with the single-conclusion restriction; rejects excluded middle.
+Relevant logic R: drops weakening (irrelevant premises cannot be added); retains contraction and exchange; paraconsistent (rejects explosion).
+Linear logic: drops weakening and contraction; retains exchange (resource-sensitivity).
+The Lambek calculus: drops weakening, contraction, and exchange (non-commutative; sensitive to resources and order).
+Non-monotonic logics: drop weakening (monotonicity); composition is defeasible.
+
+Classification by semantic choice (one algebra, different consequences):
+K3 and LP share truth tables and differ only in designated values ({1} versus {½,1}): the paracomplete versus the glut (both-true-and-false). This shows that a consequence relation is fixed not only by truth tables but also by the normative choice of "which values count as success."
+Quantum logic (Birkhoff & von Neumann 1936): the propositional lattice is non-distributive (closed subspaces of Hilbert space), rejecting A∧(B∨C) = (A∧B)∨(A∧C). This is a D-layer constraint imposed directly by a domain structure (quantum mechanics)—a paradigm case for N2b.
+
+Non-Tarskian constraint structures:
+Probability (probability measures + conditioning) and defeasibility (default theories / argumentation frameworks) are not Tarskian consequence relations. They show that "constraint structure" is a unifying concept whose formal models are diverse.
+
+Unified conclusion: the family of logics is roughly the space of "structural-rule choices × semantic choices × operator extensions." This is precisely the mathematical content of Chapter 9's "formal models of constraint structures." Classical logic is not the center or the end-point of this space but one point within it (all structural rules + bivalence + explosion). Treating classical logic as the only rational one is mistaking one point of the space for the whole space.
+
+Total contribution to the core question: together the logics show that classical logic's parameters (bivalence, explosion, monotonicity, distributivity, relevance-indifference) are modeling choices, not universal conditions of rationality (the U layer). This is formal evidence for the richness of S5 and for the openness of logic.
+
+9. Chapter Summary
+
+Each non-classical logic models a constraint structure: constructivity, many values, inconsistency-tolerance, relevance, modality, credence, defeasibility, quantum non-distributivity. The structural-rule perspective unifies them as points in "the space of constraint-structure choices." Together they show: the parameters of classical logic are modeling choices, not universal conditions of rationality. Status: the formal properties of each system (semantics, completeness, decidability) are proved mathematical facts; "each characterizes a legitimate constraint" is a reasonable inference; "which constraints correspond to real inference" requires evaluation under Chapter 9's N2; the decidability of relevant logic R remains open, and this essay makes no blanket pronouncement.
+
+═══════════════════════════════════════════════════════════════════════
+CHAPTER 5　BEYOND DEDUCTION: INDUCTION, ABDUCTION, DEFEASIBLE REASONING, ANALOGY, AND MODEL-BASED REASONING
+═══════════════════════════════════════════════════════════════════════
+
+This chapter treats that part of S4 (actual reasoning) not covered by deductive logic, answering the fourth and fifth questions.
+
+1. Inductive Inference
+
+Basic definition: inferring unobserved cases from observed ones (from sample to population, from past to future). The conclusion goes beyond the premises, hence it is not deductively valid.
+
+The precise structure of Hume's problem (A Treatise of Human Nature, 1739; An Enquiry Concerning Human Understanding, 1748):
+Hume divides reasoning into demonstrative (relations of ideas; deduction) and probable (matters of fact). Induction depends on "the uniformity of nature" (the future resembling the past). This principle is a matter of fact, hence: (1) it cannot be demonstrated (its negation is conceivable without contradiction); (2) it cannot be proved probabilistically (probable reasoning itself presupposes uniformity—a circle). Induction therefore has no rational justification within Hume's framework. Hume's own answer was custom/habit (psychological, not rational).
+
+Modern responses (each with its gains and losses):
+(1) The Strawsonian dissolution: induction is part of the meaning of "rational"; demanding a justification of induction is like demanding that law be justified by law—a category mistake. This is structurally akin to this essay's practice-grounding in Chapter 10 (the practice is the condition of justification, not its object).
+(2) Reichenbach's pragmatic vindication: induction is the method that succeeds if any method succeeds; accepting it is a practical wager, not a proof.
+(3) Bayesianism: induction = conditional updating, vindicated by Dutch books/accuracy. But whence the priors? (The prior problem.)
+(4) Formal learning theory (Kelly 1996; Glymour 1980): induction is a process that "converges on truth in the limit"; reliability is characterized by convergence, not necessity.
+(5) Norton's material theory (2003): induction is warranted by local facts; there is no universal formal schema.
+
+Goodman's new riddle of induction (Fact, Fiction, and Forecast, 1955):
+Define grue: x is grue iff (x is examined before time t and is green) or (x is not examined before t and is blue). All observed emeralds are both green and grue. The evidence "all observed emeralds are green" equally supports "all emeralds are grue" (predicting that unobserved emeralds are blue). Why project green rather than grue? Goodman: green is more entrenched (projectible). The new riddle: projectibility is not a syntactic property but depends on the history of linguistic use. Induction depends on "which predicates are projectible," and this is not decided by logic.
+
+The Bayesian machinery and its limits:
+P(H|E) = P(E|H)·P(H) / P(E). E confirms H iff P(H|E) > P(H).
+The prior problem: subjective Bayesians (Ramsey, de Finetti) allow any coherent priors; objective Bayesians (Jaynes, Cox) try to constrain priors by maximum entropy and the like; logical probability (Carnap, Keynes) tries to fix priors by logical structure. Each school has its difficulties.
+The challenge of Goodman's problem to Bayesianism: the choice of hypothesis space/language affects priors and confirmation, and that choice is not itself determined by the Bayesian machinery.
+
+Mill's Methods (A System of Logic, 1843): the methods of agreement, difference, and concomitant variation—early formalizations of causal induction.
+
+Relation to the core question (U/D placement): induction models D-inductive/probabilistic constraints; it is rational though not deductively valid. Hume showed that induction lacks deductive justification—but this does not make induction irrational (it is another norm). This proves directly that S4 ⊋ classical deduction, and illustrates that "rational" is broader than "deductively valid" (an instance of Chapter 7's conceptual distinctions). Status: the Hume/Goodman problems are established philosophical difficulties; "induction is rational though not deductive" is a reasonable inference.
+
+2. Abduction (Inference to the Best Explanation)
+
+Peirce's original schema: the surprising fact C is observed; if A were true, C would be a matter of course; hence there is reason to suspect that A is true. Peirce later conceived abduction as generation of hypotheses plus ranking.
+
+The two-stage structure (Harman 1965; Lipton 1991/2004):
+Stage one (abduction proper): generate candidate explanations.
+Stage two (inference to the best explanation, IBE): select the best among the candidates and accept it.
+Structure: C; A explains C; A is the best explanation; therefore A. This is not deduction (explanation does not entail truth) nor simple induction (not sample-to-population). The acceptance of atoms, genes, and plate tectonics in science are all cases of IBE.
+
+Lipton's distinction between loveliness and likeliness: the loveliest explanation (richest in explanatory virtues) and the likeliest (highest posterior probability) need not coincide. IBE selects by loveliness; does loveliness track truth? This is IBE's core problem.
+
+Explanatory virtues: simplicity, unity, scope, mechanism, conservatism, testability. How are these virtues weighted? There is no unified algorithm.
+
+The dispute over Bayesian reduction:
+Can IBE be reduced to Bayesian conditioning? Van Fraassen (The Scientific Image, 1980) criticized IBE: (1) the "best" explanation need not be the most probable; (2) the "bad lot" argument—IBE presupposes that the true hypothesis is among the best considered, but perhaps all considered hypotheses are bad.
+Responses: explanatory virtues can be encoded as priors/likelihoods (Okasha 2000; Douven); explanatory power has probabilistic measures (Good; Schupbach & Sprenger 2011; Cruppi & Tentori).
+This essay's position: not fully reducible. Explanatory power involves unity, mechanism, and simplicity, not fully identical to posterior probability; but IBE and Bayesianism can be partially integrated. This is an open dispute and this essay does not claim to adjudicate it.
+
+Formalization: abduction in AI (diagnostic reasoning, logic-based abduction, abductive logic programming—Poole; Console et al.). Abduction can be formalized as "finding a minimal hypothesis set that makes the observation hold," but the criterion of "best" remains context-dependent.
+
+Relation to the core question (U/D placement): abduction models D-explanatory constraints and is covered neither by deduction nor by pure induction. Its rationality is explanatory and practical. Again S4 exceeds S1. Status: the structure of IBE is established; "not fully reducible to Bayesianism" is this essay's reasonable inference (one side of an open dispute).
+
+3. Defeasible and Argumentation-Based Reasoning
+
+Chapter 4 covered the formal systems of non-monotonic logic. Here we emphasize their practical structure and normative dimension.
+
+The Toulmin model (The Uses of Argument, 1958): an argument contains a claim, grounds, a warrant (an inference license), backing (support for the warrant), a qualifier ("usually," "necessarily"), and a rebuttal (conditions of exception). This is richer than "premises → conclusion": the warrant is a defeasible license, and the rebuttal states the exceptions. Much everyday and scientific reasoning has this structure.
+
+Pollock's distinction of defeaters: rebutting defeaters (attacking the conclusion itself) versus undercutting defeaters (attacking the inferential link—denying neither the conclusion nor the grounds, but the grounds' support for the conclusion). This precisely characterizes the two mechanisms of "retraction."
+
+Dung's abstract argumentation (1995): (arguments, attack relation), with grounded/preferred/stable extensions. An argument's "dialectical status" depends on whether it withstands attack. Prakken and Sartor (1997) developed it into a logical model of legal argumentation.
+
+The dialogical/dialectical dimension: reasoning as dialogue (van Eemeren & Grootendorst, pragma-dialectics). Rationality is not only static consequence but a dynamic process of question, answer, rebuttal, and revision.
+
+Relation to the core question (U/D placement): defeasible reasoning models D-defeasible constraints. U4 (accountability) is central here—reasons must be able to answer defeaters. Classical monotonic logic does not cover this dimension. Status: the structures of Toulmin/Pollock/Dung are established; "rationality includes a defeasible dimension" is a reasonable inference.
+
+4. Analogy and Model-Based Reasoning
+
+The basic structure of analogy: A has properties P1…Pn and Q; B has P1…Pn; therefore B has Q. Not deduction (similarity does not entail identity), not simple induction (not sample-to-population).
+
+Hesse (Models and Analogies in Science, 1963): distinguishes positive analogy (known to be shared), negative analogy (known not to be shared), and neutral analogy (unknown). The inferential force of an analogy lies in the neutral analogy; its reliability depends on the relevance of the positive analogy and the constraints of the negative.
+
+Gentner's structure-mapping theory (1983): analogy is the mapping of relational structure, not similarity of surface attributes. "Solar system → atom" maps relations (central attraction, orbiting), not surface features. The structure-mapping engine (Falkenhainer et al. 1989) computationalized it.
+
+Norton's material theory (2003): analogy is warranted by local facts; there is no universal formal schema. Each analogy's reliability depends on the material facts of its particular domain, not on a general "logic of analogy."
+
+Model-based reasoning: ideal models (frictionless planes, ideal gases) apply to real systems through "de-idealization." Giere (1988), Cartwright (How the Laws of Physics Lie, 1983), Morgan and Morrison (Models as Mediators, 1999): models are not deductive applications of theory but autonomous instruments of reasoning, mediating between theory and world.
+
+Examples: Maxwell's fluid-mechanical analogies for the electromagnetic field; Darwin's analogy between artificial and natural selection; legal reasoning by precedent.
+
+The state of formalization: structure mapping, analogical logic programming, category-theoretic analogy are partially formalized; but "which mapping is relevant" and "when de-idealization is legitimate" still depend on contextual judgment and are not adequately formalized.
+
+Relation to the core question (U/D placement): analogy models D-analogical/model constraints; it is context-sensitive and defeasible. This is the clearest case of "not yet adequately formalized"—not of "in principle unformalizable" (which this essay does not claim). Analogy is key evidence that S4 exceeds S1 and that S2 does not yet fully cover S4. Status: the structure of analogical/model-based reasoning is established; "not yet adequately formalized" is a reasonable inference.
+
+5. A Typology of Inference and the Formalization Gradient
+
+The types of inference in this chapter can be organized into a typology, each with a different normative structure:
+
+Deduction: truth-preserving; monotonic; necessary. Norm: validity. Formalization: complete (classical and non-classical logics).
+Induction: probability-raising; sample-to-population; probabilistic. Norm: credal coherence and updating. Formalization: partial (Bayesianism), with the prior/projection problems open.
+Abduction/IBE: explanation-seeking; from effect to hypothesis; defeasible. Norm: explanatory virtues. Formalization: partial (abductive logic programming), with the criterion of "best" open.
+Defeasible/argumentation: exception-tolerant; dynamic retraction. Norm: withstanding defeaters. Formalization: partial (non-monotonic logics / argumentation frameworks).
+Analogy/model: structure mapping; context-sensitive. Norm: relevance and the legitimacy of de-idealization. Formalization: weak (structure-mapping engines, etc.), with the core criteria open.
+
+The formalization gradient (a key concept): the degree of formalization of a type of inference is a gradient, not all-or-nothing. Deduction sits at the top (fully formalized); analogy at the bottom (core criteria not yet formalized). This gradient is crucial for the core question: it shows that "formalizable" is not a binary predicate but a matter of degree.
+
+6. Precise Answers to the Fourth and Fifth Questions, with a Synthesis
+
+The fourth question (must rational inference be formalizable):
+In the gradient sense, most types of inference can be partially formalized; but "fully formalizing all rational inference" has not been proved, and the core criteria of analogy and explanatory choice remain open. This essay does not claim "in principle unformalizable" (that would require an impossible proof); it claims only "not yet fully formalized, and no proof shows that full formalization is inevitable."
+
+The fifth question (does formal logic exhaust actual reasoning):
+No—induction, abduction, defeasible reasoning, and analogy exceed classical deduction (S4 ⊋ S1). But parts have been modeled by non-classical logics (probability, non-monotonicity); hence S4 is not exhausted by S1, while whether S2 exhausts it remains open.
+
+Synthesis (connecting U/D and openness):
+Each type of inference is a constraint structure (the D layer) sharing the U layer's universal norms (non-triviality, reflexivity, composability, accountability, domain-sensitivity). The diversity of inference types is practical evidence for the diversity of the D layer. The formalization gradient shows: the space of formal models of constraint structures is constructed step by step, not given all at once. From the practical side this supports Chapter 9's constructive openness—the formalization of rational inference is a continuing constructive enterprise, not a completed totality.
+
+The constructive theme: induction, abduction, and analogy all involve constructing the unknown from the known. Reasoning is not the contemplation of logical laws but constructive commitment-transition. Logical formalization models this activity; the activity precedes and exceeds any fixed model.
+
+7. Chapter Summary
+
+This chapter showed that S4 (actually rational inference) exceeds S1 (classical deduction): induction, abduction, defeasible reasoning, and analogy each have different normative structures, forming a formalization gradient. Status: the structures of the inference types are established; the Hume/Goodman problems are established difficulties; "rational is broader than deductively valid," "formalization is a gradient," and "not yet fully formalized" are reasonable inferences; whether full formalization is inevitable remains open. This chapter supports constructive openness from the practical side and locates reasoning as constructive commitment-transition.
+
+
+═══════════════════════════════════════════════════════════════════════
+CHAPTER 6　THE LIMITS OF FORMALIZATION: THE PRECISE MEANING OF GÖDEL, TARSKI, AND TURING, AND COMMON MISUSES
+═══════════════════════════════════════════════════════════════════════
+
+This chapter clears the ground for the whole essay. Its discipline: the three kinds of results must not be conflated, and none may be construed directly as a proof that "all rational inference cannot be formalized."
+
+1. Gödel's Completeness Theorem (1929)
+
+Precise statement: for first-order predicate logic, a formula is valid in all models iff it is provable (⊨ φ ⟺ ⊢ φ). Equivalent formulation (the model-existence theorem): any consistent set of first-order sentences has a model.
+
+Proof and corollaries: proved in Gödel's 1929 doctoral dissertation; Henkin (1949) gave a more economical construction (maximally consistent sets + witness constants). Corollaries: the compactness theorem, the Löwenheim–Skolem theorem.
+
+Object and significance: a positive result about first-order logic itself—first-order logic is both sound and complete. Its set of validities is recursively enumerable (axiomatizable). Note: completeness ≠ decidability (see section 6).
+
+2. Gödel's First Incompleteness Theorem (1931)
+
+Precise statement: let S be a consistent, effectively axiomatized (recursively axiomatizable) formal system strong enough to interpret Robinson arithmetic Q (or PA). Then there is an arithmetical sentence G_S such that S ⊬ G_S and S ⊬ ¬G_S.
+
+Mechanism (three steps):
+(1) Gödel numbering: arithmetization of syntax—every symbol, formula, and proof is encoded as a natural number, so that "x is a proof of y" becomes an arithmetical relation.
+(2) The diagonal lemma: for any formula ψ(x) there is a sentence φ with S ⊢ φ ↔ ψ(⌜φ⌝) (φ "talks about itself").
+(3) The Gödel sentence: take ψ(x) = ¬Prov_S(x), where Prov_S is S's provability predicate, yielding G_S ↔ ¬Prov_S(⌜G_S⌝), i.e., "G_S is not provable in S." If S ⊢ G_S, then S proves both Prov_S(⌜G_S⌝) and ¬Prov_S(⌜G_S⌝), contradicting consistency. Hence S ⊬ G_S; and G_S is true in the standard model (it asserts its own unprovability, which holds).
+
+Rosser's improvement (1936): Gödel's original proof of the ¬G_S direction required ω-consistency; the Rosser sentence ("for every proof of me there is a smaller proof of my negation") weakens the condition to simple consistency.
+
+The real meaning: arithmetical truth (the set of sentences true in the standard model ℕ) outruns provability in any fixed effective system. "True" and "provable in S" come apart at the level of arithmetic. Crucially: true arithmetic is not recursively enumerable (not effectively axiomatizable)—in precise contrast to the set of first-order validities (recursively enumerable). This does not show that "rational inference cannot be formalized"; it shows only that no single effective system captures all arithmetical truth.
+
+3. Gödel's Second Incompleteness Theorem and Hilbert's Program
+
+Precise statement: if S is consistent, effectively axiomatizable, and strong enough (e.g., PA), then S ⊬ Con(S) (S's formalized consistency statement). That is: a consistent system strong enough cannot prove its own consistency.
+
+The blow to Hilbert's program: Hilbert required a finitary proof of arithmetic's consistency within the system. The second theorem shows this impossible (if consistency were provable within the system, the system would be inconsistent). Gentzen (1936) proved the consistency of PA by transfinite induction up to ε0—a stronger, non-finitary method.
+
+Connection to openness: one can keep adding Con(S) as a new axiom, obtaining S' = S + Con(S); but S' has new undecidable sentences and a new unprovable Con(S'). This is the internal openness of formal systems (ordinal logics, section 8), not the non-formality of reasoning.
+
+4. Tarski: The Definition of Truth and Undefinability
+
+The definition of truth (1933/1935, "The Concept of Truth in Formalized Languages"):
+The T-schema: "φ" is true ⟺ φ (as in: "snow is white" is true ⟺ snow is white).
+Convention T: an adequate definition of truth must entail all T-sentences.
+Recursive definition: via the satisfaction relation, the truth of compound sentences is recursively defined from the satisfaction of atomic formulas. This requires a metalanguage ML stronger than the object language L (containing names for L's expressions and sufficient set-theoretic/higher-order resources).
+
+The undefinability theorem (precise): if L contains arithmetic (or sufficient syntax), the set of true sentences of L cannot be defined within L. Proof: if a truth predicate Truth(x) were definable in L, the diagonal lemma would yield λ with L ⊢ λ ↔ ¬Truth(⌜λ⌝) (a liar), a contradiction. Truth therefore requires a stronger metalanguage.
+
+Essential undecidability (Tarski–Mostowski–Robinson): arithmetic is essentially undecidable—every consistent extension of it is undecidable. True arithmetic is not only non-axiomatizable but undecidable.
+
+The real meaning: the semantic definition of truth requires a hierarchy (object language/metalanguage). This is a limit on the definition of truth, not on reasoning. It does not show that "reasoning cannot be formalized"; it shows that "a language cannot wholly define its own truth."
+
+Common misuse: taking Tarski's undefinability as "human reason cannot grasp truth." The error: it restricts only self-referential definitions of truth within a language, not the capacity to reason, and not the definition of truth in a metalanguage. We can perfectly well define the truth of the object language in the metalanguage—the hierarchy is a method, not an obstacle.
+
+5. Turing and Church: Computability, the Halting Problem, Church's Theorem
+
+Turing (1936, "On Computable Numbers"): defines the Turing machine; a computable function is one computed by some Turing machine.
+The halting problem: K = {e : machine e halts on input e} is undecidable. Proof (diagonalization): if it were decidable, one could construct a machine that halts iff it does not halt—a contradiction.
+Church (1936): λ-definable functions = general recursive functions = Turing-computable functions (the three models coincide).
+Church's theorem: the validity of first-order logic is undecidable (the Entscheidungsproblem has no solution).
+
+The status of the Church–Turing thesis: every effectively computable function is Turing-computable. This is a thesis, not a theorem—because "effectively computable" is an informal notion that cannot be formally proved identical to Turing-computability. It is strongly supported by the coincidence of all models of computation, but it cannot be proved.
+
+Enumerable ≠ decidable (a precise contrast, crucial):
+The set of first-order validities: recursively enumerable (semi-decidable)—all proofs can be enumerated; but undecidable—no algorithm decides whether an arbitrary formula is valid. First-order logic is therefore axiomatizable and complete, but undecidable.
+True arithmetic: not even recursively enumerable—not effectively axiomatizable.
+This contrast shows precisely that completeness, axiomatizability, and decidability are mutually independent dimensions (see the four-concept distinction in section 6).
+
+The real meaning: some problems have no algorithmic solution. This is a limit on algorithmic decidability, not on whether "reasoning can be formalized." A piece of reasoning can be formal (having formal rules) while its validity is undecidable. Formalization ≠ decidability.
+
+6. The Precise Distinction of Four Concepts (Independent Dimensions)
+
+Formalizable: has a formal representation (syntax/rules).
+Axiomatizable (effectively): the truth set is recursively enumerable; an effective proof system exists.
+Decidable: an algorithm exists that decides validity/provability for arbitrary formulas.
+Complete (semantically): the valid formulas = the provable formulas.
+
+The four are independent and do not entail one another. Exact illustrations:
+First-order logic: formalizable + axiomatizable + complete + undecidable.
+Propositional logic: formalizable + axiomatizable + complete + decidable.
+True arithmetic: formalizable (in the language of arithmetic) + non-axiomatizable + undecidable + ("complete" semantically but captured by no effective system).
+This thoroughly shows: "Gödel/Turing prove that reasoning cannot be formalized" confuses dimensions—undecidability does not entail unformalizability, and incompleteness does not entail unformalizability.
+
+7. Common Misuses, One by One
+
+Misuse one: "Gödel proved logic incomplete."
+Correction: first-order logic is precisely complete (1929); what is incomplete are systems containing arithmetic (1931). The two theorems have different objects.
+
+Misuse two: "Gödel/Tarski/Turing prove that human reason cannot be formalized."
+Correction: the three delimit provability versus truth, the self-referential definition of truth, and algorithmic decidability—none directly concerns "whether all rational inference can be formalized." Provability ≠ rational inference (inference includes induction and abduction); a definition of truth ≠ a norm of inference; decidability ≠ formalizability.
+
+Misuse three: the Lucas–Penrose argument (Gödel proves that mind surpasses machines).
+The argument (Lucas 1961; Penrose 1989/1994): for any formal system S (a machine model), a human can "see" that G_S is true (seeing that S is consistent), while S cannot prove G_S; hence mind surpasses any machine.
+Point-by-point rebuttals:
+(1) The argument presupposes that we can know Con(S) for arbitrary S—but in general we cannot know the consistency of arbitrary systems.
+(2) Only given that S is consistent can we "see" G_S's truth; for a machine modeling a human, we may not know its consistency.
+(3) A human is not a fixed, knowably-consistent formal system; the argument equivocates over "the" system.
+(4) Gödel's disjunction (below) does not force the anti-mechanist horn.
+(5) The critiques of Benacerraf, Putnam, Boolos (1990), and Chalmers: at most the argument shows that a human cannot be a "knowably consistent" formal system; it does not prove that mind surpasses machines.
+This essay's position: the Lucas–Penrose argument is invalid as a proof; this essay does not adopt it.
+
+Misuse four: treating Gödel's disjunction as a proof of anti-mechanism.
+Gödel's disjunction (Gibbs Lecture, 1951): from incompleteness, either (a) mind surpasses every finite machine, or (b) there are absolutely unsolvable number-theoretic problems (Diophantine problems). Gödel himself inclined to (a) but allowed (b). The key: the disjunction does not force (a); accepting (b) preserves mechanism. Hence Gödel's theorems do not prove that mind surpasses machines.
+
+Misuse five: "if exhaustiveness cannot be proved, logic is not exhaustive."
+Correction: the modal fallacy (Chapter 10). Unprovable P ⇏ not-P. Openness requires an independent constructive argument.
+
+8. Ordinal Logics and Transfinite Progressions: The Openness of Formalization and Its Limits
+
+Turing's ordinal logics (1939, doctoral dissertation under Church): iterating consistency along recursive ordinals. S_0 = the base system; S_{α+1} = S_α + Con(S_α); at limit stages take unions. Turing proved: for any true Π1 sentence, some ordinal notation makes it provable at that stage.
+
+Feferman's transfinite progressions (1962): progressions based on uniform reflection reach completeness over all true arithmetical sentences along some path through Kleene's O—but the path is not effectively recognizable. Hence there is no effective complete progression.
+
+The precise meaning (crucial): formalization is indeed open (one can keep adding consistency statements / reflection principles), but this openness supplies no effective complete system. Completeness is non-constructive. This precisely supports this essay's thesis of constructive openness: formalization is a continuing constructive enterprise with no effective completed totality—but this essay claims not "unformalizable," only "no effective complete totality."
+
+9. The Real Import for the Core Question
+
+The real contribution of these theorems: they show that fixed formal systems have internal limits, so that the enterprise of formalization is open—stronger systems, richer semantics, new constraint structures can always be constructed. This supports the openness of logic (Q-d), but indirectly: they illustrate that "every fixed system has something beyond it."
+
+But it must be emphasized: the openness of logic is a broader thesis than these theorems. Even without them, the diversity of constraint structures (Chapter 4) and constructive extensibility would suffice to support openness. These theorems are illustrations and corroborations of openness, not its proof. Founding openness on their misuse is the central error this essay sets out to correct.
+
+10. Chapter Conclusion and Status
+
+The precise contents of the three kinds of results are proved mathematical theorems. The independence of the four concepts is established. "They do not prove that inference cannot be formalized" is established conceptual clarification (a reasonable inference from precise definitions). The Lucas–Penrose argument is invalid as a proof (a reasonable inference from the point-by-point rebuttals). "They indirectly support openness" is a reasonable inference. "The openness of logic requires an independent argument" is this essay's methodological claim (given in Chapter 9). The completeness of ordinal logics/transfinite progressions is non-constructive (a proved mathematical fact).
+
+═══════════════════════════════════════════════════════════════════════
+CHAPTER 7　DISTINGUISHING THE CORE CONCEPTS
+═══════════════════════════════════════════════════════════════════════
+
+This chapter distinguishes twelve concepts and states their inferential relations. The twelve are organized into five families, each given a precise definition (with formal characterization where applicable); then follow derivable connections (with reasons) and non-derivable ruptures (with counterexamples); finally, the methodological significance of these distinctions for the core question.
+
+1. Concept Families and Precise Definitions
+
+Family A: Consequence and validity
+(1) Logical validity: an argument Γ ∴ φ is valid iff, in a given semantics (a class of models/cases), φ is true wherever all of Γ is true, written Γ ⊨ φ. Crucially: validity is always relative to a semantics. The Tarskian consequence is "truth-preservation in all models." Formally: ⊨ ⊆ P(L) × L; the classical Tarskian consequence satisfies reflexivity, monotonicity, and cut.
+(2) Deductive validity: a subclass of logical validity, specifically the truth-preserving, monotonic consequence. Classical deductive validity ⊂ logical validity (the latter may include non-classical consequence, e.g., paraconsistent or relevant).
+(6) Logical truth: a validity with zero premises, ⊨ φ (true in all models), e.g., excluded middle under classical semantics.
+Further distinctions: soundness (⊢ ⊆ ⊨) versus completeness (⊨ ⊆ ⊢); the soundness of an argument (valid + true premises); logical consequence (⊨, a metalinguistic relation) versus material implication (→, an object-language connective)—the latter is subject to "paradoxes" (a false antecedent implies anything; a true consequent is implied by anything), which is precisely the motivation of relevant logic (Chapter 4).
+
+Family B: Normativity
+(3) Rationality: a normative concept far broader than validity, covering coherence of belief, responsiveness to evidence, means–end fit, and epistemic virtue. The rational need not be deductively valid.
+(4) Reasonableness of inference: whether a particular inference is apt in a given context and information-state. Context-sensitive, defeasible.
+(5) Epistemic justification: whether a belief is warranted (evidence, reliable process, virtue). Justification ≠ validity.
+Further: logical consequence is a relation among propositions (static); inference is a transition of belief (dynamic); Harman's point—logic is not a rule of reasoning (Chapter 2).
+
+Family C: Completeness
+(7) Formal completeness (syntactic completeness, negation-completeness): usually said of a theory T—T decides every sentence: for each φ, T ⊢ φ or T ⊢ ¬φ.
+(8) Semantic completeness: all validities of a logic are provable—⊨ φ ⟹ ⊢ φ. Gödel 1929 established this for first-order logic.
+Further: axiomatizability (effective axiomatization)—the truth set is recursively enumerable. The three have different objects (a theory, a logic, a truth set) and must not be conflated.
+
+Family D: Computation and expression
+(9) Expressive power: how much structure/distinction a language can express. First-order > propositional; second-order (standard semantics) > first-order. First-order cannot express "finite" or "well-order" (by compactness / Löwenheim–Skolem); second-order can.
+(10) Decidability: an algorithm exists deciding validity for arbitrary formulas (the set of validities is recursive).
+(11) Computability: a function is computed by some algorithm (Turing machine).
+Further: recursively enumerable (r.e., semi-decidable) ≠ decidable. First-order validities are r.e. but undecidable; true arithmetic is not even r.e. (Chapter 6).
+
+Family E: Plurality
+(12) Logical pluralism: there exist several equally legitimate consequence relations (Beall & Restall). Pluralism ≠ relativism (constrained pluralism; see Chapters 9 and 10).
+
+2. Derivable Connections (with Reasons)
+
+Deductive validity ⊂ logical validity (a subclass by definition).
+Logical truth = zero-premise validity (by definition).
+Semantic completeness + soundness ⟹ ⊨ = ⊢ (two inclusions).
+Decidability ⟹ computability (a decision procedure is an algorithm, whose characteristic function is computable).
+Decidability ⟹ r.e. and co-r.e. (a recursive set is both semi-decidable and co-semi-decidable).
+Syntactic completeness + soundness + effective axiomatization ⟹ decidability (a genuine theorem: enumerate proofs for input φ; by syntactic completeness a proof of φ or of ¬φ must eventually appear; by soundness decide its truth—hence effectively decidable).
+
+3. Non-Derivable Ruptures (with Counterexamples)
+
+Validity ⇏ epistemic justification: a valid argument may have unjustified premises ("all cats fly; this is a cat; therefore it flies"—valid but unjustified).
+Epistemic justification ⇏ validity: induction is justified but not deductively valid.
+Rationality ⇏ deductive validity: induction and abduction are rational though not deductive (Chapter 5).
+Semantic completeness ⇏ decidability: first-order logic is semantically complete but undecidable (Church).
+Semantic completeness ⇏ syntactic completeness: first-order logic is semantically complete, but contingent sentences (e.g., an atomic p) are neither provable nor refutable, hence it is not syntactically complete.
+Expressive power ⇏ decidability: second-order logic (standard semantics) has greater expressive power but is not effectively axiomatizable and is undecidable; greater expressive power typically costs decidability.
+Computability ⇏ decidability: a computable function need not have an algorithm deciding its properties (the characteristic function of the halting problem is not computable).
+r.e. ⇏ decidable: first-order validities are r.e. but undecidable.
+Axiomatizable ⇏ decidable: likewise.
+Logical pluralism ⇏ relativism: pluralism can be constrained (the U layer + N2; Chapters 9, 10).
+
+4. Key Clarifications and Common Confusions
+
+Confusion one: conflating the two senses of "completeness" (syntactic/semantic) → the error "Gödel proved logic incomplete" (Chapter 6). First-order logic is semantically complete; theories containing arithmetic are syntactically incomplete. Different objects, no contradiction.
+Confusion two: "formalizable" = "decidable" → wrong. A formal system may be undecidable (first-order logic has formal rules but no decision algorithm).
+Confusion three: "rational" = "valid" → the root of the mis-answer to the fifth question. Rationality is a normative concept; validity is a semantic concept.
+Confusion four: "provable" = "true" → Gödel's first theorem precisely splits them (at the level of arithmetic); true arithmetic is non-axiomatizable.
+Confusion five: "logical consequence" = "rule of reasoning" → Harman's point (Chapter 2).
+Confusion six: object language/metalanguage → Tarski's definition of truth requires a metalanguage; "truth is not definable within L" does not mean "truth is not definable" (Chapter 6).
+
+5. The Significance of These Distinctions for the Core Question
+
+The core question—"does logic exhaust rational inference"—is entangled precisely because it conflates these concepts:
+Identifying "rationality" with "deductive validity" excludes induction and abduction, presupposing the answer.
+Identifying "undecidable" with "unformalizable" misuses Turing's theorem.
+Identifying "syntactically incomplete" with "logic incomplete" misuses Gödel.
+Identifying "exhaustiveness unprovable" with "not exhaustive" commits the modal fallacy (Chapter 10).
+This chapter's distinctions are the methodological foundation of the whole essay: each misuse in Chapter 6 corresponds to one conceptual confusion. Clarify the concepts and the misuses dissolve by themselves. The map of derivable connections and the counterexamples of rupture precisely answer the question: which concepts are logically connected, and which cannot be inferred from one another.
+
+6. Status of the Chapter
+
+The concept definitions are stipulative (some have standard mathematical definitions); the mathematical parts of the inferential relations (completeness, decidability, "syntactically complete + sound + axiomatizable ⟹ decidable") are proved; the philosophical parts (rationality broader than validity, justification ≠ validity) are reasonable inferences. Conceptual distinction is established methodological work.
+
+
+═══════════════════════════════════════════════════════════════════════
+CHAPTER 8　COMPETING THEORIES: EXHAUSTIVISM, PLURALISM, OPEN-ENDEDISM
+═══════════════════════════════════════════════════════════════════════
+
+This chapter fairly analyzes three positions, without weakening A or B in order to support C. Each position is first restated in its strongest form, then assessed.
+
+1. Position A: Logical Exhaustivism
+
+Strongest statement (no straw man): the main possible forms of rational inference are, in principle, already covered by the existing human family of logics—not only classical logic but also the non-classical logics (intuitionistic, paraconsistent, relevant, modal), probabilistic logic, non-monotonic logic, and the unifying frameworks of universal logic (Béziau) and substructural logics. Any seemingly "new" form of inference is either an instance of an existing framework or can be modeled by an existing metatheory.
+
+Supporting arguments:
+(1) The existing family is extremely general. Substructural, categorical, and universal logics provide modeling capacity for almost arbitrary constraints.
+(2) Any conceivable inferential structure seems expressible in some formal framework (a broadened extension of the Church–Turing thesis).
+(3) The success of mathematical foundations: a great deal of reasoning has been formalized (mathematics, computation, scientific theory).
+
+Internal tensions:
+(1) "Coverable in principle" differs from "already covered." If exhaustivism says only "coverable in principle," it degenerates into a capacity claim (S2 covering S5), not an accomplished fact (S1 covering S5).
+(2) "Can be modeled in a metatheory" does not entail "unique object-level norm." A classical metatheory can model any system, but this does not cancel the diversity of object-level constraints (as Chapter 3 noted).
+(3) The strongest exhaustivism must claim: genuinely new constraint structures cannot arise. This is an extremely strong modal claim and cannot be proved (Chapter 10).
+
+Assessment: A is right that the existing family is extremely general; it cannot prove that everything possible is exhausted. A's element of truth: the universal-constraint layer is indeed unified (Chapter 9).
+
+2. Position B: Logical Pluralism
+
+Strongest statement (Beall & Restall, Logical Pluralism, 2006): logical consequence is truth-preservation in all cases. But "case" admits different legitimate specifications (possible worlds, situations, constructions). Different specifications of case yield different consequence relations, each legitimate. Hence there are several correct logics, not just one.
+
+Supporting arguments:
+(1) Different domains require different consequences (constructive mathematics needs intuitionism; inconsistent information needs paraconsistency).
+(2) The diversity of "cases" is a natural feature of semantics, not an artificial convention.
+(3) Pluralism explains the actual diversity of logical practice.
+
+Internal tensions (noted fairly):
+(1) The normativity problem: if several logics are legitimate, what makes an inference wrong? Pluralism owes an account of the standard of error (otherwise it slides into "anything goes").
+(2) The meaning-variance problem (Hjortland 2013): do the connectives mean the same in different logics? If not, pluralism may be merely a verbal dispute.
+(3) The collapse problem: if pluralism is too permissive, it collapses into relativism.
+
+Assessment: B is right that domain constraints are diverse; it needs supplementing on "how to avoid relativism." B's element of truth: the domain-constraint layer is genuinely diverse (Chapter 9).
+
+3. Position C: Logical Open-Endedism
+
+Strongest statement: it cannot be proved that existing logical systems have exhausted all possible forms of rational inference; the space of constraint structures is constructively extensible, and logic is an open theoretical domain.
+
+Supporting arguments:
+(1) The internal openness of formal systems (illustrated by Gödel and Turing: every fixed system has something beyond it).
+(2) Constraint structures can be endlessly constructed (new logics keep being invented: linear, substructural, adaptive, argumentation-based).
+(3) The practical forms of rational inference (induction, abduction, analogy) continually exceed existing formalizations.
+
+Internal tensions:
+(1) "Exhaustiveness unprovable" ⇏ "not exhaustive" (the modal fallacy, Chapter 10). C must supply a positive argument independent of unprovability.
+(2) If openness is merely epistemic (we do not know whether it is exhausted), it is weaker; if ontological (there is always more), it needs argument.
+(3) C must avoid sliding into the relativism that "any new form is rational."
+
+Assessment: C's direction is right, but it requires (a) an independent positive argument, (b) a precise account of the nature of openness, and (c) criteria for evaluating new forms. This is precisely the work of Chapter 9.
+
+4. The Real Relation among the Three Positions
+
+This essay claims: A, B, and C are not mutually exclusive alternatives; each grasps a different layer.
+A grasps the unity of the universal-constraint layer (the family of logics is unified at the meta-level).
+B grasps the diversity of the domain-constraint layer (object-level logics vary by domain).
+C grasps the openness of the space of constraint structures (endlessly constructible).
+Chapter 9's two-layer framework integrates the three into one coherent picture, rather than simply choosing C and demeaning A and B.
+
+5. Engagement with the Contemporary Debate, Argument by Argument
+
+This section engages the central arguments of the contemporary debate, not merely restating positions.
+
+(1) Beall and Restall's Generalized Tarski Thesis (GTT):
+GTT: an argument is valid iff its conclusion is true in every case in which its premises are true. The pluralist argument: "case" in GTT can be made precise in different ways (possible worlds, situations, constructions), each precision yielding a legitimate consequence relation—hence plurality. The key: this is not "anything goes"—within each precision there remain strict standards of validity. Plurality means "many strict standards," not "no standard."
+
+(2) Hjortland's meaning-variance objection (2013):
+The objection: if the connectives mean different things in different logics, the dispute is not about "the same consequence relation" but a verbal dispute; pluralism may be merely the trivial fact that "different languages have different rules." Restall's reply: the meanings of the connectives can be fixed by their roles in practice, and different logics share enough meaning for genuine disagreement. This essay's assessment: the meaning-variance problem is real but not fatal—it demands that pluralism explain cross-logical comparability (this essay's N4). The U layer supplies the common cross-logical basis (universal norms) that makes comparison possible.
+
+(3) Williamson's monism and its argument:
+Williamson: classical logic is the uniquely correct logic; logic is the science of the most general features of reality; non-classical logics are either mistaken or fragments/notational variants of classical logic. The strength: a classical metatheory can model any non-classical system. This essay's reply (deepening Chapter 3): the generality of meta-level modeling does not entail the uniqueness of object-level norms. "Describing" a paraconsistent system within a classical metatheory does not make paraconsistent reasoning illegitimate in practice. Williamson's equation of "can be classically described" with "classically correct" is an unargued leap.
+
+(4) Priest's monism (unlike Williamson's):
+Note: there is more than one monism. Priest holds that LP (or a similar paraconsistent logic) is the uniquely correct logic, because true contradictions exist. The dispute is thus not "monism versus pluralism" but "if monism, which one?"—Williamson's classical monism versus Priest's paraconsistent monism. This essay's assessment: both monisms attempt to promote some D-layer logic to universality. The two-layer structure rejects that promotion: any concrete logic is U + some D, and no D is unique.
+
+(5) Field's dilemma for pluralism (2009):
+Field: pluralism faces a dilemma—if "validity" means the same in different logics, they may conflict (both cannot be true); if it means different things, the dispute is verbal. This essay's reply: the U/D layers dissolve the dilemma. Meaning is the same at the U layer (universal norms) and varies by domain at the D layer (domain norms). Different logics agree at the U layer and divide labor at the D layer—hence neither conflict nor mere words.
+
+(6) The normativity dispute (MacFarlane 2004; Steinberger):
+MacFarlane distinguishes three normative senses in which logic might relate to thought: providing rules, providing evaluation, providing directives. Harman's point: logic is not a rule of reasoning (believing P does not mean one ought to believe Q—perhaps one ought to abandon P). This essay's position: logic is a theory of consequence (the evaluative dimension), not a directive for belief revision; rational inference (how belief may legitimately change) is broader than logical consequence. This agrees with Chapter 5 and explains why logic does not exhaust inference.
+
+Status: the literature engagements are real and verifiable; this essay's replies are reasonable inferences.
+
+6. Status of the Chapter
+
+The literature statements of each position are real and verifiable; the analyses of internal tensions are reasonable inferences; "the three positions each grasp one layer" is this essay's theoretical hypothesis (defended in Chapter 9).
+
+═══════════════════════════════════════════════════════════════════════
+CHAPTER 9　THE ORIGINAL THEORY: THE CONSTRAINT–COMMITMENT DYNAMICS FRAMEWORK
+═══════════════════════════════════════════════════════════════════════
+
+This chapter constructs the essay's independent theory. Its tasks are: to define the basic concepts, to state necessary conditions, to distinguish universal from context-dependent norms, to build a relational model, to explain the conditions of formalization, to propose evaluative criteria, to avoid relativism, and to test for circularity. Each is accomplished in turn, and what the theory can and cannot prove is made explicit.
+
+1. Basic Definitions
+
+Definition 1 (commitment state): the commitment state C(S,t) of a cognitive subject S at time t is the set of propositions (or more general representations) that S accepts, rejects, or suspends, together with the commitment relations among them (whether accepting P commits one to accepting Q).
+
+Definition 2 (inference as commitment transition): an inference is a transition from a commitment state C to a commitment state C′. Inference is not a psychological event (that would be a description) but the object of normative evaluation: is the transition legitimate?
+
+Definition 3 (constraint structure): a constraint structure K is a set of conditions determining which commitment transitions are legitimate. K specifies: from which commitments one may pass to which commitments, under what conditions.
+
+Definition 4 (rational inference): a commitment transition is rational if and only if it respects the relevant constraint structure K.
+
+Definition 5 (logical system): a logical system is a formal model of some constraint structure K—K characterized by a formal language, a semantics, and proof rules.
+
+These five definitions liberate "rational inference" from both psychological and formal concepts, locating it as a normative concept: commitment transition under constraints. A logical system is the model, not the thing modeled.
+
+2. Necessary Conditions of Rational Inference (the Universal Constraints)
+
+This essay proposes the universal constraints U, but a crucial distinction must first be made: U is a practice-level constitutive norm, not a structural rule of some formal system. Identifying U directly with formal rules (e.g., identifying U3 with the cut rule) is an error—because one and the same practice-norm can be modeled by different formal rules. This distinction is essential.
+
+U1　Non-triviality (practice level): acceptance and rejection must differ; not every commitment entails every commitment. Formal modeling: the consequence relation is not the universal relation. Note: this is a substantive choice—trivialism would reject it; this essay adopts non-triviality as a constitutive condition of the practice of reasoning, while admitting that this is a contestable articulation, not a theorem.
+U2　Reflexivity (practice level): accepting P just is being committed to P. This is nearly analytic. Formal modeling: A ⊢ A. Note: some non-reflexive logics (e.g., those dealing with quantum indistinguishability) reject reflexivity at the formal level, but they model domains of "indiscernible objects," not the "practice of reasons"—at the level of the reason-practice, reflexivity still holds. This illustrates precisely the distinction between U (practice level) and its formal models (variable).
+U3　Composability (practice level): reasons must be chainable in practice—one may ask "why B," be told "because A," and ask again "why A." This is the social structure of the reason-practice. But its formal modeling is variable: classical logic models it with full cut (transitivity); substructural logics model it with restricted composition; non-transitive logics (e.g., Ripley's approach to the paradoxes) reject full cut while retaining local composition. Hence U3 does not entail full cut. Identifying U3 with full cut would conflict with cut-free logics; the correct understanding is: U3 is practice-level composability, of which full cut is only one formal model.
+U4　Accountability (practice level): commitment transitions must be able to answer "why"—they must be open to the demand for reasons and to rebuttal. This is the social dimension of the normative practice and cannot be fully formalized (it is a condition of the practice, not a formal rule).
+U5　Domain sensitivity (practice level): transitions must be sensitive to the structure of the domain. Their formal modeling varies with the domain (the D layer).
+
+The point: U is a thin practice-level norm, not a formal system. The formal modeling of each U varies. The "universality" of U is in the sense of the constitution of practice, not in the sense "every formal system satisfies some structural rule." This avoids the circular charge of turning U into "yet another logic," and dissolves the conflict between U3 and substructural/non-transitive logics. Status: U is the product of transcendental articulation (a reasonable inference); its uniqueness cannot be proved.
+
+3. The Distinction between Universal and Domain Constraints
+
+Domain constraints D are imposed by the structure of particular domains:
+D-classical: bivalence, truth-preservation (for domains under classical semantics).
+D-constructive: proof conditions, constructive warrant (for constructive mathematics).
+D-paraconsistent: tolerance of local inconsistency, non-explosion (for inconsistent information).
+D-relevant: content-connection (for relevant implication).
+D-probabilistic: credal coherence, conditioning (for reasoning under uncertainty).
+D-defeasible: normality, retraction under exception (for common sense).
+
+The key claim: the universal constraints U hold everywhere (any rational inference satisfies them); the domain constraints D vary by domain (different domains, different D). A concrete logic = a formal model of U + some D.
+
+This two-layer structure is the essay's central original contribution. It explains:
+why monism is right—the U layer is indeed unified, and classical logic can serve as the universal meta-modeling tool of the U layer;
+why pluralism is right—the D layer is indeed diverse, and different domains need different logics;
+why open-endedism is right—the space of combinations U + D is constructively inexhaustible.
+
+4. A Relational Model of Logical Systems
+
+The relations among logical systems are not "who is right and who is wrong" but "which layer and which domain is modeled":
+(1) Different formalizations of the same D (axiomatization of classical logic versus natural deduction): equivalent models.
+(2) Logics with different D (classical versus intuitionistic): constraint models of different domains, not simply comparable as right or wrong.
+(3) Meta-level and object level (a classical metatheory modeling a paraconsistent object logic): a modeling relation, not a competition.
+(4) Extension relations (adding modal operators, adding probability): enrichment of constraint structures.
+
+This model restates "the disputes of logic" as "modeling relations among constraint structures," dissolving the pseudo-problem of "the uniquely correct logic."
+
+5. Why Some Inference Is Formalizable While Other Inference Needs Different Frameworks
+
+The condition of formalizability: an inference can be formalized by a logic when its constraint structure can be expressed in that logic's language and semantics.
+Induction can be Bayesianized (credence constraints are expressible); defeasible reasoning can be non-monotonized (default rules are expressible).
+But the constraint structures of analogy and of explanatory choice (similarity mapping, unification, mechanism) are not yet adequately formalized—not in principle unformalizable, but unexpressed by existing languages. This distinguishes "not yet formalized" from "unformalizable." This essay does not claim the latter (that would require an impossible proof).
+
+6. Criteria for Evaluating New Forms of Inference (Non-Circular)
+
+The core difficulty: how to judge a new form rational without circularly appealing to existing logic? This essay's criteria:
+N1　Satisfy the universal constraints U (non-triviality, reflexivity, composability, accountability, sensitivity). This is not the use of some particular logic but the use of the practice's constitutive conditions.
+N2　Domain fit: the D characterized by the new form must correspond to a real domain structure (a D with no domain cannot be invented out of thin air).
+N3　Practical fruitfulness: the new form must yield testably better results in actual reasoning (more accurate predictions, more coherent theories, more effective action).
+N4　Translatability/comparability: the new form must be comparable at the meta-level with existing forms (not an ineffable mystery).
+
+These criteria presuppose no particular logic (N1 is a pre-logical condition of practice), hence they are non-circular. They are normative, practical, fallible—not deductive.
+
+7. Avoiding Relativism
+
+The threat of relativism: if logic is diverse and open, does "anything go"? This essay's reply:
+(1) The U layer is valid everywhere—not every transition is rational (violating U is unreasonable).
+(2) The D layer is answerable to domain structure—not every D is legitimate (a D with no domain-correspondence is illegitimate, N2).
+(3) The test of practical fruitfulness—not every new form is accepted (rejection without fruits, N3).
+Hence plurality is constrained plurality, and openness is normed openness. This is not relativism.
+
+8. The Circularity Test
+
+The charge: you use U to evaluate new logics; but is U itself a logic? If so, circular.
+Reply: U is not a particular logic (it does not decide excluded middle, monotonicity, etc.); it is the constitutive condition of anything's being a logic. Evaluating by U is not "one logic judging another logic" but "the conditions of logical practice judging models of logical practice." This is transcendental articulation, not deductive proof—hence not circular. But this essay admits the status is that of a transcendental argument, not a mathematical proof (its limits are discussed in Chapter 10).
+
+9. What the Theory Can and Cannot Prove
+
+It can prove (within the framework): the coherence of the two-layer structure; that the three positions each grasp one layer; the non-circularity of the evaluative criteria; that relativism can be avoided.
+It cannot prove: that U is the only possible set of universal constraints (alternative articulations may exist); the concrete boundaries of the space of constraints (the positive argument for openness is constructive, not exhaustive); that any particular new form is necessarily rational (it must pass N2 and N3).
+Status: the framework is a theoretical hypothesis (a reasonable inference); its internal coherence is arguable; its uniqueness cannot be proved. This is explicitly marked.
+
+10. The Formalization of Constraint Structures
+
+This section gives the formalization of constraint structures and honestly marks its limits.
+
+Definition (formal language and structured premises): fix a formal language L. The formal counterpart of a commitment state is a structured collection Γ of formulas of L. The "structure" is essential:
+Classical logic: Γ is a set (idempotent, commutative, monotone).
+Linear logic: Γ is a multiset (no contraction, no weakening).
+The Lambek calculus: Γ is a sequence (no exchange, no contraction, no weakening).
+Relevant logic: Γ is a multiset with relevance constraints.
+Let Struct_K(L) be the totality of structured premise collections allowed by logic K.
+
+Definition (the formal model of a constraint structure): a formal model of a constraint structure is a pair K = (Struct_K(L), ⊢_K), where ⊢_K ⊆ Struct_K(L) × L is a consequence relation satisfying certain structural and logical rules. The structural rules are the constraints:
+Reflexivity: A ⊢ A.
+Weakening (monotonicity): Γ ⊢ B entails Γ, A ⊢ B.
+Contraction: Γ, A, A ⊢ B entails Γ, A ⊢ B.
+Exchange: Γ, A, B, Δ ⊢ C entails Γ, B, A, Δ ⊢ C.
+Cut (transitivity): Γ ⊢ A and A, Δ ⊢ B entail Γ, Δ ⊢ B.
+
+Different logics = different subsets of structural rules + different logical rules (connective rules). This is precisely the unifying perspective of substructural logics (Restall 2000; Paoli): the differences among logics are, first, differences of structural rules. The essay's "constraint structure" thereby acquires a precise mathematical counterpart: the formal model of a deductive constraint structure is a consequence relation with structural rules.
+
+Definition (adequacy): a formal model K is adequate to a reasoning practice P when K's consequence relation characterizes the legitimate commitment transitions in P. K is a model of P, not P itself.
+
+The formal counterpart of U/D: U (the practice layer) is not directly a structural rule but the adequacy condition for K's being a model of reasoning practice; D (the domain layer) corresponds to K's concrete choices of structural and logical rules. A concrete logic = adequacy to U + the structural/logical rules of some D.
+
+A key clarification: cut as a structural rule (transitivity of consequence) and cut as a primitive rule of a proof system (eliminable) are two different things. The cut-elimination theorem says that cut as a primitive rule is eliminable; it does not mean the consequence relation lacks transitivity. Non-transitive logics (rejecting cut as a property of consequence) do exist, but what they reject is a D-layer modeling choice, not the U-layer practical composability. This precisely dissolves the tension over U3.
+
+The limits of the formalization (honestly marked):
+(1) The formalization above covers deductive constraint structures (consequence relations). Probabilistic, defeasible, and argumentation-theoretic constraint structures require more general frameworks (probability measures, default theories, argumentation frameworks); they are not all Tarskian consequence relations. The essay's "constraint structure" is a unifying concept whose formal models are diverse, not limited to consequence relations.
+(2) U4 (accountability) cannot be fully formalized—it is a condition of practice. Formalization captures only the formalizable part of U.
+(3) "Adequacy" itself is a practice concept and cannot be fully formalized (otherwise another meta-model would be needed—the regress).
+Status: the formalization is a reasonable inference (based on the existing mathematics of substructural logics), not a new theorem; its philosophical interpretation is this essay's position.
+
+11. The Operationalization of N2
+
+This section gives operational criteria for N2 (domain fit).
+
+A logic K fits a domain D if and only if:
+N2a　The domain is identifiable: D is an identifiable domain of inquiry/information (constructive mathematics, inconsistent databases, quantum systems, common sense, law) with independently characterizable structural features.
+N2b　Structural correspondence: K's constraints correspond to D's structural features. Examples: the non-distributivity of quantum propositional lattices corresponds to the non-distributive lattice of quantum logic; the proof conditions of constructive mathematics correspond to intuitionism; the local contradictions of inconsistent information correspond to paraconsistent non-explosion.
+N2c　Success-tracking: within D, reasoning licensed by K tends to succeed (correct predictions, coherent theories, effective action), while reasoning violating K tends to fail. This is empirically testable.
+N2d　Independent characterizability: D's structure can be characterized independently of K (otherwise "fit" is circular—defining D by K and then saying K fits D).
+
+The key: N2 is not the heavy metaphysical judgment "the domain is real," but "there is a domain whose structure constrains which inferences succeed." This is practical, fallible, testable. It turns "domain fit" from a mysterious ontological judgment into an operational success-tracking criterion.
+
+The philosophical ground of this criterion: domain structures resist arbitrary characterization. The domain constraints of logic are not arbitrary, because domains veto unsuitable inferences (just as the world vetoes grasping a stone as if it were water). N2c is the empirical form of this veto.
+
+Limits: N2c is itself fallible—successful reasoning need not be true (it may be luck), and failure need not be falsity. N2 provides fallible normative criteria, not a decision algorithm. Status: the operationalization is a reasonable inference.
+
+12. Applying the Criteria: The tonk Case
+
+Prior's (1960) connective tonk tests N1–N4. The rules of tonk: introduce A tonk B from A alone; eliminate A tonk B to B. Together: from any A infer any B (trivialization).
+
+The N1 test: tonk violates U1 (non-triviality)—it makes everything derivable from everything. Hence tonk is not rational. Belnap's (1962) response: a legitimate connective must be a conservative extension (it must not yield new theorems in the old language) and must determine a unique meaning; tonk is not a conservative extension. This agrees with N1.
+
+The case shows: N1 (the universal constraints) really can exclude bad forms of inference without presupposing any particular logic—tonk is illegitimate in any practice satisfying U1. The criteria have real exclusionary force; they are not empty. Further: tonk shows that "new forms" are not automatically rational, and openness is not "anything goes." N1–N4 are a real filter, answering the charge of relativism.
+
+13. An Honest Comparison with Shapiro's "Logic as Model"
+
+Honesty requires: this essay's framework is substantively close to the "logic-as-model" view of Shapiro's Varieties of Logic (2014). Shapiro holds: logic is a model of deductive reasoning in natural language, and different models are legitimate for different purposes. This agrees closely with "logic is a formal model of constraint structures."
+
+This essay's incremental contributions (honestly located, without inflated claims of originality):
+(1) The U/D layers: Shapiro's pluralism operates mainly at the model level; this essay explicitly distinguishes the practice-level universal norms U from the domain layer D, integrating monism (U unified) and pluralism (D diverse).
+(2) Commitment dynamics: this essay defines inference as commitment transition, connecting Brandom's normative pragmatics and giving the practical source of logic's normative force.
+(3) Practice-grounding and the regress: this essay explicitly handles the meta-logical regress's termination in practice (deepened in Chapter 10).
+(4) The criteria N1–N4: this essay gives non-circular criteria for new forms and operationalizes N2.
+(5) The meta-operation placement: this essay locates logic as a meta-operation over other cognitive operations.
+
+Hence this essay is not original ex nihilo; it is a synthesis and an advance on Shapiro, Restall, and Brandom. Honestly marking this inheritance is a demand of scholarly rigor. The essay's originality is synthetic and framework-level, not invention from nothing.
+
+14. Chapter Summary
+
+The constraint–commitment framework defines rational inference as constraint-respecting commitment transition, and logic as a formal model of constraint structures (whose deductive formal model is a consequence relation with structural rules); it integrates the three positions with the U/D layers, supplies non-circular evaluative criteria (N1–N4, with N2 operationalized), and avoids relativism. U is a practice-level norm rather than a formal rule, which dissolves the tension with substructural/non-transitive logics. This is the essay's independent scholarly position, its debts (Shapiro et al.) honestly marked.
+
+═══════════════════════════════════════════════════════════════════════
+CHAPTER 10　KEY DIFFICULTIES
+═══════════════════════════════════════════════════════════════════════
+
+This essay must confront seven difficulties seriously, without evading them by definition. Each is treated in turn, with an honest marking of which are solved, which only mitigated, and which remain open.
+
+1. Judging the Rationality of New Forms of Inference
+
+Difficulty: if rational inference can transcend existing logic, how is a new form to be judged rational?
+Treatment: by the criteria N1–N4 of Chapter 9. The key: N1 (the universal constraints) is not some particular logic but the practice's constitutive condition. Judging a new form is not "using an old logic to judge a new logic" but "using the conditions of practice to judge a model of practice."
+Limits: N2 (domain fit) and N3 (practical fruitfulness) are themselves fallible and contestable. This essay supplies no mechanical decision procedure—that is impossible. What is supplied is a normative framework, not an algorithm. Status: mitigated, not fully solved.
+
+2. Circularity
+
+Difficulty: if judging whether a new logic is rational still requires existing logic, is there circularity?
+Treatment: distinguish two things. Using some particular logic (say classical logic) as the sole judge is indeed circular. But using the universal constraints U (the conditions of anything's being a logic) is not circular, because U is not one of the competitors but the condition of there being competitors at all. This is the structure of transcendental articulation: articulating the conditions of the practice, not judging one faction by another from within the practice.
+Honest admission: transcendental articulation is not deductive proof. Its "necessity" is constitutive (without U there is no practice of reasoning), not the necessity of a logical theorem. A critic may say that U itself is a contestable articulation. This essay accepts the limit: that U is the only possible articulation cannot be proved (as marked in Chapter 9). Status: the circularity is dissolved, at the cost of admitting the non-provable status of transcendental argument.
+
+3. Universal Standards of Rationality and Context
+
+Difficulty: if different logics are rational in different contexts, is there no universal standard?
+Treatment: the two-layer structure is precisely the answer. A universal standard exists but is thin (U); contextual standards are thick but diverse (D). "No universal standard" misreads "the universal standard is thin" as "there is no universal standard." Thin is not none. Status: solved (within the framework).
+
+4. Logical Relativism
+
+Difficulty: if rationality wholly depends on context, how is relativism avoided?
+Treatment: rationality does not wholly depend on context—the U layer does not. And the D layer is answerable to domain structure (N2); it is not arbitrary convention. Relativism would require "any D is as good as any other," which this essay denies. Status: solved (within the framework).
+
+5. The Meta-Logical Regress
+
+Difficulty: if every new logic requires a meta-logical description, does the problem merely move upward?
+
+This essay claims the regress terminates in practice. The claim requires an argument, not mere assertion. Four steps follow.
+
+Step one: formal foundationalism cannot terminate the regress either.
+To demand a final formal system F grounding all logic runs into Gödel's second theorem: if F is consistent and strong enough, F cannot prove its own consistency. So F needs a stronger metasystem F′ for its vindication, F′ needs F″… infinite regress, or an arbitrary stopping point (accepting some axiom without proof). Conclusion: formal foundationalism terminates the regress no better than practice-grounding—it either regresses infinitely or stops arbitrarily.
+
+Step two: the structure of practice-grounding.
+The chain of formal systems M1, M2, M3… is a chain of models of something. To ask "what grounds this chain" presupposes the chain needs a formal foundation. But a chain of models is a chain of models of something. What is modeled is the practice of reasoning—the activity of giving and asking for reasons. The practice is not a formal system, hence needs no formal metasystem. The regress terminates in the modeled activity, not in another model. Analogy: the regress of maps terminates in the terrain, not in a final map; the regress of descriptions of language terminates in the use of language (Wittgenstein).
+
+Step three: the transcendental status.
+The practice is the condition of the possibility of justification. To ask "justify the practice of justifying" is a category mistake: justification applies to claims within the practice, not to the practice itself. This is the structure of a transcendental argument: articulating conditions, not justifying the conditions from within. It connects to the "hinge propositions" of Wittgenstein's On Certainty: some propositions are not justified but are the hinges on which the activity of justification turns. The practice of reasoning is logic's hinge.
+
+Step four: honest admission.
+This is a transcendental/pragmatic argument, not a deductive proof; it is contestable, and foundationalists may insist on a different picture. But the point is: practice-grounding is at least no worse than formal grounding (which also regresses), and it explains why we accept the axioms (they model the practice) and supplies the source of normative force. Choosing practice-grounding is not arbitrary; it avoids the regress and the arbitrary stopping point of formal grounding.
+
+Status: this defense remains a philosophical position (a reasonable inference), not a theorem. It supplies the symmetric difficulty of formal grounding as support. This essay does not claim to have refuted foundationalism, only that practice-grounding is a defended option at least as reasonable as its rival.
+
+6. Unprovable Exhaustiveness ≠ Not Exhausted (the Modal Fallacy)
+
+Difficulty: if exhaustiveness cannot be proved, does that mean logic is not exhaustive?
+Treatment: no. This is the fallacy this essay guards against strictly. "P cannot be proved" ⇏ "not-P." From "that existing logic is exhaustive cannot be proved" it does not follow that "existing logic is not exhaustive."
+This essay's openness claim does not depend on that fallacy. Its positive argument is constructive: constraint structures can be endlessly constructed (the continued invention of new logics is a constructive fact), and every fixed system has something beyond it (illustrated by Gödel and Turing). Openness is a positive constructive thesis, not the negation of a proof of exhaustiveness.
+Status: the fallacy is explicitly rejected; openness is supported by an independent argument (a reasonable inference, not a proof).
+
+7. General Standards without Presupposition
+
+Difficulty: can general evaluative standards be established without presupposing some particular logic?
+Treatment: yes, in the thin sense. U is pre-logical (the constitutive condition of any logic), and N1–N4 presuppose no particular logic. But "presupposing no norm whatsoever" is impossible—every evaluation presupposes norms. What this essay presupposes is the practice's constitutive norms, not some partisan logic. Status: solved in the sense of "thin universal norms"; impossible in the sense of "zero presupposition" (and that demand is itself unreasonable).
+
+8. Chapter Summary
+
+Of the seven difficulties: three and four are solved within the framework; one, two, five, and seven are mitigated or relocated, with their non-provable status honestly admitted; the fallacy in six is explicitly rejected. This essay does not claim to solve everything—that would be overclaiming. What it claims: within the two-layer constraint framework, these difficulties receive a coherent treatment whose limits are explicitly marked.
+
+
+═══════════════════════════════════════════════════════════════════════
+CHAPTER 11　CONCLUSION AND INDEPENDENT POSITION
+═══════════════════════════════════════════════════════════════════════
+
+1. Answers to the Ten Core Questions
+
+Question one (is logic a law or an instrument): neither—logic is a formal model of a normative practice. Its normative force derives from the practice's constitutive constraints, from neither Platonic laws nor arbitrary convention. (Reasonable inference)
+Question two (is classical logic universally necessary): yes in the sense of logical necessity (semantics); not uniquely so in the metaphysical and epistemic senses. (Proved part + reasonable inference)
+Question three (does divergence mean rationality has many forms): yes, at the domain-constraint layer; but the universal-constraint layer is unified. (Reasonable inference)
+Question four (must rational inference be formalizable): partially, but "formalizable" does not equal "covered by existing logics," and some cases remain open. (Reasonable inference)
+Question five (does formal logic exhaust actual reasoning): no—induction, abduction, defeasible reasoning, and analogy exceed classical deduction. (Reasonable inference)
+Question six (are there inferential structures that cannot be expressed): there are structures not yet adequately formalized (analogy, explanatory choice); "in principle inexpressible" cannot be proved, and this essay does not claim it. (Open)
+Question seven (do cognitive capacities limit the discovery of new logics): yes, S2 is limited by cognition and tools; but S3 exceeds S2. (Reasonable inference)
+Question eight (can exhaustiveness be proved): no. (Reasonable inference, based on constructive openness)
+Question nine (is there reason to regard logic as open): yes—but the reason is not "exhaustiveness cannot be proved" (that would be the fallacy); it is the constructive extensibility of the space of constraints. (Reasonable inference)
+Question ten (can a more general framework be built): yes—the constraint–commitment framework. (Theoretical hypothesis)
+
+2. Epistemic Grading
+
+Proved conclusions (mathematical/logical theorems):
+The soundness and semantic completeness of first-order logic (Gödel 1929).
+The incompleteness of any consistent effective system containing arithmetic (Gödel 1931).
+The undefinability, within a sufficiently strong language, of its own truth (Tarski).
+The undecidability of the halting problem and of first-order validity (Turing, Church).
+The formal properties of the non-classical logics (soundness, completeness, decidability, by system).
+
+Reasonable inferences from existing knowledge:
+Logic is a formal model of a normative practice (the position of Chapter 2).
+Classical logic is not the only rational constraint structure (Chapters 3, 4).
+S4 exceeds classical deduction (Chapter 5).
+The three theorems do not prove that "inference cannot be formalized" (the clarification of Chapter 6).
+The two-layer constraint structure integrates the three positions (Chapters 8, 9).
+The constructive openness of logic (Chapters 9, 10).
+
+Hypotheses yet to be proved:
+That U is the only possible set of universal constraints (unprovable; not claimed).
+The complete formalization of the constraint–commitment framework (the deductive type is formalized as consequence relations with structural rules; a unified formalization of the probabilistic/defeasible/argumentation-theoretic types awaits development).
+The rationality of any particular new form of inference (to be tested by N2 and N3).
+That "practice-grounding" is superior to "formal grounding" (a philosophical position, not a theorem; Chapter 10 supplied the symmetric difficulty as support, but foundationalism is not refuted).
+
+3. The Nature of Openness: Epistemological or Ontological?
+
+This essay claims: the openness of logic is primarily constructive and practical—neither mere epistemic ignorance nor Platonic ontological abundance.
+Not merely epistemological: it is not that "there is a fixed totality we do not know," but that constraint structures can be endlessly constructed—openness is a feature of constructive activity, not of ignorance.
+Not Platonic ontology: there is no "Platonic realm of logic containing all possible logics"; constraint structures are constructed, tested, and revised within the practice of reasoning.
+Analogy: the openness of mathematics. Mathematics is neither a fixed Platonic totality awaiting discovery nor arbitrary; it is constrained construction. So with logic.
+Status: this is the essay's philosophical position (a reasonable inference), not a proved theorem.
+
+4. Can Rational Inference Exceed Human Cognitive Capacity?
+
+S3 (possible constraint structures in principle) exceeds S2 (what human beings can construct). Some constraint structures may be too complex for human beings to grasp or use. But "rational inference" is a normative concept tied to the practice of reasoning: if no possible community of reasoners could sustain a form as a practice of giving reasons, its status as "rational inference" would be dubious. The boundary is thus not fixed, but neither is it unbounded—it is the boundary of the practices a community of reasoners can sustain. Cognitive structure limits operations, but operations can be constructively extended.
+
+5. The Final Independent Position
+
+To the fundamental question—"do human logical systems exhaust the possibility of rational inference"—this essay's answer is: exhaustiveness has not been proved, and the space of constraint structures is constructively open; but this openness is not the dogma that "existing logic is necessarily incomplete"—it is a normed, constructively argued openness.
+
+The position contains three claims that must not be confused:
+(1) A descriptive claim: actually rational inference (S4) exceeds classical deduction (S1)—induction, abduction, defeasible reasoning, and analogy each have their own normative structures (Chapter 5).
+(2) An epistemological claim: that existing logic exhausts rational inference cannot be proved; but "exhaustiveness unprovable" does not entail "not exhausted" (Chapter 10 rejects the modal fallacy).
+(3) A constructive claim: the space of constraint structures can be endlessly constructed, and logic is an open theoretical domain—this is a positive argument, not the denial of a proof (Chapters 6, 9).
+
+Logic is a formal model of a normative practice, its constraints divided into universal (U) and domain (D) layers. Monism grasps the unity of the universal layer, pluralism the diversity of the domain layer, open-endedism the openness of the space—each grasps one layer, and the two-layer framework integrates them rather than merely taking sides. The openness of logic is constructive and practical, neither mere epistemic ignorance nor Platonic abundance. New forms are evaluated by non-circular criteria (U + domain fit + practical fruitfulness + comparability), so openness does not slide into relativism.
+
+This essay does not claim to prove that human logic is necessarily incomplete—that would be the overclaiming it has guarded against throughout. What it claims: through rigorous inquiry, "exhaustiveness" is both unprovable and, on independent constructive grounds, reasonably regarded as open; and a general theory of rational inference (the constraint–commitment framework) is possible, one that accommodates plurality and openness while avoiding relativism. This is a philosophical conclusion supported by adequate argument, not a dogma.
+
+6. Logic as a Meta-Operation and the Deeper Container
+
+A central insight of the philosophy of cognition: what look like properties of the world—cutting, tracking, state-making—are operations of cognitive systems. Logic is the meta-operation over these operations: it determines how operations may legitimately pass into one another. Hence the problem of self-application arises: is logic itself also an operation?
+
+This essay's answer: logic's formal systems are operations (constructed models), but logic's normative force is not an arbitrary operation—it derives from the constitutive constraints of the practice of reasoning. This avoids relativism: operations are not arbitrary; they are constrained by the constitutive conditions of practice.
+
+Applying the method to itself: this essay interrogated "logic" and stopped at "constraint structure." Stepping back once more, at the bottom of the container there remains one stone: the community of reasoners that performs the constraint-evaluations themselves. Why is there a community of "giving and asking for reasons"? That community is not given but sustained—by language, institutions, and mutual accountability. The truly deeper question is not "does logic exhaust inference" but "why is there a norm-governed community of reasoners at all." This is the starting point of further research. This essay does not claim to have reached the end—recursion has no end; every end is a decision.
+
+═══════════════════════════════════════════════════════════════════════
+REFERENCES (REAL AND VERIFIABLE, ARRANGED BY THEME)
+═══════════════════════════════════════════════════════════════════════
+
+Note: the following are all real, verifiable works, cited as "Author—Title—Year." Unverifiable page numbers are not given; no direct quotations are fabricated.
+
+Classical and Foundational Works
+
+Aristotle, Prior Analytics.
+Frege, G., Begriffsschrift (1879); Die Grundlagen der Arithmetik (1884); "Der Gedanke" (1918).
+Kant, I., Kritik der reinen Vernunft (1781/1787).
+Wittgenstein, L., Tractatus Logico-Philosophicus (1921); Philosophische Untersuchungen (1953); On Certainty / Über Gewissheit (1969).
+
+Mathematical Logic and Metalogic
+
+Gödel, K., "Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme I" (1931); the completeness theorem in his 1929 dissertation.
+Tarski, A., "Der Wahrheitsbegriff in den formalisierten Sprachen" (1933/1935); "On the Concept of Logical Consequence" (1936).
+Turing, A. M., "On Computable Numbers, with an Application to the Entscheidungsproblem" (1936); "Systems of Logic Based on Ordinals" (1939).
+Church, A., "An Unsolvable Problem of Elementary Number Theory" (1936).
+Gentzen, G., "Untersuchungen über das logische Schließen" (1935).
+Prawitz, D., Natural Deduction (1965).
+Boolos, G., The Logic of Provability (1993).
+Simpson, S., Subsystems of Second Order Arithmetic (1999).
+Etchemendy, J., The Concept of Logical Consequence (1990).
+Rosser, J. B., "Extensions of Some Theorems of Gödel and Church" (1936).
+Henkin, L., "The Completeness of the First-Order Functional Calculus" (1949).
+Feferman, S., "Transfinite Recursive Progressions of Axiomatic Theories" (1962).
+Tarski, A., Mostowski, A., & Robinson, R., Undecidable Theories (1953).
+Gödel, K., "Some Basic Theorems on the Foundations of Mathematics and Their Implications" (Gibbs Lecture, 1951; in Collected Works, vol. III, 1995).
+Lucas, J. R., "Minds, Machines and Gödel" (1961).
+Penrose, R., The Emperor's New Mind (1989); Shadows of the Mind (1994).
+Benacerraf, P., "God, the Devil, and Gödel" (1967); "Mathematical Truth" (1973).
+Boolos, G., Logic, Logic, and Logic (1998), including the papers on Gödel's theorem and the mind.
+
+Non-Classical Logics
+
+Heyting, A., Intuitionism: An Introduction (1956).
+Dummett, M., Elements of Intuitionism (1977); The Logical Basis of Metaphysics (1991).
+Priest, G., "The Logic of Paradox" (1979); In Contradiction (1987); An Introduction to Non-Classical Logic (2001/2008); Beyond the Limits of Thought (1995).
+Anderson, A. R., & Belnap, N., Entailment: The Logic of Relevance and Necessity (1975).
+Restall, G., An Introduction to Substructural Logics (2000).
+Paoli, F., Substructural Logics: A Primer (2002).
+Ripley, D., and Weir, A., works on non-transitive consequence.
+Steinberger, F., "Three Ways in Which Logic Might Be Normative."
+Girard, J.-Y., "Linear Logic" (1987).
+Łukasiewicz, J., "On Determinism" (1946) and the many-valued works.
+Zadeh, L., "Fuzzy Sets" (1965); Hájek, P., Metamathematics of Fuzzy Logic (1998).
+Kripke, S., "Semantical Considerations on Modal Logic" (1963); Naming and Necessity (1980).
+von Wright, G. H., An Essay in Modal Logic (1951).
+Hintikka, J., Knowledge and Belief (1962).
+Birkhoff, G., & von Neumann, J., "The Logic of Quantum Mechanics" (1936).
+Martin-Löf, P., Intuitionistic Type Theory (1984).
+Humberstone, L., The Connectives (2011).
+Adams, E., A Primer of Probability Logic (1998).
+Kraus, S., Lehmann, D., & Magidor, M., "Nonmonotonic Reasoning, Preferential Models and Cumulative Logics" (1990).
+Statman, R., "Intuitionistic Propositional Logic is Polynomial-Space Complete" (1979).
+Urquhart, A., the series of works on the undecidability of relevant logics (1980s).
+Chang, C. C., "Algebraic Analysis of Many Valued Logics" (1958).
+Solovay, R., "Provability Interpretations of Modal Logic" (1976).
+
+Philosophy of Logic and Pluralism
+
+Beall, J. C., & Restall, G., Logical Pluralism (2006); "Logical Pluralism" (Australasian Journal of Philosophy, 2000).
+Priest, G., "The Structure of the Logical Pluralism Debate."
+Williamson, T., The Philosophy of Philosophy (2007).
+Shapiro, S., Foundations without Foundationalism (1991); Varieties of Logic (2014).
+Field, H., Saving Truth from Paradox (2008); "Pluralism in Logic" (2009).
+Hjortland, O. T., "Logical Pluralism, Meaning-Variance, and Verbal Disputes" (2013).
+Haack, S., Philosophy of Logics (1978); Deviant Logic (1974).
+Prior, A. N., "The Runabout Inference-Ticket" (1960); Belnap, N., "Tonk, Plonk and Plink" (1962).
+MacFarlane, J., "In What Sense (If Any) Is Logic Normative for Thought?" (2004).
+Benacerraf, P., "Mathematical Truth" (1973).
+Harman, G., Change in View (1986); "The Inference to the Best Explanation" (1965).
+Quine, W. V. O., "Two Dogmas of Empiricism" (1951); Philosophy of Logic (1970); "Carnap and Logical Truth" (1960).
+Carnap, R., The Logical Syntax of Language (1934/1937).
+Putnam, H., "The Logic of Quantum Mechanics" (1968).
+
+Induction, Abduction, Defeasible and Argumentation Theory
+
+Hume, D., A Treatise of Human Nature (1739); An Enquiry Concerning Human Understanding (1748).
+Goodman, N., Fact, Fiction, and Forecast (1955).
+Peirce, C. S., the writings on abduction in the Collected Papers.
+Lipton, P., Inference to the Best Explanation (1991/2004).
+Mill, J. S., A System of Logic (1843).
+Kelly, K., The Logic of Reliable Inquiry (1996).
+Glymour, C., Theory and Evidence (1980).
+van Fraassen, B., The Scientific Image (1980).
+Okasha, S., "What is the Inference to the Best Explanation?" (2000).
+Douven, I., "Abduction" (Stanford Encyclopedia of Philosophy) and related papers.
+Schupbach, J., & Sprenger, J., "The Logic of Explanatory Power" (2011).
+Hesse, M., Models and Analogies in Science (1963).
+Gentner, D., "Structure-Mapping: A Theoretical Framework for Analogy" (1983).
+Norton, J., "The Material Theory of Induction" (2003).
+Giere, R., Explaining Science (1988).
+Cartwright, N., How the Laws of Physics Lie (1983).
+Morgan, M., & Morrison, M., Models as Mediators (1999).
+Falkenhainer, B., Forbus, K., & Gentner, D., "The Structure-Mapping Engine" (1989).
+Prakken, H., & Sartor, G., "Logical Models of Legal Argumentation" (1997).
+van Eemeren, F., & Grootendorst, R., A Systematic Theory of Argumentation (2004).
+Pollock, J., "Defeasible Reasoning" (1987).
+Reichenbach, H., The Theory of Probability (1935/1949).
+Strawson, P. F., Introduction to Logical Theory (1952), on induction.
+Reiter, R., "A Logic for Default Reasoning" (1980).
+Dung, P. M., "On the Acceptability of Arguments" (1995).
+Toulmin, S., The Uses of Argument (1958).
+Ramsey, F. P., "Truth and Probability" (1926).
+de Finetti, B., Theory of Probability (1974).
+Jaynes, E. T., Probability Theory: The Logic of Science (2003).
+Joyce, J., "A Nonpragmatic Vindication of Probabilism" (1998).
+Pettigrew, R., Accuracy and the Laws of Credence (2016).
+
+Normative Practice and Epistemology
+
+Sellars, W., "Empiricism and the Philosophy of Mind" (1956).
+Brandom, R., Making It Explicit (1994); Articulating Reasons (2000).
+McDowell, J., Mind and World (1994).
+Simon, H., the works on bounded rationality; Cherniak, C., Minimal Rationality (1986).
+Kahneman, D., & Tversky, A., the works on judgment under uncertainty; Gigerenzer, G., the works on ecological rationality.
+Mercier, H., & Sperber, D., The Enigma of Reason (2017).
+Popper, K., The Logic of Scientific Discovery (1934/1959).
+Lakatos, I., Proofs and Refutations (1976).
+Kuhn, T., The Structure of Scientific Revolutions (1962).
