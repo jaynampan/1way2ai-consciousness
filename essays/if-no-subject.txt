@@ -1,0 +1,833 @@
+The Possibility of a Subjectless World
+—Constructing an Immanent Information-Processing Ontology of Cognition: A Reinterpretation of Knowledge, Consciousness, Observation, and Objectivity
+
+Abstract
+
+This paper undertakes a fundamental philosophical thought experiment: it provisionally suspends the basic assumption that "the world must have an independent observer," and attempts to reinterpret knowledge, consciousness, observation, and objectivity beginning from information-processing processes internal to the world. It does not deny consciousness, first-person experience, or the phenomena of subjectivity; rather, it asks whether they can be explained from a world-structure that does not presuppose an independent observer.
+
+The paper proposes an "immanent cognitive ontology": cognition is a self-maintaining information-processing process internal to the world; the subject is not the presupposed foundation of cognition but a self-model formed within the cognitive system—an organizational feature rather than an independent entity. The paper constructs a nine-level architecture (physical information states → structural differences → information acquisition and discrimination → integration and feedback → internal models → self-model and environment-model → cognitive function and knowledge → cross-system coordination and objectivity → phenomenal consciousness), and examines the derivational relations level by level. The core methodological discipline is to mark explicitly which transitions are derivable and which remain open.
+
+The main results: knowledge can be understood as a stable, valid information structure constrained by the world, whose correctness is borne by system–world coupling rather than by an independent subject; objectivity can be understood as a structural invariant across cognitive systems, grounded in the world's causal constraints, with intersubjective agreement serving only as its fallible indicator rather than its ground; observation is information acquisition and state discrimination internal to the world, ordered in six levels, and need not be accompanied by consciousness; subjectivity is an organizational feature of the self-model and admits of degrees.
+
+The paper's honest limit: the explanation of information processing, self-models, and cognitive function does not entail an explanation of phenomenal consciousness. The transition from cognitive function to phenomenal consciousness cannot be derived from the lower levels—the hard problem of consciousness remains open. The paper does not claim to have solved it by changing ontological terminology. It strictly distinguishes local cognitive systems, information-processing networks, and the universe as a whole, and does not claim that the universe has a unified consciousness.
+
+Keywords: subjectless world; immanent cognitive ontology; information structure; self-model; phenomenal consciousness; hard problem of consciousness; structural invariant; objectivity; structural coupling; distributed cognition
+
+Prefatory Part: Research Positioning, Core Hypotheses, and Method
+
+1. Research Positioning and an Honest Statement
+
+This paper is a philosophical study with the aim of original theoretical construction, situated at the intersection of epistemology, philosophy of mind, philosophy of consciousness, metaphysics, philosophy of information, cognitive science, complexity theory, and philosophy of artificial intelligence. It is not a survey but a thought experiment and theoretical construction.
+
+It is necessary to state honestly the nature and limits of this paper:
+(1) The paper proposes an ontological framework (immanent cognitive ontology); it is a theoretical hypothesis, not a proven conclusion.
+(2) The paper strictly distinguishes five kinds of claims: existing philosophical theories, existing scientific findings, the paper's interpretation of existing theories, hypotheses independently advanced by the paper, and speculations not yet tested. The status of every key claim is marked.
+(3) The paper does not claim to solve the hard problem of consciousness. The explanation of phenomenal consciousness is an explicitly marked open question.
+(4) The paper has substantial inheritance relations with enactivism, autopoiesis theory, Metzinger's self-model theory, Dennett's multiple drafts model, and structural realism; its increment lies in a systematic level architecture, the explicit marking of derivational relations, and a non-subjective theory of objectivity. The paper does not exaggerate its originality.
+
+2. Core Hypotheses: What Is Suspended and What Is Retained
+
+Suspended (not treated as premises, but not directly judged false):
+cognition must be carried out by an independent subject; observer and object are two fundamentally different kinds of being; cognition is necessarily the self's representation of an external world; knowledge must have an independent subject as its owner; objectivity must be founded on an absolute separation of subject and object; consciousness must be centered on an independent, enduring self; observation must be a subject viewing an object from outside.
+
+Retained (cannot be abandoned, or the thought experiment loses its object):
+the reality of cognitive processes (information processing occurs); the functional distinction between system and environment (not an ontological dichotomy but an organizational boundary); the reality of experiential phenomena (first-person experience is not denied but re-questioned); the constraining character of the world (cognition is constrained by the world's structure, otherwise error would be impossible).
+
+Key clarification: suspending the independent observer ≠ denying consciousness. The task of this paper is not to eliminate consciousness but to ask: can consciousness, knowledge, observation, and objectivity be explained within a framework that does not presuppose an independent observer? If some links cannot, this is marked explicitly.
+
+3. Research Method
+
+(1) Conceptual reconstruction: not stopping at renaming (subject → system), but changing the dependency structure among concepts (the subject moves from foundation to derivative).
+(2) Level-derivation test: examining, for the nine-level architecture, whether each transition is derivable, and explicitly marking non-derivable ones as open.
+(3) Immanent critique and stress testing: actively proposing the strongest objections (especially the charge of a "hidden subject"), responding seriously, and acknowledging what cannot be resolved.
+(4) Interdisciplinary anchoring: using real results from cognitive science, complex systems, and quantum measurement as anchors, without treating scientific results directly as ontological proofs.
+(5) Epistemic grading: marking the status of every claim.
+
+4. Map of Core Arguments
+
+P1 The independent observer is not a logically necessary condition of cognition (Chapters 2–3: the presuppositions of subject-centered epistemology can be suspended without contradiction).
+P2 Cognition can be understood as self-maintaining information processing internal to the world (Chapter 4: the basic conceptual system).
+P3 The subject is the cognitive system's self-model, an organizational feature rather than an independent entity (Chapters 4 and 6).
+P4 Knowledge is a stable, valid information structure constrained by the world; correctness is borne by coupling (Chapter 5).
+P5 Objectivity is a cross-system structural invariant, grounded in the world's causal constraints (Chapter 8).
+P6 Observation is information acquisition and state discrimination internal to the world, layered, and need not be accompanied by consciousness (Chapter 7).
+C1 Knowledge, observation, and objectivity can be explained within a framework without an independent observer (Chapters 5, 7, and 8).
+C2 Phenomenal consciousness cannot be derived from cognitive function; the hard problem remains open (Chapters 6 and 10).
+C3 Local cognition ≠ a unified cosmic consciousness; the world's "self-knowledge" is only a local system's modeling of its embedding (Chapter 11).
+Open markers: cognition → phenomenal consciousness; self-model → phenomenal subjectivity; information → sufficient conditions for semantic interpretation.
+
+Chapter 1: Introduction
+
+1. Research Background
+
+The mainstream tradition of Western epistemology is subject-centered: Descartes's cogito establishes the indubitable thinking subject; Kant's transcendental apperception requires that the "I think" accompany all representations; Husserl's transcendental subjectivity attributes the constitution of the world to the subject. This tradition is powerful, but it treats an unproven presupposition as a foundation: cognition must have an observer independent of the world.
+
+Contemporary cognitive science, complexity theory, and artificial intelligence put pressure on this presupposition: cognition can occur in distributed systems without a central observer (neural networks, immune systems, ant colonies); the self can be modeled as a representation internal to the system (Metzinger); objectivity can emerge from environmental information redundancy without a transcendent observer (Zurek's quantum Darwinism). These results do not directly prove a subjectless ontology, but they make "whether an independent observer is necessary" a question that can be asked.
+
+2. Research Question
+
+Fundamental question: If there is no independent observing subject in the world, are knowledge, consciousness, observation, and objectivity still possible?
+
+Concretized into ten questions (running through the text): Who knows? Must knowledge have a subject as its owner? What is knowledge? How does observation succeed? How do we distinguish observer from observed? How is it possible without independent self-consciousness? How is subjective experience explained? How does objectivity hold? How are common standards of knowledge established? Can the world recognize itself through internal structure?
+
+3. Research Significance
+
+Theoretical significance: to test whether the presupposition of subject-centered epistemology is necessary; to explore a non-subject-centered cognitive ontology; to provide an honest positioning for the hard problem of consciousness (without pretending to solve it). Interdisciplinary significance: to connect cognitive science, information theory, complex systems, quantum measurement, and philosophy.
+
+4. Core Hypothesis
+
+There is no observer in the world independent of the world; all cognitive activity is information processing internal to the world. But information processing does not automatically equal consciousness; cognitive function and phenomenal consciousness must be studied separately.
+
+5. Current State of Research (Selective, Not a Survey)
+
+Subject philosophy: Descartes, Kant, Husserl, Heidegger, Merleau-Ponty. Naturalistic philosophy of mind: Dennett, Chalmers, Searle, Metzinger, Block. Cognitive science: enactivism (Varela/Thompson), predictive processing (Friston/Clark), distributed cognition (Hutchins), global neuronal workspace (Baars/Dehaene), integrated information theory (Tononi), autopoiesis (Maturana/Varela), ecological psychology (Gibson). Philosophy of information: Floridi, Dretske. Philosophy of science: structural realism (Worrall/Ladyman/Ross). The paper constructs at the intersection of these resources but does not merge them into a single position.
+
+6. Research Method and Scope
+
+Method as in the prefatory part. Scope: the paper focuses on conceptual reconstruction and theoretical construction; it does not provide a scientific theory of consciousness or adjudicate specific scientific disputes; it remains open on the hard problem of consciousness.
+
+7. Status of This Chapter
+
+The research background and questions are established; the core hypothesis is the thought-experimental setting of this paper (stipulative); the research significance is a reasonable inference.
+
+Chapter 2: The Philosophical Foundations of Subject-Centered Epistemology
+
+1. The Distinction Between Subject and Object
+
+The core picture of subject-centered epistemology: a cognitive subject (the knower) faces a cognitive object (the world to be known); cognition is the subject's representation of the object. This picture presupposes a subject–object dichotomy. Its strength: it explains the intentionality of cognition (cognition is always about something), the possibility of error (representation may fail to match the object), and the ideal of objectivity (escape from subjective bias).
+
+2. The Concept of the Knowing Subject: From Descartes to Kant to Husserl
+
+Descartes (Meditations on First Philosophy, 1641): after universal doubt, "I think, therefore I am" establishes the thinking subject as an indubitable Archimedean point. The subject is a thinking substance (res cogitans), separated from extended substance (res extensa). The foundation of knowledge is an independently existing I.
+
+Kant (Critique of Pure Reason, 1781/1787): transcendental apperception—"the 'I think' must be able to accompany all my representations." The subject is not an empirical entity but a formal condition of cognition: the manifold must be synthesized and unified in a self-consciousness. Objects conform to the forms of cognition (the Copernican revolution). The subject is the transcendental condition of cognition.
+
+Husserl (Ideas I, 1913; Cartesian Meditations, 1931): intentionality—consciousness is always consciousness of something; transcendental subjectivity constitutes the world as meaning. The phenomenological reduction suspends the natural attitude and returns to the transcendental ego.
+
+Heidegger (Being and Time, 1927) and Merleau-Ponty (Phenomenology of Perception, 1945) revise Dasein: Dasein is being-in-the-world (In-der-Welt-sein), not first isolated and then knowing; Merleau-Ponty's bodily subjectivity—the body is not an object but the medium of cognition. Both loosen the subject–object dichotomy, but still retain a "who" that knows (Dasein, the bodily subject).
+
+3. The Status of the Observer and the Subject-Ownership of Knowledge
+
+Traditionally the observer is in a position of viewing from outside; knowledge is possessed by a subject (S knows that p). The standard analysis of knowledge (propositional knowledge): S knows that p if and only if p is true, S believes that p, and S's belief is justified. The subject S is the owner of knowledge. Objectivity is understood as escaping the biases of a particular subject and attaining a description independent of the subject—but this presupposes a subject capable of attaining a "view from nowhere."
+
+4. The Strengths and Difficulties of Subject-Centered Epistemology
+
+Strengths: it explains intentionality, error, normativity, and first-person authority.
+Difficulties:
+(1) The presupposition of an independent subject is unproven—why must cognition have an observer outside the world?
+(2) The epistemological channel problem of the subject–object dichotomy: how does the subject know a world independent of it? (the problem of representationalism)
+(3) The tension of a "view from nowhere": objectivity requires escaping the subject, but cognition must be carried out by a subject.
+(4) The risk of the homunculus: if there is still an "I" inside the subject that views the representation, infinite regress follows.
+The paper does not judge these traditions to be wrong, but asks: can their explanatory power be retained without presupposing an independent subject?
+
+5. Status of This Chapter
+
+The formulations of the theories are accurate and verifiable; the difficulties of the subject–object dichotomy are established philosophical problems; "the independent subject is unproven" is a reasonable inference.
+
+Chapter 3: Basic Hypotheses of a Subjectless World
+
+1. Conceptual Analysis of the "Independent Observer"
+
+The "independent observer" contains three separable elements:
+(1) Ontological independence: the observer is a being outside the world (dualism).
+(2) Functional independence: the observer is the unified owner of cognition (a "who").
+(3) Perspectival transcendence: the observer can attain a viewless objective position.
+What this paper suspends are (1) and (3), and it reconstructs (2): the unity of cognition can be a functional-organizational feature rather than an entity-subject. Key: suspending ontological independence does not equal denying the unity of cognition; unity can be organizational.
+
+2. The Relation Between Subject and World: From Dichotomy to Immanence
+
+Traditional: subject ⊥ world (external relation).
+This paper: cognitive system ⊂ world (immanent relation). The cognitive system is a self-maintaining process internal to the world; it is coupled with the environment but not outside the world. The system/environment distinction is an organizational boundary (the autopoietic membrane), not an ontological dichotomy; the boundary is not given but enacted as the system maintains itself.
+
+3. Cognitive Processes Internal to the World
+
+Cognition is information processing internal to the world: perception (information acquisition), discrimination (state discrimination), integration (formation of an overall structure), feedback (error correction), modeling (internal representation), behavioral regulation. These processes do not need an external observer to "execute" them—they are the dynamics of the system. A thermostat regulates temperature; there is no "who" regulating; regulation is the process itself.
+
+4. The Possibility of Non-Subjective Cognition
+
+Possibility argument (weak): cognitive functions (discrimination, integration, modeling, regulation) can be realized in systems without an independent subject (thermostats, neural networks, immune systems). Therefore an independent subject is not a logically necessary condition of cognitive function.
+Limit (must be marked immediately): this only proves that cognitive function does not need an independent subject; it does not prove that phenomenal consciousness does not. The distinction between function and phenomenon is the discipline of this paper (Chapter 6).
+
+5. Basic Theoretical Premises
+
+(1) The world is a totality of processes/relations; cognitive systems are self-maintaining subprocesses within it.
+(2) Information is structural difference and does not presuppose a receiving subject (Chapter 4).
+(3) Cognition is the functional organization of information processing.
+(4) The subject is a self-model, a derived organizational feature.
+(5) Phenomenal consciousness is an independent explanatory problem and is not automatically derived from (1)–(4).
+(6) The world constrains cognition (error is possible), so objectivity has a ground.
+
+6. Status of This Chapter
+
+The conceptual analysis is stipulative; "an independent subject is not a necessary condition of cognitive function" is a reasonable inference (based on cognitive-science examples); the basic premises are the theoretical hypotheses of this paper.
+
+Chapter 4: Basic Concepts of the Immanent Cognitive Ontology
+
+This chapter reconstructs seven basic concepts. Discipline: do not stop at renaming, but change the dependency structure—the subject moves from foundation to derivative. Each concept is given a definition, logical status, and scope of application.
+
+1. Information Structure
+
+Definition: information is a relation of difference between structures (Bateson's "difference that makes a difference"). A system's state is distinguishable from another state, and thus carries information.
+Layers (must be distinguished, not conflated):
+Physical information: differences between physical states (the carrier of statistical information in Shannon's sense).
+Statistical information: Shannon entropy/mutual information, quantifying differences and correlations, without meaning.
+Semantic information: information interpreted as being about something (Floridi: well-formed data + meaning).
+Cognitive information: information used by a system to regulate behavior.
+Key proposition: physical/statistical information does not depend on an interpreting subject—a crystal structure, a strand of DNA, a temperature gradient carries physical information without a conscious receiver. But semantic/cognitive information involves interpretation; the paper argues that interpretation can be immanent (the system's own discrimination and regulation) and need not belong to an external subject.
+Information and meaning are on different levels: Shannon information is not equal to meaning or knowledge. Directly equating a mathematical definition with knowledge is a category mistake (the same point applies to the layering of observation in Chapter 7).
+Logical status: physical information is the ontological foundation level; semantic/cognitive information is the functional level and depends on system organization.
+Open marker: the sufficient conditions for the transition from physical information to semantic interpretation are not fully given (the "who interprets" stress test, Chapter 12).
+
+2. Discrimination
+
+Definition: the capacity of a system to respond differently to different states. A photoreceptor discriminates light intensity; a thermostat discriminates a temperature threshold.
+Discrimination does not depend on consciousness: physical structures can realize discrimination (the photoelectric effect, a bimetallic strip). Discrimination is the minimal condition of cognition, but discrimination ≠ perception ≠ knowledge. A system's ability to discriminate information does not mean it is already "knowing" (knowing also requires integration, modeling, and validity).
+The difference between discrimination and perception: discrimination is state discrimination; perception is embodied discrimination coupled with action (enactivism).
+Logical status: discrimination is the basic operation of cognitive function and can be realized without a subject.
+A non-subjective theory of discrimination: discrimination is a partition of the system's state space, realized by the system's physical organization, and does not require a "subject that views the partition."
+
+3. Information Integration
+
+Definition: the process by which dispersed information forms an overall structure; multiple processing processes are coordinated into a unified function.
+Integration does not require a unified conscious subject: distributed systems (neural networks, ant colonies) integrate information without a central observer. Global neuronal workspace (Baars/Dehaene): information is "broadcast" throughout the brain for use by multiple modules—this is functional integration.
+Degree of integration correlates with cognitive capacity, but integration ≠ a sufficient condition of phenomenal consciousness. Integrated Information Theory (IIT, Tononi) claims that the quantity of integrated information Φ is consciousness—the paper does not adopt this strong equivalence (Chapter 6 discusses its difficulties).
+Logical status: integration is a functional level; the transition to phenomenal consciousness is open.
+
+4. Self-Organization
+
+Definition: a system forms and maintains internal structure without guidance from an external subject. Dissipative structures (Prigogine), autopoiesis (Maturana/Varela): the system continuously produces the components and boundaries that constitute itself.
+Self-organization can generate cognitive function: a self-maintaining system must distinguish "self" from "environment" in order to maintain its boundary—this is the most primitive "self/world" distinction, but not a representational self-concept.
+The relation of self-organization to life and consciousness: autopoiesis is the mark of life (Thompson, Mind in Life); life and cognition are continuous; but self-organization ≠ consciousness.
+Logical status: self-organization is the organizational basis of system maintenance; it generates a functional self/environment distinction and does not automatically generate phenomenal consciousness.
+
+5. Self-Model
+
+Definition: a representation of itself formed within the system. Metzinger (Being No One, 2003): the self is not an entity but a self-model within the system; "self" is the content of the model, not a subject that views the model.
+The self-model need not correspond to an independent subject: the model is a representation, not an entity. The system distinguishes its own states from external states through the difference between the self-model and the environment-model.
+The self-model can be incomplete, dynamic, and revisable: the body schema and the narrative self are fallible models.
+Why a continuous self-identity arises: the stability of the self-model and narrative integration yield the experience of "the same I"—but this is an organizational achievement, not the persistence of an entity.
+Three levels must be distinguished: self-representation (function), subjectivity (organizational feature), phenomenal consciousness (experience). The self-model explains the first two levels, not automatically the third.
+Logical status: the self-model is derivative (dependent on cognitive processes), not foundational. This is the fundamental inversion of the dependency structure: traditionally the subject is the foundation; in this paper the subject (self-model) is derivative.
+
+6. Feedback
+
+Definition: the system adjusts itself by using the difference between its own state and a goal/external state. Cybernetics (Wiener), predictive processing (Friston/Clark): the system minimizes prediction error.
+Feedback generates learning: error correction changes the internal model. But learning ≠ the formation of knowledge (learning may learn a wrong model; knowledge also requires validity, Chapter 5).
+Feedback does not require an independent observer: regulation is the process; there is no "who" regulating.
+Logical status: feedback is the core mechanism of cognitive dynamics.
+
+7. Structural Coupling
+
+Definition: system and environment mutually shape each other through continuous interaction (Maturana/Varela). Cognition is not a mirror representation of the external world but a stable coordination formed by system and environment in coupling.
+Cognition as structural coupling: enactivism (Varela/Thompson/Rosch, The Embodied Mind, 1991)—cognition is the structural coupling of embodied action; Noë, Action in Perception—perception is the exercise of sensorimotor knowledge.
+How stable representations arise: the history of coupling sediments into the system's structure, enabling the system to respond stably to the environment.
+The distinction between genuine cognition and simple physical response: a stone weathered by wind is a physical response; a system that maintains itself through coupling and regulates behavior is cognition. The criterion is whether there is a self-maintaining organization and a revisable model (not whether there is consciousness).
+Logical status: structural coupling is the way the cognitive system connects with the world; it explains the embodied and situated character of cognition.
+
+8. The Logical Relations Among the Concepts and the Inversion of Dependency
+
+Dependency chain: world process → self-maintaining system (self-organization) → discrimination → integration and feedback → internal model → self-model and environment-model → cognitive function and knowledge → cross-system coordination (objectivity).
+Inversion of dependency: traditional "subject → cognition → knowledge"; this paper "world process → cognition → self-model (subject) → knowledge." The subject is no longer the starting point but a product of the cognitive process. This is a genuine conceptual reconstruction, not a renaming.
+Open transition: cognitive function → phenomenal consciousness (not derivable; marked in Chapters 6 and 10).
+
+9. Status of This Chapter
+
+The conceptual definitions are stipulative (some have scientific counterparts); the inversion of dependency is the core theoretical hypothesis of this paper; the scientific anchors (autopoiesis, predictive processing, enactivism) are accurate and verifiable; the open transition is explicitly marked.
+
+Chapter 5: A Non-Subjective Explanation of Knowledge
+
+1. Knowledge and Subject: Must It Belong to a Subject?
+
+Traditional: knowledge is a subject's belief state (S knows that p). This paper asks: can knowledge be a system's stable, valid information structure without necessarily belonging to an independent subject?
+Proposition: knowledge can exist in distributed form (Hutchins, Cognition in the Wild, 1995: navigational knowledge is distributed among crew, instruments, and charts, not in any single mind). Therefore the owner of knowledge can be a system/network, not necessarily an independent subject.
+
+2. Information and Knowledge: The Difference
+
+Data → information → knowledge: data are raw differences; information is organized/interpreted difference; knowledge is a stable, valid information structure usable for regulation and prediction. Knowledge adds two conditions to information: stability (persistence across time) and validity (matching the world's structure, successfully guiding action/prediction).
+A system with a lot of information does not necessarily have knowledge (noise); having knowledge means its information structure reliably tracks the world.
+
+3. The Truth Condition: Must Knowledge Be True?
+
+Traditional knowledge requires truth. This paper's naturalistic stance: the validity of knowledge is "matching the world's structure," a causal/structural correspondence that need not be propositional truth. A thermostat's "knowledge" (a temperature-regulation model) is valid but not a proposition.
+For propositional knowledge, the truth condition can be retained as: the model's match with the world's structure. But matching is fallible and revisable (predictive processing).
+The paper does not eliminate truth but naturalizes it as structural matching (connecting to structural realism: knowledge tracks structure).
+
+4. The Validity of Knowledge: Who Bears Correctness? (The Core Difficulty)
+
+Key difficulty: if knowledge has no subject-owner, what exactly bears the correctness and incorrectness of knowledge? This cannot be avoided merely by redefining knowledge as information structure.
+The paper's answer: correctness is borne by system–world coupling. An internal model is "correct" if and only if it matches the world's causal structure and thereby successfully guides prediction and action; it is "incorrect" if and only if it mismatches, leading to predictive failure/action failure. The bearer is not the subject but the coupling relation itself—the world constrains the model, and the model can fail.
+How error is possible: because the internal model and the world's structure are two different things (the model is internal to the system, the world is what the system is embedded in), the two can mismatch. Mismatch is detected by feedback (prediction error).
+This avoids collapsing knowledge into pure causal reliability: knowledge is not only a reliable response but a revisable model whose errors can be detected by the system itself (the system identifies its own errors through feedback).
+
+5. Error and Correction
+
+How a system identifies errors in its own information structure: prediction error (predictive processing), action failure, inconsistency with other systems. Correction is feedback-driven model revision.
+The possibility of error is the ground of the objectivity of knowledge: if a model could not be wrong, there would be no correctness and no knowledge. The world's constraint makes error possible, and thus makes knowledge possible.
+
+6. Distributed Knowledge Structures
+
+Knowledge can be decentralized: distributed across system networks, tools, and environments (the extended mind, Clark/Chalmers 1998). The knowledge of a scientific community is distributed across papers, instruments, and institutions, not in any single subject.
+The correctness of distributed knowledge is still borne by the world's constraints (experiments are repeatable, predictions testable), not by the authority of some subject.
+
+7. How Shared Knowledge Is Formed
+
+Different systems form shared knowledge through structural coupling and cross-validation: common constraints (objectivity, Chapter 8) cause the models of different systems to converge on the same structure of the world. Shared knowledge is not an intersubjective convention but a response to common constraints.
+
+8. Status and Limits of This Chapter
+
+"Knowledge can be distributed" has cognitive-science support (reasonable inference); "correctness is borne by coupling" is the paper's theoretical hypothesis; the naturalized view of truth inherits from Quine/structural realism but is controversial.
+Limit: naturalizing knowledge as valid information structure faces the charge of "normative loss"—knowledge is not only reliable but also involves the norm of "what ought to be believed." The paper's response: normativity comes from the system's self-maintenance goal and the world's constraints (error harms self-maintenance), but the sufficiency of this response is open (Chapter 12).
+
+9. Summary of This Chapter
+
+Knowledge can be understood as a stable, valid information structure constrained by the world, with correctness borne by system–world coupling, and can exist in distributed form. This is not renaming knowledge as information but changing its ownership structure (from subject to coupling). But the problem of normativity, like the problem of consciousness, is an honest open frontier.
+
+Chapter 6: Reinterpreting Consciousness and Subjectivity
+
+This is the most difficult part of the paper. Discipline: even if information processing, self-models, and cognitive function are explained, this does not equal explaining why subjective experience exists. The hard problem of consciousness must be handled honestly, without pretending to solve it by changing terminology.
+
+1. The Layers of Consciousness (Must Be Strictly Distinguished)
+
+Functional cognition: discrimination, integration, modeling, regulation (can be unconscious).
+Information processing: physical/computational processes (can be unconscious).
+Perceptual capacity: embodied discrimination (can be unconscious, e.g., blindsight).
+Self-representation: self-model (can be unconscious, e.g., some automatic self-monitoring).
+Conscious state (state consciousness): the system is in a waking/reportable state.
+Phenomenal consciousness: subjective experience, "what it is like" (Nagel, "What Is It Like to Be a Bat?", 1974).
+Subjective experience: the first-person aspect of phenomenal consciousness.
+Key: the first few layers can be functionally explained; phenomenal consciousness is an independent explanatory problem. Block (1995) distinguishes access consciousness (information available for reasoning/report) from phenomenal consciousness (experience)—the paper adopts this distinction.
+
+2. Must Consciousness Depend on an Independent Subject?
+
+The paper argues: phenomenal consciousness need not depend on an independent entity-subject, but whether it depends on some structure of subjectivity is an open question. The self-model can explain the functional/representational aspect of the "sense of self," but "why there is experience" does not follow.
+Is there consciousness without an explicit self-model: possibly (infants, animals, some meditative reports of selfless experience)—this suggests the self-model is not a necessary condition of phenomenal consciousness, but this is controversial (Zahavi's minimal-self theory holds that every experience has a minimal selfhood). The paper marks this as an open debate.
+
+3. A Fair Presentation of the Theories
+
+Descartes: consciousness is the essence of thinking substance. Strength: first-person certainty. Difficulty: the interaction problem of dualism.
+Kant: transcendental apperception is the unifying condition of experience. Strength: explains the unity of experience. Difficulty: apperception is a formal condition and does not explain the qualitative character of experience.
+Husserl: intentionality and transcendental subjectivity. Strength: consciousness is always about something. Difficulty: the status of the transcendental ego.
+Heidegger/Merleau-Ponty: being-in-the-world/bodily subjectivity. Strength: loosens the subject–object dichotomy, embodied. Difficulty: still retains a "who."
+Dennett (Consciousness Explained, 1991): heterophenomenology, multiple drafts—no Cartesian theater, no central viewer; consciousness is a distributed editing process. Strength: eliminates the homunculus. Difficulty: accused of "explaining away" rather than explaining phenomenal consciousness ("Dennett explained consciousness, except consciousness itself").
+Metzinger (Being No One, 2003): self-model theory—the self is a transparent self-model, the phenomenal self-model (PSM). Strength: naturalizes the self as a model. Difficulty: why is transparency accompanied by experience? Still touches the hard problem.
+Chalmers (The Conscious Mind, 1996): the hard problem of consciousness—why are physical/functional processes accompanied by experience? The easy problems (function) are solvable; the hard problem (experience) is independent. Strength: precisely locates the problem. Difficulty: his naturalistic dualism/panpsychist tendency is controversial.
+Global neuronal workspace (Baars/Dehaene): consciousness = global broadcast of information. Strength: an operational neural theory. Difficulty: explains access consciousness, not phenomenal consciousness (why broadcast is accompanied by experience).
+Integrated Information Theory (Tononi): consciousness = integrated information Φ. Strength: quantifies consciousness. Difficulty: high Φ does not necessarily imply experience (some high-Φ systems are intuitively unconscious); equating integration with experience is an unproven strong claim; the paper does not adopt this equivalence.
+Embodied/enactive cognition (Varela/Thompson/Noë): consciousness is the structural coupling of embodied action. Strength: connects life and cognition. Difficulty: the transition from autopoiesis to phenomenal consciousness remains open.
+
+4. The Hard Problem: The Paper's Honest Position
+
+The immanent cognitive ontology can explain: cognitive function, information integration, self-models, the organizational structure of subjectivity, and access consciousness.
+It cannot explain: why these processes are accompanied by subjective experience. The transition from function/structure to phenomenon is not derivable.
+"Solutions" the paper does not adopt:
+(1) equating consciousness with information integration (the strong IIT version)—unproven.
+(2) claiming consciousness is an illusion (Dennett/Frankish illusionism)—the paper does not deny the reality of phenomenal experience, so it does not adopt eliminativism.
+(3) claiming the self-model explains experience—the self-model explains the sense of self, not experience itself.
+The paper marks: phenomenal consciousness is an open problem. Possible approaches (not adjudicated): identity theory (consciousness = some neural process, but why must be explained), non-reductive naturalism (Chalmers), panpsychism (Strawson/Goff), mysterianism (McGinn: human cognition may be unable to solve it). The paper is compatible with these approaches but does not claim that any is justified.
+
+5. Subjectivity: An Organizational Feature, Not an Entity
+
+The positive claim: subjectivity (the functional/representational aspect of "for-me-ness") is an organizational feature of the self-model—when a system organizes information from a first-person perspective, it has a structure of subjectivity. This is organizational and admits of degrees (Chapter 11), not an entity.
+But it must be distinguished: organizational subjectivity (functionally explainable) and phenomenal subjectivity (the "for-me-ness" of experience, open). The paper explains the former and does not claim to explain the latter.
+
+6. How Is First-Person Experience Explained?
+
+The "first-person character" of first-person experience can be explained by the structure of the self-model (the system organizes information around itself); but the "experiential character" of first-person experience (why there is "what it is like") is open. The paper does not deny first-person experience but distinguishes its structural aspect (explainable) from its phenomenal aspect (open).
+
+7. Can Distributed Cognitive Systems Produce Unified Experience?
+
+Functional unity is possible (global workspace); whether phenomenal unity follows is open. The paper does not claim that distributed systems necessarily have unified experience, nor does it deny the possibility. It is marked as open.
+
+8. Status of This Chapter
+
+The formulations of the theories are accurate and verifiable; the layer distinction (Block) is established; "subjectivity is an organizational feature" is the paper's hypothesis; the open hard problem is an honest acknowledgment, not a solved issue. The paper does not claim to solve the hard problem—that would be the overclaim it has always guarded against.
+
+Chapter 7: Redefining Observation
+
+1. Reconstructing the Concept of the Observer
+
+Traditional: observation = a subject viewing an object from outside. This paper: observation = information acquisition and state discrimination internal to the world. The observer is not a being outside the world but a functional position within the world that performs information acquisition.
+
+2. The Six Levels of Observation (Must Not Be Conflated)
+
+The following uses O1–O6 to mark the levels of observation, to distinguish them from the architectural levels L1–L9 in Chapter 10.
+
+O1 Physical interaction: two systems interact (a photon strikes the retina, particles collide). The most basic level, with no cognitive meaning.
+O2 Information acquisition: interaction makes one system's state depend on another system's state (carrying information).
+O3 State discrimination: the system makes distinguishable responses to different inputs (discrimination capacity).
+O4 Measurement: state discrimination is stabilized, recordable, and quantifiable (a thermometer reading).
+O5 Cognitive observation: measurement is integrated into the system's model and behavioral regulation (the system "knows" what it has measured).
+O6 Conscious observation: cognitive observation is accompanied by subjective experience (phenomenal consciousness).
+Key: O1–O5 can be unconscious; only O6 involves phenomenal consciousness. A measuring device observes at O4 without consciousness. Equating observation with O6 (must be conscious) or with O1 (purely physical) is a confusion in either case.
+
+3. Must Observation Be Accompanied by Consciousness?
+
+No. Measuring devices, photoreceptors, and immune systems all observe at O2–O5 without (credible) phenomenal consciousness. The core of observation is information acquisition and discrimination, not experience.
+
+4. The Difference Between Observation, Measurement, and Information Interaction
+
+Information interaction (O1–O2): any interaction that carries information.
+Measurement (O4): stabilized, recordable discrimination.
+Observation (O5): measurement integrated into a cognitive model.
+The difference lies in the degree of organization and functional role, not in whether there is consciousness.
+
+5. Self-Observation and Recursion
+
+Can a system observe itself: yes (the self-model is the system's representation of itself). Self-observation changes the system's state: yes—the act of representing itself changes the state represented (reflexivity).
+Does this produce infinite recursion: the self-model can model "I am modeling," but this is a finite level (the model need not fully represent all its own details). Infinite recursion is not necessary—the system uses a simplified, incomplete self-model (Metzinger) to avoid infinity. See Chapter 12 for the stress test.
+
+6. Observer and Observed: Functional Positions Within the Same Whole
+
+Observer and observed are not two kinds of entity but different functional positions within the same world-whole. One system observes another; it is one part of the world modeling another part. This cancels the ontological dichotomy while retaining the functional distinction.
+
+7. How Different Observing Systems Form Common Results
+
+Through the world's common constraints (Chapter 8): different systems are coupled to the same world-structure, and their measurements converge on structural invariants. Common results are not intersubjective conventions but responses to common constraints.
+
+8. Status of This Chapter
+
+The six levels are a conceptual construction of this paper (stipulative, but with scientific counterparts); "observation need not be accompanied by consciousness" is a reasonable inference; the finite recursion of self-observation is a reasonable inference.
+
+Chapter 8: The Non-Subjective Foundations of Objectivity
+
+This chapter is the part of the paper with the greatest potential for theoretical breakthrough.
+
+1. Objectivity and the Separation of the Subject: Must It Depend on It?
+
+Traditional: objectivity = escaping subjective bias and attaining a description independent of a particular observer. But this presupposes a subject capable of attaining a "view from nowhere"—an observational position transcending all observers. This paper asks: if there is no observer transcending the world, how is objectivity possible?
+
+2. Five Concepts That Must Not Be Equated (Must Be Distinguished)
+
+Intersubjective agreement: multiple subjects agree.
+Empirical repeatability: experiments can be repeated.
+Causal constraint: the world's causal action on the system.
+Structural invariant: a structure preserved across systems/transformations.
+Truth: correspondence with the world's actual structure.
+They are not naturally equivalent: many systems can be jointly mistaken (agreement ≠ truth); what is repeatable may be a system bias (repetition ≠ truth); causal constraint is the ground of objectivity but not propositional truth. Directly equating intersubjective agreement with objective truth is what this paper rejects.
+
+3. Objectivity as a Cross-System Structural Invariant
+
+The paper argues: objectivity is the common constraint that different cognitive systems cannot arbitrarily change in their coupling with the world—a structural invariant.
+Argument: different systems (different senses, instruments, species, cultures) are coupled to the same world. Their descriptions differ, but certain structures remain invariant across all descriptions (conserved quantities, symmetries, causal order, topology). These invariants are not constructions of any system but manifestations of the world's structure. Objectivity = these invariants.
+Connecting to structural realism (Worrall 1989: what is retained in theory change is structure; Ladyman/Ross 2007: relations precede relata): objective knowledge tracks structure, not "things."
+
+4. The Ground of Objectivity: World Causal Constraint, Not Agreement
+
+Key: the ground of objectivity is the world's causal/structural constraint, not intersubjective agreement. Agreement is a fallible indicator of objectivity (different systems converging on an invariant suggests objectivity), but not its ground. Many systems can jointly deviate (e.g., a common illusion), but the world's constraint ultimately overrides deviation (experimental failure, predictive bankruptcy).
+This avoids relativism (the world's constraint is universally effective) and naive consensualism (agreement ≠ truth).
+
+5. How Scientific Measurement, Repeated Experiments, and Independent Verification Constitute Objectivity
+
+Scientific method is a systematic approximation to structural invariants: independent verification (different systems/paths) cross-checks; repeated experiments exclude accident; instruments extend the senses and exclude subjective bias. The validity of these methods lies in their tracking the world's constraints, not in their producing consensus. Consensus is a sign of successful tracking, not the source of objectivity.
+
+6. Quantum Darwinism: A Scientific Anchor (Not a Proof)
+
+Zurek's quantum Darwinism: the environment redundantly records information about a system, enabling multiple observers to independently acquire the same information about the system—classical objectivity emerges from environmental information redundancy without a transcendent observer.
+The paper uses it as an anchor: objectivity can emerge from information structures internal to the world. But caution is required: quantum Darwinism explains the emergence of classical objectivity, not consciousness, and does not directly prove a subjectless ontology. It is an analogy and corroboration, not a proof.
+
+7. All Cognitive Systems Have Limits; Is Objectivity Still Possible?
+
+Yes. Objectivity does not require any system to be without limits but requires cross-system invariants. Every system has a perspective and biases, but invariants are perspective-independent. Objectivity as "viewless" holds in the structural sense and does not require a viewless subject.
+
+8. A Non-Subjective Theory of Objectivity
+
+Objectivity = the invariants manifested by the world's structural constraints in cross-system coupling; intersubjective agreement is its fallible indicator; scientific method is systematic approximation; the ground is the world's constraint, not consensus, not a transcendent subject.
+
+9. Status of This Chapter
+
+The distinction among the five concepts is an established conceptual clarification; "objectivity = structural invariant" is the paper's hypothesis (connecting to structural realism); quantum Darwinism is a real scientific achievement (an anchor, not a proof); "agreement ≠ truth" is a reasonable inference.
+
+Chapter 9: The Physical World and Natural Cognitive Systems
+
+This chapter tests the theory's explanatory power for reality. Discipline: do not treat scientific results directly as ontological proofs.
+
+1. Physical Measurement
+
+A measuring system acquires information through physical interaction (O1–O2), passes through state discrimination (O3), and forms a stable record (O4). Measurement does not require a conscious observer—an automatic recorder measures and records without consciousness. The formation of a measurement result is a physical process; measurement and interpretation are different levels (recording is O4, interpretation is O5–O6). Objective measurement holds without an independent subject (Chapter 8).
+
+2. Biological Cognition
+
+Biological systems discriminate the environment through structural coupling (enactivism); perception and action form a feedback loop (sensorimotor coupling); autopoiesis maintains the system's organization (Maturana/Varela). Biological cognition does not require an independent self—bacterial chemotaxis and plant phototropism are cognitive functions without (credible) self-consciousness. The continuity of life and cognition (Thompson): life is self-maintaining, cognition is self-maintaining regulation. But continuity does not entail continuity of consciousness.
+
+3. Nervous Systems
+
+Nervous systems integrate information in a distributed way, without a single central observer (multiple drafts, Dennett). Distributed processing produces unified behavior (global workspace). The self-model is produced by the brain's integration of interoception/proprioception/narrative (Metzinger, Seth). The relation between neural activity and subjective experience: functional correlation is established (neural correlates of consciousness, NCC), but why it is accompanied by experience is open (Chapter 6). The paper does not claim that neuroscience has solved the hard problem.
+
+4. Artificial Intelligence
+
+AI can be described as a cognitive system without an independent subject (information processing, modeling, regulation). But information processing ≠ understanding (Searle's Chinese room, 1980: syntax does not entail semantics); self-model ≠ self-consciousness (a system modeling itself does not mean it has experience). AI can have knowledge in a functional sense (valid models), but whether it has phenomenal consciousness is open. The paper does not assert that AI is conscious because it processes information. Functional cognition and phenomenal consciousness must be distinguished.
+The paper's AI stance: AI is an instance of the immanent cognitive ontology (information processing without an independent subject), but its phenomenal status cannot be derived from function. This opposes both the dogma that "AI necessarily lacks consciousness" and the dogma that "AI processes information, therefore it is conscious."
+
+5. The Philosophical Problem of Quantum Measurement
+
+The quantum measurement problem: how does the entanglement of system + apparatus + environment produce a definite result? Decoherence (Zeh/Zurek) explains the emergence of classicality (the environment selects stable states), but does not by itself solve the "single result" problem (which depends on interpretation: Copenhagen, many-worlds, hidden variables, etc.).
+It is necessary to distinguish: the physical measurement problem (how results are determined) and the problem of consciousness (why there is experience). The paper rejects "consciousness creates reality" (Wignerian)—there is no evidence, and it improperly introduces consciousness into physics. The paper also does not treat quantum theory as a proof of a subjectless ontology—quantum measurement can occur without a conscious observer (decoherence requires no consciousness).
+The paper uses quantum measurement as an anchor: the observer can be a physical system (an instrument), not necessarily a conscious subject; objectivity can emerge from environmental information redundancy (quantum Darwinism). But the interpretation problem is open, and the paper does not adjudicate it.
+
+6. The Scientific Scope of the Theory
+
+The paper explains: cognitive function, measurement, biological regulation, distributed information processing, and the structural basis of objectivity.
+It does not explain: the existence of phenomenal consciousness (open); the interpretation of quantum measurement (open); the sufficient conditions for semantic interpretation (open).
+The paper does not treat scientific anchors as proofs: autopoiesis, predictive processing, and quantum Darwinism support the framework's plausibility but do not prove the ontology.
+
+7. Status of This Chapter
+
+The scientific descriptions are accurate and verifiable; "measurement does not require consciousness" is a reasonable inference; the openness of AI phenomenal consciousness is an honest acknowledgment; the openness of quantum interpretation is an honest acknowledgment.
+
+Chapter 10: The Systematic Construction of the Immanent Cognitive Ontology
+
+1. Basic Propositions
+
+B1 The world is a totality of processes/relations; cognitive systems are self-maintaining subprocesses within it.
+B2 Information is structural difference; physical information does not presuppose a subject.
+B3 Cognition is the functional organization of information processing (discrimination, integration, feedback, modeling, regulation).
+B4 The subject is a self-model, a derived organizational feature, not an independent entity.
+B5 Knowledge is a stable, valid information structure constrained by the world.
+B6 Objectivity is a cross-system structural invariant, grounded in the world's constraints.
+B7 Phenomenal consciousness is an independent explanatory problem and is not derived from B1–B6.
+
+2. The Nine-Level Architecture and the Derivation Test (Core Methodological Contribution)
+
+L1 Physical and informational states.
+L2 Structural differences between states.
+L3 Information acquisition and state discrimination.
+L4 Information integration and feedback.
+L5 Formation of an internal model.
+L6 Self-model and environment-model.
+L7 Cognitive function and knowledge structure.
+L8 Cross-system information coordination and objectivity.
+L9 Phenomenal consciousness and its independent explanatory problem.
+
+Derivation test (transition by transition, explicitly marked):
+L1→L2: derivable (difference is physical).
+L2→L3: derivable (the state dependence of coupled systems is information acquisition).
+L3→L4: derivable (complex self-maintaining systems require integration and regulation).
+L4→L5: derivable (modeling is compression/prediction, predictive processing).
+L5→L6: derivable (self-maintaining systems must distinguish self/environment, forming a self-model).
+L6→L7: derivable (the self-model supports cognitive function and knowledge).
+L7→L8: derivable (structural coupling + world constraints produce cross-system invariants).
+L7→L9: not derivable. Open. Function/structure does not entail phenomenal experience (the hard problem).
+L6→phenomenal subjectivity: not derivable. Open. The organizational character of the self-model does not entail phenomenal "for-me-ness."
+
+Methodological discipline: do not assume that a concept automatically arises from lower levels just because it is higher. L9 is an explicit break. This is the fundamental difference between this paper and theories that equate consciousness with information integration.
+
+3. Knowledge and Consciousness
+
+Knowledge (L7) can be derived from lower levels (functionally). Consciousness (L9) cannot. Therefore the paper can provide a naturalized theory of knowledge but not a reductive theory of consciousness. This is an honest asymmetry.
+
+4. Observation and Objectivity
+
+Observation's information acquisition, discrimination, measurement, and cognitive integration (observation levels O2–O5) can be derived from lower levels; conscious observation (observation level O6) is open. Objectivity (architectural level L8) can be derived (structural invariant). Therefore observation and objectivity can be explained within a subjectless framework, but phenomenal consciousness cannot.
+
+5. Theoretical Consistency Test: Is the Subject Secretly Reintroduced?
+
+Objection: you say "the system models itself," "the system discriminates," "the system knows"—is "system" just a renamed subject?
+Response:
+(1) The system is a self-maintaining process (autopoiesis), not an entity-subject. It is a functional/organizational unit, not a res cogitans.
+(2) The self-model is a representation, not a homunculus that views the representation. There is no Cartesian theater, no internal viewer (Dennett). The model is the processing itself.
+(3) The unity of cognition is an organizational feature (global workspace), not an entity-unity.
+Thus at the functional level, there is no hidden subject.
+But it must be honestly acknowledged: whether the phenomenal level's "for-me-ness" reintroduces some kind of subject is an open question (Chapter 6). The paper does not claim that the phenomenal level is also subjectless—that would require solving the hard problem, which the paper has not done.
+
+6. Status of This Chapter
+
+The basic propositions are theoretical hypotheses; among the derivation tests, the transitions L1–L8 have scientific/logical support (reasonable inference), and the non-derivability of L9 is an honest marker; the functional-level response to the consistency test is a reasonable inference, and the phenomenal level is open.
+
+Chapter 11: Philosophical Problems Generated by the New System
+
+This chapter actively seeks new problems (not merely repeating traditional subject philosophy). For each problem: how it arises from the new concepts, whether tradition has addressed it, what is new, its value, a preliminary explanation, and further research. Discipline: do not claim "never appeared in history" without a literature review.
+
+1. The World's Local Self-Knowledge
+
+Arising: cognitive systems are part of the world and model their environment (also part of the world) → the world "knows" itself through local structures.
+Tradition: Spinoza's "God or Nature," Hegel's absolute spirit's self-knowledge, and Whitehead's process philosophy have similar tendencies.
+What is new: the paper does not claim that the universe has a unified consciousness but rather that local systems model their embedding—no cosmic subject. This is a decentralized "self-knowledge."
+Value: avoids the excesses of panpsychism/cosmic consciousness while acknowledging the cosmic embeddedness of cognition.
+Preliminary explanation: world self-knowledge = local cognitive systems modeling the world; it is distributed, local, and without a unified center.
+Further: the limits of local self-knowledge (can a system model the whole world? Gödelian self-reference limits?).
+
+2. Degrees of Subjectivity
+
+Arising: subjectivity is an organizational feature → it can have degrees (the complexity/integration of the self-model).
+Tradition: Aristotle's hierarchy of souls and contemporary animal-consciousness research have the idea of degrees.
+What is new: subjectivity is not a binary yes/no but a continuum of organizational degree; its relation to phenomenal consciousness is open.
+Value: provides a non-binary framework for animal/AI/collective subjectivity.
+Preliminary explanation: degree of subjectivity = the integration and reflexive depth of the self-model.
+Further: the relation between degrees of subjectivity and phenomenal consciousness (does it also have degrees?).
+
+3. Distributed Knowledge
+
+Arising: knowledge is a stable, valid information structure → it can be distributed across networks/tools/environments.
+Tradition: Hutchins's distributed cognition and the extended mind have already proposed this.
+What is new: the paper connects distributed knowledge with non-subjective objectivity—the correctness of distributed knowledge is borne by the world's constraints, not by subject authority.
+Value: the ontological status of scientific-community knowledge and human-machine hybrid knowledge.
+Preliminary explanation: knowledge is distributed across coupled networks; correctness is guaranteed by cross-system invariants.
+Further: the "ownership" of and responsibility for distributed knowledge (who is responsible for error?).
+
+4. Decentered Objectivity
+
+Arising: objectivity = cross-system invariant → no unified cognitive center is needed.
+Tradition: structural realism and quantum Darwinism have similarities.
+What is new: explicitly moving the ground of objectivity from intersubjective agreement to the world's constraints, with agreement demoted to an indicator.
+Value: avoids consensualism and relativism.
+Preliminary explanation: objectivity is the cross-system manifestation of the world's constraints.
+Further: criteria for identifying invariants (how to distinguish genuine invariants from common bias?).
+
+5. The Boundaries of the Self-Model
+
+Arising: the self is a model → boundaries can expand and contract (extended mind, tools incorporated into the body schema).
+Tradition: Clark/Chalmers's extended mind, Merleau-Ponty's body schema.
+What is new: the self-boundary is the model's organizational boundary, dynamically changeable, not a fixed individual boundary.
+Value: the ontology of human-machine fusion and collective selves.
+Preliminary explanation: self-boundary = the scope included by the self-model.
+Further: does the boundary of consciousness change with the boundary of the self-model? (Open)
+
+6. Collective Cognitive Subjects
+
+Arising: multiple coupled self-models → can they form a common cognitive subject?
+Tradition: social ontology (Searle), collective intentionality (Tuomela), Luhmann's social systems.
+What is new: asking about collective subjectivity from the perspective of self-model coupling rather than from intentionality.
+Value: the subjective status of teams, institutions, and human-machine collectives.
+Preliminary explanation: collective subjectivity is an organizational feature of coupled self-models and is a matter of degree.
+Further: can collectives have phenomenal consciousness? (Open; the paper tends not to affirm this rashly.)
+
+7. Cognition as the World's Self-Feedback
+
+Arising: cognitive systems model the world and regulate → the world's internal structures feed back on themselves.
+Tradition: second-order cybernetics (von Foerster: "the observer must be included in the description"), autopoiesis.
+What is new: restating epistemology as a feedback loop internal to the world, without an external observer.
+Value: naturalizing epistemology and connecting it with cosmology.
+Preliminary explanation: knowing = the self-feedback of the world's local structures.
+Further: does this feedback have teleological meaning? (The paper does not claim cosmic purpose.)
+
+8. Complex Cognition Without a First-Person Center
+
+Arising: cognitive function can occur without a self-model → there may be systems that are cognitively complex but have no first-person center.
+Tradition: Dennett, some Buddhist no-self doctrines, zombie thought experiments.
+What is new: explicitly distinguishing functional complexity from phenomenal centering and asking whether the two can be separated.
+Value: the ontology of AI and animal cognition.
+Preliminary explanation: functional complexity does not entail phenomenal centering.
+Further: is a philosophical zombie possible? (Chalmers's conceivability argument; the paper does not adjudicate.)
+
+9. The Boundary of Consciousness and the Boundary of the Individual
+
+Arising: if consciousness is not based on an independent individual → the boundary of consciousness may differ from the boundary of the individual.
+Tradition: split-brain research, conjoined twins, speculation about collective consciousness.
+What is new: asking, from the perspective of organizational features, about the separability and combinability of the boundaries of consciousness.
+Value: criteria for the individuation of consciousness.
+Preliminary explanation: the boundary of consciousness (if it exists) is determined by integrative organization and may cross individuals or be sub-individual.
+Further: highly open; requires neuroscientific evidence.
+
+10. The Emergence/Disappearance/Differentiation/Reorganization of Subjectivity
+
+Arising: subjectivity is an organizational feature → it can emerge/disappear/differentiate/reorganize as organization changes.
+Tradition: developmental psychology, pathology (dissociation), meditation reports.
+What is new: treating subjectivity as a dynamic organizational achievement, not a fixed entity.
+Value: naturalizing self-identity.
+Preliminary explanation: subjectivity changes with the organizational state of the self-model.
+Further: is a reorganized subjectivity still "the same one"?
+
+11. Status of This Chapter
+
+The traditional sources of each problem are accurate and verifiable (without claiming they never appeared in history); "what is new" is a reasonable inference of this paper; the preliminary explanations are hypotheses; further research is open.
+
+Chapter 12: Theoretical Objections and Limits
+
+This chapter actively raises the strongest objections and responds to them. What cannot be resolved is explicitly acknowledged.
+
+1. Without a Subject, Who Interprets Information?
+
+Objection: semantic information requires an interpreter; without a subject there is no interpretation, and information is merely physical difference.
+Response: interpretation can be immanent—the system's discrimination and regulation are "interpretation" (information has functional significance for the system). Dretske/Millikan's teleosemantics: meaning comes from biological function.
+Acknowledgment: the sufficient conditions for the transition from physical information to semantics are not fully given. This is an open problem (marked in Chapter 4). The paper does not claim to fully solve semantic interpretation.
+
+2. Without a Subject, What Does the Correctness of Knowledge Belong To?
+
+Objection: correctness requires a normative subject; without a subject, correctness has no bearer.
+Response: correctness is borne by system–world coupling (Chapter 5); the world's constraints make error possible.
+Acknowledgment: whether normativity ("what ought to be believed") can be fully naturalized is controversial. The sufficiency of the paper's response (self-maintenance goal + world constraints) is open.
+
+3. Is Information Processing Mistakenly Equated with Cognition?
+
+Objection: a thermostat processes information but is not cognition.
+Response: the paper distinguishes information processing from cognition—cognition requires integration, modeling, and self-maintaining organization (Chapter 4). A thermostat is minimal cognition or pre-cognition; the paper does not force it upward.
+Acknowledgment: the boundary between cognition and pre-cognition is a matter of degree, with no sharp line.
+
+4. Is Cognition Mistakenly Equated with Consciousness?
+
+Objection: does the paper imply that cognitive complexity entails consciousness?
+Response: no. The paper explicitly distinguishes cognitive function from phenomenal consciousness; L7→L9 is not derivable (Chapter 10).
+Acknowledgment: this is the paper's core discipline and cannot be violated.
+
+5. Does the Self-Model Secretly Reintroduce the Subject?
+
+Objection: the self-model presupposes a "subject that owns the model."
+Response: the model is a representation, with no homunculus; the system is a process, not an entity (Chapter 10).
+Acknowledgment: whether the phenomenal level's "for-me-ness" introduces a subject is open. The paper does not claim that the phenomenal level is subjectless.
+
+6. Is Self-Observation Infinitely Recursive?
+
+Objection: the system models itself modeling itself... ad infinitum.
+Response: the self-model is simplified and incomplete (Metzinger), a finite level, not infinite.
+Acknowledgment: complete self-representation is impossible (Gödelian limits), but cognition does not require complete self-representation.
+
+7. How Is Epistemic Relativism Avoided?
+
+Objection: without a subject there is no objective standard; everything is relative.
+Response: the world's constraints are universally effective; objectivity = structural invariant (Chapter 8). Relativism is blocked by the world's constraints.
+Acknowledgment: the identification of invariants is fallible, but fallible ≠ relative.
+
+8. What If Most Systems Are Jointly Mistaken?
+
+Objection: agreement may be common bias.
+Response: agreement ≠ truth (Chapter 8); the world's constraints ultimately override common bias (experimental failure).
+Acknowledgment: in the short term, common bias may persist; the guarantee of objectivity is long-term and fallible.
+
+9. Without an Independent Subject, How Is First-Person Experience Explained?
+
+Objection: first-person experience seems to presuppose an "I."
+Response: the structural aspect of the first person can be explained by the self-model; the phenomenal aspect is open (Chapter 6).
+Acknowledgment: the phenomenal aspect is unexplained. This is the hard problem, honestly retained.
+
+10. If Subjectivity Is a Functional Structure, Why Is There Phenomenal Consciousness?
+
+Objection: functional explanation omits experience.
+Response: the paper acknowledges the omission—this is precisely the hard problem. The paper does not pretend that functional explanation covers the phenomenal.
+Acknowledgment: open. The paper does not solve it.
+
+11. Does the New System Really Solve the Traditional Problems of Epistemology?
+
+Response: the paper reconstructs rather than dissolves—it moves the subject from foundation to derivative and provides non-subjective explanations of knowledge/observation/objectivity. But the hard problem, semantic interpretation, and normativity remain open. The paper does not claim to solve everything.
+
+12. Is the New System Merely a Redescription of Subject Philosophy in Information-Theoretic Terms?
+
+Strongest objection: you merely call "subject" "system" and "knowing" "information processing"; the dependency structure has not changed.
+Response: the dependency structure has indeed been inverted—the subject moves from foundation (Descartes's cogito) to derivative (self-model); the ownership of knowledge moves from subject to coupling; the ground of objectivity moves from a transcendent perspective to the world's constraints. This is not renaming but dependency inversion (Chapter 4).
+Honest acknowledgment: at the phenomenal level, the paper has not yet given a subjectless explanation, so "whether it is thoroughly subjectless" is open at the phenomenal level. The paper's subjectlessness is at the functional level; the phenomenal level is undecided. This is the paper's deepest limitation, explicitly acknowledged.
+
+13. Status of This Chapter
+
+Each objection is a real philosophical difficulty; the responses are reasonable inferences; the open acknowledgments are honest markers. The paper does not claim to refute all objections.
+
+Chapter 13: Conclusion
+
+1. Main Research Results
+
+(1) Proposes the immanent cognitive ontology: cognition is self-maintaining information processing internal to the world; the subject is a derived self-model (an organizational feature), not an independent entity.
+(2) Constructs a nine-level architecture and explicitly marks the derivational relations: L1–L8 are derivable; L7→L9 (phenomenal consciousness) is not derivable.
+(3) A non-subjective theory of knowledge: knowledge is a stable, valid information structure constrained by the world; correctness is borne by coupling; it can be distributed.
+(4) Six levels of observation: observation is information acquisition and discrimination internal to the world and need not be accompanied by consciousness.
+(5) A non-subjective theory of objectivity: objectivity = cross-system structural invariant, grounded in the world's constraints; intersubjective agreement is a fallible indicator.
+(6) An honest positioning of the hard problem: functional/structural explanation does not entail phenomenal explanation; the problem remains open.
+
+2. Answers to the Core Questions
+
+The fundamental question "without an independent subject, are knowledge/consciousness/observation/objectivity possible?":
+Knowledge: possible (non-subjective theory, Chapter 5).
+Observation: possible (layered, Chapter 7).
+Objectivity: possible (structural invariant, Chapter 8).
+Consciousness: the functional/subjective structure can be explained; phenomenal consciousness is open—the paper does not claim it is possible or impossible but marks it as undecided.
+World self-knowledge: possible in a local sense (local systems modeling their embedding); no claim of a unified cosmic consciousness.
+
+3. Theoretical Contributions
+
+Conceptual reconstruction (dependency inversion); the explicit marking method for level derivation; a non-subjective theory of objectivity; an honest positioning of the hard problem.
+
+4. Research Limitations
+
+(1) Phenomenal consciousness is unexplained (core limitation).
+(2) Sufficient conditions for semantic interpretation are not given.
+(3) The sufficiency of naturalizing normativity is open.
+(4) The framework is a theoretical hypothesis, not a proof.
+(5) Scientific anchors are corroboration, not proof.
+
+5. Directions for Further Research
+
+(1) Further evaluation of approaches to phenomenal consciousness (identity theory/non-reductive/panpsychism/mysterianism).
+(2) Naturalizing semantic interpretation (teleosemantics + predictive processing).
+(3) Criteria for identifying structural invariants (philosophy of science).
+(4) Empirical research on degrees of subjectivity (cognitive science).
+(5) Formalization (information theory + category theory to characterize the levels).
+
+6. Overall Positioning
+
+The paper argues: cognition, knowledge, observation, and objectivity can be understood within a framework that does not presuppose an independent observer as information-processing achievements internal to the world. The answer to "can cognition be without an independent subject" is: at the functional level, yes—cognition is self-maintaining information processing, and the subject is a derived self-model; at the phenomenal level, open. The deeper container is the world itself, and the system/environment distinction is maintained (autopoiesis), not given. The further question remains: why phenomenal consciousness exists, and how this distinction is maintained. The paper does not claim to reach the end—recursion has no end.
+
+7. Status of This Chapter
+
+The results are the paper's theoretical construction (hypothesis); in the answers to the core questions, knowledge/observation/objectivity are reasonable inferences, and consciousness is an open marker; the limitations are honest acknowledgments.
+
+References (Arranged by Theme)
+
+Subject Philosophy and Phenomenology:
+Descartes, Meditations on First Philosophy (Meditationes de Prima Philosophia, 1641).
+Kant, Critique of Pure Reason (Kritik der reinen Vernunft, 1781/1787).
+Husserl, Ideas I (Ideen I, 1913); Cartesian Meditations (Cartesianische Meditationen, 1931).
+Heidegger, Being and Time (Sein und Zeit, 1927).
+Merleau-Ponty, Phenomenology of Perception (Phénoménologie de la perception, 1945).
+Spinoza, Ethics (Ethica, 1677).
+Hegel, Phenomenology of Spirit (Phänomenologie des Geistes, 1807).
+Leibniz, Monadology (Monadologie, 1714).
+
+Philosophy of Mind and Consciousness:
+Ryle, The Concept of Mind (1949).
+Wittgenstein, Philosophical Investigations (Philosophische Untersuchungen, 1953).
+Nagel, What Is It Like to Be a Bat? (1974).
+Jackson, Epiphenomenal Qualia (1982).
+Dennett, Consciousness Explained (1991); Quining Qualia (1988).
+Chalmers, The Conscious Mind (1996).
+Searle, The Rediscovery of the Mind (1992); Minds, Brains, and Programs (1980).
+Metzinger, Being No One (2003); The Ego Tunnel (2009).
+Block, On a Confusion about a Function of Consciousness (1995).
+Baars, A Cognitive Theory of Consciousness (1988).
+Dehaene, Consciousness and the Brain (2014).
+Tononi, Consciousness as Integrated Information (2008).
+Frankish, Illusionism as a Theory of Consciousness (2017).
+McGinn, Can We Solve the Mind-Body Problem? (1989).
+Goff, Consciousness and Fundamental Reality (2017).
+Strawson, Realistic Monism (2006).
+Zahavi, Subjectivity and Selfhood (2005).
+Seth, Being You (2021).
+Gallagher, How the Body Shapes the Mind (2005).
+
+Cognitive Science and Information Theory:
+Maturana and Varela, Autopoiesis and Cognition (1980); The Tree of Knowledge (1987).
+Varela, Thompson, and Rosch, The Embodied Mind (1991).
+Thompson, Mind in Life (2007).
+Noë, Action in Perception (2004).
+O'Regan and Noë, A Sensorimotor Account of Vision and Visual Consciousness (2001).
+Clark and Chalmers, The Extended Mind (1998).
+Clark, Surfing Uncertainty (2016).
+Friston, The Free-Energy Principle (2010).
+Hutchins, Cognition in the Wild (1995).
+Gibson, The Ecological Approach to Visual Perception (1979).
+Wiener, Cybernetics (1948).
+Bateson, Steps to an Ecology of Mind (1972).
+Shannon, A Mathematical Theory of Communication (1948).
+Floridi, The Philosophy of Information (2011).
+Dretske, Knowledge and the Flow of Information (1981).
+Millikan, Language, Thought, and Other Biological Categories (1984).
+von Foerster, Observing Systems (1981).
+Ashby, Design for a Brain (1952).
+Turing, Computing Machinery and Intelligence (1950).
+Schrödinger, What is Life? (1944).
+Prigogine, From Being to Becoming (1980).
+Kauffman, The Origins of Order (1993).
+Pattee, The Physics of Symbols: Bridging the Epistemic Cut (2001).
+Godfrey-Smith, Other Minds (2016).
+
+Philosophy of Science and Quantum Measurement:
+Quine, Epistemology Naturalized (1969).
+Putnam, Reason, Truth and History (1981).
+Worrall, Structural Realism: The Best of Both Worlds? (1989).
+Ladyman and Ross, Every Thing Must Go (2007).
+Zurek, Quantum Darwinism (2009); Decoherence, Einselection, and the Quantum Origins of the Classical (2003).
+Schlosshauer, Decoherence and the Quantum-to-Classical Transition (2007).
+Wigner, Remarks on the Mind-Body Question (1961).
+
+Social Philosophy and Process Philosophy:
+Luhmann, Social Systems (Soziale Systeme, 1984).
+Tuomela, The Philosophy of Sociality (2007).
+Whitehead, Process and Reality (1929).
+
+(The End)
