@@ -1,0 +1,1597 @@
+═══════════════════════════════════════════════════════════════════════════
+
+Relations Before Substances: The Possibility and Theoretical Construction of
+a Non-Substantialist Ontology — A Philosophical Inquiry into Stability,
+Boundaries, Individuals, and Matter
+
+═══════════════════════════════════════════════════════════════════════════
+
+[Conventions]
+
+This paper begins with "Feasibility Analysis and Argumentative Plan," which performs four preliminary tasks: (1) a philosophical feasibility analysis of the question; (2) a location of the most fundamental disagreement between substance ontology and relational ontology; (3) a determination of whether the hypothesis "relations are prior to substances" involves logical difficulties; and (4) an argumentative plan and chapter map. The eleven chapters of the main text follow, with references at the end.
+
+Every substantive claim in this paper is assigned a grade. The labels are used throughout and are not explained again:
+
+  [Theorem-level]  Provable within an explicitly specified formal system, or a textual fact accepted by scholarly consensus.
+  [Defensible inference]  Obtained by checkable reasoning from established premises, though the premises themselves may be contested.
+  [Working hypothesis]  A hypothesis proposed by this paper, not yet proven, and serving only an explanatory function.
+  [Unresolved]  A difficulty identified but not solved by this paper, explicitly acknowledged.
+
+When a technical term first appears, its original expression is supplied. Whenever the views of others are cited, three levels are distinguished: "the original author's claim," "secondary interpretation," and "inference of this paper." An inference of this paper is never presented as the original author's claim.
+
+
+═══════════════════════════════════════════════════════════════════════════
+Part Zero: Feasibility Analysis and Argumentative Plan
+═══════════════════════════════════════════════════════════════════════════
+
+0.1 A Fourfold Interrogation of the Question Itself
+
+Before examining "whether the world is composed of substances," we must examine "why we ask the question in this way." Without this step, any answer merely restates, within the framework presupposed by the question, one of its available variants.
+
+(1) Why do human beings pose the question "what is the world composed of?"
+
+The genealogical root of this question lies not in speculation but in action. A system that must grasp, cut, carry, and avoid in order to maintain its own existence needs to divide the continuous flux of sensation into operable units: this piece can be picked up, that strip must not be touched. The repeatable identification of units is a precondition of successful action. Thus "the world consists of separable things" is first of all a grammar of action, not an observational conclusion.
+
+A second root lies in language. The subject–predicate structure of Indo-European languages divides a sentence into "subject—predicate": the subject occupies the argument position, and the predicate states its properties. Aristotle elevated this grammatical structure into an ontological structure: substance (ousia / substance) is that which is "neither said of a subject nor present in a subject" (Categoriae 2a11–14). Here a crucial extrapolation of format occurs: the format of representation is taken for the format of being. This paper does not claim that this extrapolation must be mistaken—it may have hit the mark by accident—but it does claim that the extrapolation has never been independently tested. [Defensible inference]
+
+A third root lies in tracking. The human cognitive system must maintain reference to the same object across time; otherwise it cannot accumulate information about that object. Research on object files and location indexes in cognitive science shows that this tracking capacity is operative in infancy and takes priority over property recognition (Kahneman, Treisman & Gibbs 1992; Pylyshyn 1989; Spelke 1990). The feasibility of tracking is then read back as evidence that "what is tracked has an independent identity." This is a back-flow from operation to ontology: because I can keep pointing at it, it must be some independent thing.
+
+(2) What unproven assumptions does this question smuggle in?
+
+At least five:
+
+  Hypothesis 1  The "composition" metaphor: the world is like a building, built out of bricks. Hence it is reasonable to ask for basic units. But if the world is more like a vortex, a flame, or a weather system, "what is it composed of" is a badly formed question—a vortex is not "composed of" water; water is merely the pattern-bearer through which it maintains itself.
+  Hypothesis 2  The bearer assumption: properties must attach to some bearer; otherwise "red" has nothing to hang on.
+  Hypothesis 3  Separate representation implies independent existence: if something can be represented in thought on its own, it is taken to be capable of existing on its own. Descartes's definition of substance is the extreme form of this assumption.
+  Hypothesis 4  Counting precedes units: we assume that "how many" is an objective question, and therefore that units must be given in advance.
+  Hypothesis 5  The binary format of relations: a relation is represented as "a line between two already-positioned terms," so the terms must precede the line.
+
+The key judgment of this paper is that Hypothesis 5 is the real source of all the difficulties, and that Hypothesis 5 is an assumption about the format of representation, not an assumption about the world. This will be developed in 0.3.
+
+(3) To what extent are these concepts constrained by human cognitive structure?
+
+Three strengths of constraint must be distinguished; otherwise the argument slides toward the cheap conclusion that "everything is a cognitive construction":
+
+  Weak constraint (replaceable): the grain of units, the drawing of boundaries, borderline cases of classification. These vary with resolution and purpose; this paper acknowledges their cognitive relativity.
+  Medium constraint (transferable but non-cancellable): tracking, distinction, the inside/outside divide. Any finite information-processing system must perform some version of these operations, but the concrete implementation may differ entirely.
+  Strong constraint (non-cancellable): distinguishability itself. If a system cannot distinguish anything, it cannot process any information.
+
+A common argumentative route is this: first show that individuation, temporal location, spatial proximity, causal arrows, the subject, and identity are all cognitive operations, and then infer ontological non-substantialism. This paper must reject that leap. Such conclusions fall mostly at the level of weak and medium constraints, and "individuation is our operation" and "the world contains no independent individuals" are two propositions; the former does not entail the latter. Using the former as the latter is the most common untested leap in relationism. One task of this paper is to mark that leap and not repeat it. [Methodological self-discipline of this paper]
+
+(4) Finding a breakthrough from within the question
+
+The breakthrough consists in rewriting the functional position of the word "substance." The traditional question is: "What are the basic units of the world?" This paper instead asks: "How is the distinguishability of the world maintained?"
+
+This rewrite is not an evasion; it replaces a noun-question with a verb-question. Once the question becomes "how is it maintained," "substance" moves from the position of the answer to the position of the explanandum: substance is no longer what explains stability, but the name of that whose stability needs to be explained. The whole task then becomes: can the mechanism maintaining distinguishability be explained without introducing a bearer?
+
+This is where the feasibility of this paper lies: the question is not unmanageable, but it must be reformulated in order to be manageable. The original formulation, "relations are prior to substances," is literally indefensible (see 0.3); the reformulated thesis is defensible (see 0.4).
+
+
+0.2 Where Does the Most Fundamental Disagreement Lie between Substance Ontology and Relational Ontology?
+
+The received opinion is that the disagreement concerns "whether the basic material of the world is things or connections." This paper holds that this description is too coarse: it bundles five separable commitments into one package, so that each side attacks a straw man of the other.
+
+This paper decomposes traditional substance ontology into five independent commitments:
+
+  S1  Substratum: properties require an intrinsic bearer.
+  S2  Intrinsic nature: what something is can be determined apart from all external relations.
+  S3  Ontological independence: a concrete thing can exist without depending on any other concrete thing.
+  S4  Identity bearer: identity across time is guaranteed by the substance itself, not by relational continuity.
+  S5  Priority: substance is the ontologically more basic level, and relations are derivative.
+
+These five are not logically equivalent. They can be checked one by one:
+
+  — Spinoza accepts S1, S2, S3, and S5, but makes a major revision to S4: the identity of individual things is absorbed into the modal differentiation of the one substance (Ethica, Part I, definitions 3–5, propositions 1–15).
+  — Leibniz accepts S1, S3, and S5, but nearly abandons the "separable determination" version of S2: all predicates of a monad are internal to its concept, but relations among monads are ideal rather than real interactions (Monadologie §§1–7, 18, 56). This is a "windowless substantialism," and it shows that substantialism does not necessarily commit itself to real external relations.
+  — Kant accepts S1 and S4 as conditions of empirical objects, but rejects the dogmatic versions of S3 and S5: substance is a category of the understanding, whose objective validity is restricted to possible experience (Kritik der reinen Vernunft, First Analogy of Experience, A182/B224). Kant's substantialism is therefore transcendental rather than ontological.
+  — Whitehead is usually assigned to the relational/process camp, but his "actual entity" (actual entity / actual occasion) is a self-constituting subject of prehension, possessing intrinsic self-enjoyment and concrescence. What he rejects is the static-bearer version of S1 and the enduring-substance version of S4, while retaining some version of S2 and S3. Reading Whitehead as "having eliminated substance" is inaccurate. [Defensible inference, based on the categorial scheme of Process and Reality]
+
+This yields this paper's location of the "most fundamental disagreement":
+
+  The disagreement is not about "whether there are relations," but about "whether the binding force of relations requires an unconstrained residual item to bear it."
+
+The real core of substantialism is not "there are things," but "there must be a residual item whose determination does not derive from relations." That residual item is S2. As long as S2 holds, S1, S4, and S5 follow almost automatically; once S2 is weakened, the other four can be rewritten one by one without wholly abandoning the intuition that "the world has structure and distinguishable items."
+
+This paper therefore targets S2 precisely, rather than opposing "substance" in general. This makes the critique fair: substance ontology has genuine explanatory advantages in accounting for the attribution of properties, the bearing of change, the units of counting, and the persistence of everyday objects. This paper will acknowledge these advantages one by one in Chapter Two, and in Chapter Ten will acknowledge that some of them cannot be fully replaced. [Methodological commitment]
+
+
+0.3 Does "Relations Are Prior to Substances" Involve Logical Difficulties? Four Determinations
+
+Determination 1: The relata objection—partially valid, but valid in a different way from the usual understanding.
+
+The standard form of the objection: a relation is a many-place predicate R(x, y); a predicate requires arguments; arguments must be determinate terms; therefore relations logically presuppose relata; therefore "only relations, no terms" is a category mistake.
+
+This paper acknowledges that this reasoning is valid within the standard first-order predicate format. But what it proves is that "our standard formal systems require arguments," not that "the world requires bearers." Between these two there is an unargued equals sign. Reading the argument-requirement of a formal system as the bearer-requirement of ontology is precisely a replay of Hypothesis 5 in 0.1.
+
+Yet this paper must remain self-disciplined: pointing out that "the objection proves only a formal constraint" is not the same as proving that the world has no bearers. The latter is a strong assertion this paper has no right to make (this is precisely the leap marked in 0.1(3)). The correct conclusion is therefore a weaker but genuine negative result:
+
+  [Defensible inference] The relata objection is insufficient to establish substance ontology. At most it establishes that "any formalizable theory of relations requires positions," and "position" is not the same concept as "intrinsic bearer."
+
+This yields the first original distinction of this paper:
+
+  Positional relata: distinguishable sites within a structure, whose entire determination derives from the structure itself.
+  Substratal relata: bearers possessing an intrinsic nature that does not derive from the structure.
+
+The relata objection is ineffective against the former and effective against the latter. What traditional substance ontology really requires is the latter. The dispute can therefore be made precise: what non-substantialism seeks to eliminate is substratal relata, not positional relata. A non-substantialism that eliminates positions (some strong versions of structural realism are read this way) is indeed self-contradictory; a non-substantialism that eliminates bearers is not. This paper holds the latter.
+
+Determination 2: Bradley's regress—valid for "relation as term," invalid for "relation as constraint."
+
+Bradley's argument: if R relates a and b, then R must relate both a and b; hence R₁ is needed to relate R to a, and R₂ to relate R to b, and so on indefinitely (Appearance and Reality, 1893, chs. 2–3). Russell responds with the external-relations view, arguing that the regress is not vicious (The Principles of Mathematics, 1903, ch. 26, "Asymmetrical Relations," §§212–216; also ch. 9, §99).
+
+This paper proposes a clearer distinction by which to adjudicate the matter:
+
+  Relation-as-term: a relation is treated as a third inhabitant of the world, alongside a and b. Here the regress is vicious, because every new inhabitant requires a new connection.
+  Relation-as-constraint: a relation is not an inhabitant but a restriction on possible configurations. A constraint does not need another constraint to "attach" it to what it constrains, just as a grammatical rule does not need another rule to connect the rule to a sentence.
+
+[Defensible inference] Under this paper's type choice of placing relations at the level of constraints, Bradley's regress does not start. It must be noted that this is a type choice, not a proof that Bradley made a logical error; an opponent may still choose to place relations at the level of instances and accept the regress. The cost is that this paper must abandon the claim that "a relation is a kind of entity" and instead say that "a relation is a limiting structure of modes of existence." This paper accepts that cost and regards it as the precise form that a "relation-generative ontology" should take.
+
+Determination 3: Covert re-substantivalization—the risk is real, and this paper is highly exposed to it.
+
+Terms such as "relational structure," "relational network," and "stable pattern" are easily treated as names of new substances. The test must be explicit; otherwise the commitment is merely verbal. This paper offers three operational tests:
+
+  T1  Replaceability test: if removing a candidate item from the structure still allows the structure to regenerate the same position, then it is not a bearer.
+  T2  Intrinsic-determination test: if all the determinations of a candidate item can be given by the structure, then it has no S2 residue.
+  T3  Tracking test: if the cross-temporal identity of a candidate item can be maintained only by external tracking operations, then it is not an S4 bearer.
+
+In Chapter Nine this paper will apply these three tests to each of its core concepts, and in Chapter Ten it will acknowledge that the "constraint system" itself risks becoming a new substance, and that this paper offers only a mitigation, not a solution. [Unresolved, explicitly acknowledged]
+
+Determination 4: The identity circle—valid unless "logical circle" and "dynamical closure" are separated.
+
+Objection: if an individual is a "persisting relational structure," then "persisting" already presupposes identity; explaining identity by identity is circular.
+
+This paper's response is not to deny the circle but to distinguish two questions: the definitional circle, and the failability of a maintenance relation.
+
+  Definitional circle: A is defined by B, and B by A, so neither has independent content.
+  Dynamical closure: a network of processes produces the components required to maintain that network, and the existence of the components in turn depends on the network. This is not a definition but a process that can fail.
+
+Autopoiesis theory provides a precise model of the latter (Maturana & Varela 1980; Varela 1979). On this basis this paper claims that the identity of an individual is not defined but maintained; maintenance is a fact that can fail in time. But it must immediately be admitted that this claim does not eliminate the definitional circle. The circle "the individual is specified by closure, while the identification of closure depends on tracking the individual" still exists; it is merely no longer an empty definition that excludes no possibility, but an empirically substantive, failable organizational process. How the definitional circle is to be handled is deferred to Chapters Five and Seven. [Working hypothesis; its explanatory power will be tested in Chapters Five and Seven]
+
+Overall determination: the original proposition "relations are prior to substances" is literally indefensible; the proposition reformulated through the above four determinations is defensible, but at an explicit cost and with at least two unresolved difficulties. The thesis is therefore feasible, on condition that strong relationism is abandoned and weak non-substantialism accepted.
+
+0.4 Restating the Core Thesis and a Statement of Originality
+
+The thesis this paper ultimately defends is not the literal reading of its title, but the following:
+
+  Thesis (the constraint–position thesis): there is no bearer in the world possessing an intrinsic nature that does not derive from a relational structure; what is usually called a substance is a positional bundle within a constraint system, whose recognizability is maintained by organizational closure and whose objectivity is guaranteed by cross-cut invariance.
+
+  Counter-thesis (a part this paper also acknowledges): the constraint system itself requires an item more primordial than relations—distinguishability. Distinguishability is neither a substance nor a relation; it is the condition under which relations are possible. Therefore the pure relationism examined by this paper—one that acknowledges only relations and no non-relational condition—is false.
+
+This yields the most important honest conclusion of this paper:
+
+  Non-substantialism is defensible; pure relationism is indefensible.
+
+The title retains "relations before substances" because it marks the starting point of the thought experiment; but the main text will show that the starting point is not the destination, and that the shape of the destination differs from that of the starting point. This is not a departure from the starting point but a rule of honesty this paper sets for itself: it does not follow that, because the initial hypothesis gives priority to relations, the conclusion must be that substances do not exist.
+
+Statement of originality (an honest acknowledgment of inheritance):
+
+This paper does not begin from zero. It explicitly inherits: Simondon's "individuation precedes the individual" and his notion of pre-individual being (Simondon 1958/2005); Cassirer's shift from the substance concept to the function concept (Cassirer 1910), though this paper transforms it from an epistemological proposition into an ontological one and marks the cost of that transformation; Whitehead's process categories; the structural-realist argument that "relations do not require an intrinsic bearer" (Ladyman 1998; French & Ladyman 2003) and its critics (Psillos 2001); Smith and Varzi's fiat / bona fide distinction (Smith & Varzi 2000); and the organizational closure of autopoiesis theory.
+
+This paper claims six incremental contributions, and only these six:
+
+  C1  Decomposing substantialism into the five separable commitments S1–S5 and locating the target precisely at S2, thereby making the critique fair and the alternative testable item by item.
+  C2  The distinction between positional relata and substratal relata, on which basis the relata objection receives a new adjudication: the objection is valid but aims at the wrong target.
+  C3  The distinction between relation-as-term and relation-as-constraint, on which basis Bradley's regress is adjudicated, together with the non-vicious argument that "a constraint does not need another constraint."
+  C4  The tripartition of stability (fixed-point, dynamical, structural) and the definition "stability = invariance under transformation"; boundary = threshold band of coupling asymmetry; individual = trackable positional bundle of organizational closure; materiality = resistance to reconfiguration; objectivity = cross-cut invariance. The first four share one "transformation–invariant" analytical format, yielding a methodological unity rather than four parallel metaphors; objectivity is the test condition of that format.
+  C5  The three tests for covert re-substantivalization (T1–T3), the failability criterion, and the occurrence/counting distinction; while acknowledging that these tests are necessary rather than sufficient.
+  C6  The domain argument: using a filtering model to show that pure relationism requires a non-relational residue; its conclusion is conditional rather than an unconditional proof.
+
+What is not a contribution of this paper: relational ontology itself, process ontology, structural realism, individuation theory, the concept of organizational closure, weak discernibility, and the fiat / bona fide distinction. All have clear predecessors.
+
+
+0.5 Argumentative Plan and Chapter Map
+
+Method: conceptual analysis + thought experiment + formal model + immanent critique. No conclusion from physics is used as an ontological proof; physics and mathematics appear only as formal models, and each appearance is accompanied by a statement of its scope.
+
+Chapter map (each chapter states "the proposition to be established—the means of argument—the failure condition"):
+
+  Chapter One: Introduction
+    To establish: the precise form of the problem and the rules of self-discipline of this paper.
+    Means: turning the fourfold interrogation into conclusions; defining core concepts; stratifying the state of research (not listing it).
+    Failure condition: if the word "relation" remains equivocal throughout the text, the whole paper fails.
+
+  Chapter Two: Traditional Substance Ontology and Its Theoretical Basis
+    To establish: the textual sources and separability of S1–S5; the three genuine explanatory advantages of substantialism.
+    Means: textual analysis of primary works (Aristotle, Descartes, Spinoza, Leibniz, Kant).
+    Failure condition: if the five thinkers are written as holding one position, or if Kant is misread ontologically.
+
+  Chapter Three: The Philosophical Foundations of Relational Ontology
+    To establish: there are at least six non-equivalent versions within the relational camp, which must be distinguished; the phenomenological line of inquiry lies at the experiential level and cannot be directly upgraded into an ontological proof.
+    Means: contrast among process theory (Whitehead, Bergson, Rescher, Seibt) / structural realism (Ladyman, French, Esfeld) / individuation theory (Simondon) / function-concept theory (Cassirer) / differential ontology (Deleuze); the sequential borrowing and limits of phenomenology (Husserl, Heidegger, Merleau-Ponty).
+    Failure condition: if Whitehead and Simondon are treated as holding the same claim, or if intentionality is read directly as an ontological relation.
+
+  Chapter Four: From Substance Priority to Relation Priority: The Transformation of the Basic Hypothesis
+    To establish: C2, C3, and C6; the formal statement of the constraint–position thesis; the residual cost of pure relationism.
+    Means: semantic restatement of the relata objection; the position/bearer distinction; a consistency note on the Yoneda lemma; the domain argument; a type-distinction adjudication of the regress.
+    Failure condition: if a formal model is treated as an ontological proof, or if the residue of the domain argument is concealed.
+
+  Chapter Five: Relational Structure and the Generation of Stability
+    To establish: stability = invariance under transformation; the tripartition of stability; organizational closure is not circular.
+    Means: the formal distinction among fixed points, attractors, and structural stability; a re-reading of the Ship of Theseus.
+    Failure condition: if "dynamic stability" is merely a rhetorical substitution for "invariance."
+
+  Chapter Six: Relational Structure and the Formation of Boundaries
+    To establish: boundary = threshold band of coupling asymmetry; boundaries have thickness, permeability, and mobility; inside and outside are relative positions.
+    Means: a relational reconstruction of fiat / bona fide boundaries; the argument for the two-sidedness of interfaces.
+    Failure condition: if a boundary is ultimately still defined as "a surface between two things."
+
+  Chapter Seven: Relational Structure and the Generation of Individuals
+    To establish: individual = trackable positional bundle of organizational closure; identity is guaranteed by maintenance rather than by a bearer.
+    Means: analysis of individuation processes; difference handled by weak discernibility; response to the circularity charge.
+    Failure condition: if the distinction of individuals ultimately appeals to an unrelationalizable "this one."
+
+  Chapter Eight: Relational Structure and the Mode of Existence of Matter
+    To establish: materiality = resistance to reconfiguration; objectivity = cross-cut invariance.
+    Means: relational restatement of matter and energy, space-time, and change; a steelman and response to the charge "this is anti-realism."
+    Failure condition: if objectivity is smuggled in as "everyone agrees."
+
+  Chapter Nine: The Systematic Construction of a Relation-Generative Ontology
+    To establish: item-by-item testing of the six propositions; unified explanation; the T1–T3 self-check.
+    Means: axiomatic statement; consistency check; a table comparing explanatory power with substantialism.
+    Failure condition: if any core concept fails T2.
+
+  Chapter Ten: Objections and Theoretical Limits
+    To establish: the strongest form of ten objections and an item-by-item adjudication; explicit unresolved items.
+    Means: steelman first; distinguishing solved / mitigated / unresolved.
+    Failure condition: if a difficulty is dissolved by definition rather than genuinely addressed.
+
+  Chapter Eleven: Conclusion
+    To establish: item-by-item answers to the ten questions of 0.1; contributions and limits; the next deeper container.
+
+Scope statement: the main text (Part Zero through Chapter Eleven) is approximately 25,000 words. It does not claim to exhaust the literature on relational ontology, to solve all versions of the relata problem, or to provide a complete scientific ontology that can directly replace substantialism. Whatever falls short is marked in Chapter Ten.
+
+
+0.6 Glossary of Core Terms
+
+  Substance: an entity satisfying S1–S5. This paper uses the word in its "traditional sense."
+  Substratum: the intrinsic bearer of properties, whose nature does not derive from relations; the holder of S2.
+  Relation: this paper strictly takes the "constraint" sense, i.e., a restriction on possible configurations, not the sense of "a third term."
+  Relational structure: a constraint system and the configuration space it allows.
+  Position: a distinguishable site within a structure, whose determination derives entirely from the structure.
+  Positional bundle: a set of positions tracked through time.
+  Organizational closure: the causal closure in which a network of processes produces the components required to maintain itself.
+  Invariant: a structural feature that remains unchanged under a given family of transformations.
+  Cut: a term of this paper, referring to the operation by which a cognitive system distinguishes within a continuous flux.
+  Cross-cut invariance: a quantity or structure that remains unchanged under different cognitive cut schemes.
+  Distinguishability: the ultimate residual primitive acknowledged by this paper, neither substance nor relation.
+  Resistance to reconfiguration: the measure of the cost required to change a relational configuration; used by this paper to explain materiality.
+
+═══════════════════════════════════════════════════════════════════════════
+Chapter One: Introduction
+═══════════════════════════════════════════════════════════════════════════
+
+1.1 Research Background and the Formulation of the Problem
+
+The background of this paper is not a scholarly gap but an untested cognitive premise. On almost every occasion human beings assume by default that the world consists of independently existing things with fixed properties and clear boundaries, and that relations are connections subsequently established among those things. This default is so thorough that it never appears as a hypothesis but as a "fact." Systematic challenges to it have always existed in the history of philosophy—from Leibniz's ideality of relations, to Cassirer's function concept, to Whitehead's concrescence, to Simondon's individuation, to contemporary structural realism—but these challenges have never become common sense. The reason may not be argumentative failure; it may be the inertia of the format of questioning itself.
+
+This paper suspends that premise and replaces it with a thought experiment: suppose there are no independent things, only changing relations; relations are not lines between two already-positioned terms, but a mode of existence more basic than things.
+
+The status of this hypothesis must be stated immediately: it is the initial setting of a thought experiment, not the conclusion of this paper, and not a truth presupposed by this paper. What this paper tests is precisely whether this setting can be developed consistently, and what remains after it is developed.
+
+The ten questions this paper faces are reorganized by their logical function into three groups rather than listed in parallel:
+
+  [Generative group] If there are no substances, how are stability, boundaries, individuals, and matter generated?
+    —These four questions demand constructive answers: a mechanism must be given; it is not enough to say that "they are expressions of relations."
+  [Foundational group] Do relations themselves require a foundation? Does a relation between relations lead to an infinite regress? Do relations depend on prior entities?
+    —These three questions demand foundational answers: regress and grounding must be handled, or the theory hangs in the air.
+  [Meta-group] In what does change occur? Can a stable structure still be called a substance? Can reality be explained without reintroducing substances?
+    —These three questions demand self-examination: the theory must test whether its own vocabulary betrays its own claims.
+
+There is a strict order of dependence among the three groups: if the foundational group fails, any construction in the generative group is idle; if the meta-group fails, all the results of the generative group are canceled by covert re-substantivalization. The chapter order follows this dependence: Chapter Four handles the foundational group, Chapters Five through Eight the generative group, and Chapters Nine and Ten the meta-group.
+
+1.2 Significance of the Study
+
+Theoretical significance: this paper does not attempt to prove that substances do not exist, but to determine how much irreplaceable work the concept of substance actually does in explanation. If the answer is "very little," substantialism is an omissible redundancy; if the answer is "a great deal," non-substantialism must acknowledge its limits. Both results are valuable knowledge. This is precisely what distinguishes this paper from promotional relational ontology.
+
+Methodological significance: this paper provides a reusable diagnostic procedure—identifying "the extrapolation from the format of representation to the format of being." This procedure is not limited to ontology; it can also be applied to time, space, causation, and the subject. What is special about this paper is that it applies the procedure to itself: does the vocabulary of relational ontology also extrapolate some format? The T1–T3 self-check in Chapter Nine is designed for this purpose.
+
+Practical concern (stated cautiously, without overextension): in several contemporary fields, "where the boundary of an individual lies" has become a practical difficulty rather than a speculative game—the boundary between individuals and communities in ecosystems, the boundary between life and non-life, the boundary of personal identity under memory intervention, and the conditions under which an artificial intelligence system counts as a persisting subject. This paper does not answer these questions, but provides a conceptual toolbox that does not presuppose independent individuals. It does not claim that this toolbox has been proven superior to existing tools. [Working hypothesis]
+
+1.3 Defining Core Concepts: Four Ambiguities That Must First Be Separated
+
+(1) Three senses of "relation"
+
+  R-logical: a many-place predicate or a set of ordered pairs. This is relation in the formal sciences, used in this paper's formal models.
+  R-cognitive: the operations of distinction and connection performed by a cognitive system.
+  R-ontological: a constraint structure in the world that is valid independently of cognition. The main claims of this paper use this sense.
+
+The three senses must not be conflated. The most important self-discipline of this paper is: one must not infer R-ontological conclusions directly from R-cognitive conclusions. For example, propositions such as "individuation is an operation" and "identity is tracking" belong to R-cognitive; if this paper is to assert R-ontological claims, it must provide a separate argument. Chapter Four undertakes that task.
+
+(2) Four senses of "prior"—the most crucial definition in this paper
+
+  P1  Logical priority: not presupposing the other in definition.
+  P2  Ontological priority: an asymmetry in relations of existential dependence, where one side depends on the other and not vice versa.
+  P3  Constitutive priority: what something is, is determined by the other.
+  P4  Explanatory priority: the other comes first in the order of explanation.
+
+Adjudication:
+
+  — In the P1 sense, "relations are prior to substances" is false. In the standard predicate format, relations presuppose arguments; this is a formal fact, and this paper does not dispute it.
+  — In the P2 sense, this paper holds a weak version: bearers depend on constraint structures, while constraint structures do not depend on any particular bearer; but constraint structures depend on distinguishability, so P2 is not unconditional.
+  — In the P3 sense, this paper holds the strong version: this is this paper's real claim. What an individual is, is entirely determined by its position in a constraint system, with no S2 residue.
+  — In the P4 sense, this paper holds a methodological version: first explain the maintenance of stability, then introduce "substance" as the explanandum.
+
+Thus the title "relations before substances" should be read as P3 (strong) + P2 (weak) + P4 (methodological), and explicitly not as P1. Any later argument in this paper that is read as a P1 claim is a misreading; and if this paper anywhere slides toward P1, that is an error of this paper, to be self-checked in Chapter Ten. [Methodological self-discipline]
+
+(3) Five commitments of "substance"
+
+Following S1–S5 from 0.2, this paper uses "substance" in its "traditional sense," i.e., that which simultaneously satisfies S1–S5. Anything satisfying only one or two of them is explicitly called a "weak substance" or a "positional bundle," not a substance. This terminological discipline is the first gate against covert re-substantivalization.
+
+(4) Two readings of "stability"
+
+  Thin reading: any recognizable persistence. Under this reading "stability" is almost everywhere, and its explanatory power is weak.
+  Thick reading: persistence that preserves an organizational form under perturbation. Under this reading "stability" is a substantive, failable fact.
+
+This paper uses the thick reading throughout and gives its formal characterization in Chapter Five. Wherever this paper uses "stability" while actually employing only the thin reading, that is a slide, to be self-checked in Chapter Ten.
+
+1.4 The State of Research: Layered by Problem, Not Listed by School
+
+(1) Can relations lack a bearer? The core debate in the analytic tradition
+
+Structural realism was proposed by Worrall (1989) as a middle path between scientific realism and anti-realism, and was later distinguished by Ladyman (1998) into epistemic and ontic versions. The ontic version (ontic structural realism, OSR) holds that structure is fundamental and that objects are derivative or eliminable; French and Ladyman (2003) use quantum indistinguishable particles as a formal model to argue that "relations do not require an intrinsic bearer." The main criticism comes from Psillos (2001): structure must be "the structure of something"; relations without terms are unintelligible. Esfeld and Lam (2008) propose a moderate version, acknowledging that relations and relata are equally fundamental, with relata retaining only numerical identity.
+
+This paper's position: it accepts Psillos's criticism of "eliminating positions" and rejects his extension of it to "eliminating bearers." This distinction (C2) is the specific point at which this paper intervenes in the debate. At the same time, this paper keeps its distance from OSR: OSR is naturalized metaphysics, and its arguments depend heavily on physics; this paper does not use physics as proof, so its argument must be purely philosophical. This is both a limitation and a division of labor.
+
+(2) Can process replace substance? Process ontology
+
+Whitehead (1929) reconstructs existence through actual entities and concrescence; Bergson opposes spatialized time with durée; Rescher (1996) systematizes process metaphysics; Seibt's general process theory handles process individuation through "free processes" and non-transitive parthood. This paper's judgment: process ontology is not equivalent to relational ontology. Whitehead's actual entity is still a self-constituting subject with intrinsic nature; reading it as "relations before substances" is a misreading. This paper borrows its "priority of process" but not its "category of subjectivity."
+
+(3) Can individuation precede the individual? The Continental lineage
+
+Simondon (1958/2005) holds that individuation precedes the individual, that being is pre-individual and metastable, and that individuation occurs through transduction. He is the predecessor closest to this paper. Cassirer (1910) holds that scientific concepts shift from the substance concept to the function concept, but his thesis concerns the methodology of concept formation, not ontological elimination. Deleuze (1968) opposes difference that presupposes identity with difference in itself. This paper borrows Simondon's order of genesis, Cassirer's mode of determination, and Deleuze's claim that difference does not presuppose identity, but the three cannot be merged into one position.
+
+(4) Can boundaries be de-substantivalized? Mereology and boundary theory
+
+Smith and Varzi (2000) distinguish fiat boundaries (drawn by convention) from bona fide boundaries (grounded in physical discontinuity). This distinction is crucial for this paper: it shows that "there is an objective version of boundaries" does not entail that "a boundary is a surface between substances." Chapter Six will argue that bona fide boundaries can themselves be relationally restated as coupling discontinuities.
+
+(5) Can stability maintain itself? Systems and autopoiesis
+
+Bertalanffy's general systems theory, Laszlo's systems philosophy, and Bunge's systemism provide the category of "system"; Maturana and Varela's (1980) autopoiesis provides a precise model of organizational closure. This paper borrows organizational closure to explain the self-maintenance of stability, but makes clear that autopoiesis is a biological theory, which this paper abstracts into a formal model without taking its empirical truth as a premise.
+
+1.5 Research Questions and Hypothesis
+
+Main question: without introducing substratal relata, can stability, boundaries, individuals, and matter be explained consistently?
+
+Six sub-questions and their failure conditions:
+
+  Q1  Can stability be defined as invariance under transformation without appealing to an enduring bearer?
+      Failure condition: if "invariance" itself requires an unchanging bearer to "hold" it.
+  Q2  Can a boundary be defined as coupling asymmetry without appealing to two prior substances?
+      Failure condition: if "coupling" requires two coupled parties in advance.
+  Q3  Can an individual be defined as a positional bundle of organizational closure without falling into a definitional circle?
+      Failure condition: if the identification of closure itself requires a prior individual.
+  Q4  Can matter be defined as resistance to reconfiguration without losing objectivity?
+      Failure condition: if resistance is merely a subjective feeling of ease or difficulty.
+  Q5  Does a constraint structure require a foundation? If so, is that foundation still a substance?
+      Failure condition: if the ultimate foundation has an S2 residue.
+  Q6  Does the theoretical vocabulary covertly reintroduce substances?
+      Failure condition: if any core concept fails T1–T3.
+
+Research hypothesis (consistent with 0.4): non-substantialism is defensible; pure relationism, in the versions examined here, is indefensible.
+
+1.6 Research Method
+
+  1. Conceptual analysis: decomposing commitments (S1–S5), distinguishing ambiguities (the three senses of R, the four senses of P, thin and thick stability).
+  2. Thought experiment: as a testing device, not as evidence. Conclusions of thought experiments are always labeled [Working hypothesis] or [Defensible inference], never as fact.
+  3. Formal models: the Yoneda lemma in category theory, structural stability in dynamical systems, organizational closure. Each use is accompanied by the self-limitation "what this model does not prove."
+  4. Immanent critique: testing itself with T1–T3; testing opponents with steelmen.
+  5. Textual analysis: distinguishing the original author's claim, secondary interpretation, and inference of this paper.
+
+1.7 Scope and Limits
+
+  — This paper is a study in philosophical ontology, not a paper in the philosophy of physics, and it does not adjudicate interpretations of quantum mechanics.
+  — This paper does not deal with relational concepts in value theory, ethics, or political philosophy, although they are relevant.
+  — This paper does not claim to provide a complete formal axiomatic system; the axiomatization in Chapter Nine is semi-formal, and its consistency check is a conceptual check rather than a model-theoretic proof. This limit must be stated explicitly.
+  — The discussion of "matter" here is confined to ontological categories and does not provide a scientific theory of material structure.
+  — This paper acknowledges at least two structural unresolved difficulties (the risk of re-substantivalizing the constraint system, and the foundational status of distinguishability); see Chapter Ten.
+
+1.8 Structure of the Paper
+
+Chapter Two decomposes the commitments of substantialism and acknowledges its advantages; Chapter Three distinguishes six non-equivalent versions within the relational camp and handles the phenomenological lineage; Chapter Four completes the transformation of the basic hypothesis, adjudicates two core objections, and conditionally supports the counter-thesis through the domain argument; Chapters Five through Eight respectively construct relational explanations of stability, boundaries, individuals, and matter; Chapter Nine provides a systematic construction and self-check; Chapter Ten addresses ten objections and marks what is unresolved; Chapter Eleven concludes and points to the next deeper container.
+
+═══════════════════════════════════════════════════════════════════════════
+Chapter Two: Traditional Substance Ontology and Its Theoretical Basis
+═══════════════════════════════════════════════════════════════════════════
+
+This chapter does not offer a doxographical survey. Its task is to extract the five commitments S1–S5 from primary texts, test their separability, fairly acknowledge the explanatory advantages of substantialism, and locate its internal difficulties. The core diagnosis of this chapter is an original observation claimed by this paper:
+
+  The concept of substance is a bundled solution to the "task of determination" and the "task of bearing."
+
+The task of determination answers "what is this?" (ti esti); the task of bearing answers "what remains through change?" (hypokeimenon). These two tasks are logically distinct, yet are borne by one concept. The whole constructive opportunity of this paper lies in this: the two tasks can be borne by different mechanisms—determination by position, bearing by organizational closure. If this separation works, substance is not refuted but disassembled and redistributed. This is more precise, and more honest, than "substance does not exist." [Defensible inference]
+
+2.1 The Philosophical Origin of the Concept of Substance: A Double Extrapolation from Grammar and Action
+
+The Greek word ousia carries both the sense of "what it is to be" and the sense of "possessions, property." The latter sense reveals the root in action: a substance is first of all "the share that can be possessed and disposed of." The former sense reveals the root in determination: a substance is what makes a thing the thing it is. Aristotle fused the two senses in one word, so that "a disposable share" and "what it is to be" were taken as the same thing.
+
+The Categoriae defines primary substance by a double negation: "neither said of a subject nor present in a subject" (2a11–14). Note the purely grammatical character of this definition: it defines ontological status by a position in the subject–predicate relation. This is the earliest and most authoritative version of Hypothesis 5 in 0.1. This paper does not claim that this extrapolation must be mistaken, but it does claim that it has never been independently tested, and that it has borne the entire weight of the following two thousand years.
+
+2.2 Aristotle: The Internal Crack in the Bundle
+
+(1) The displacement of primary substance. In the Categoriae, primary substance is "this one" (tode ti): an individual human being, an individual horse. Book Z of the Metaphysica, by contrast, gives priority to form (eidos), and Z.1 reduces "what is being?" to "what is substance?" (1028a10–31). This displacement is not a detail: it means that the task of determination overwhelms the task of bearing—what is truly real is no longer the disposable share, but the structure that makes that share what it is. This paper regards this as the first slide within substantialism toward "the priority of structure," although Aristotle himself would never accept this description. [Inference of this paper, not the original author's claim]
+
+(2) The stripping argument and the emptiness of the bare substratum. Z.3 (1029a) imagines stripping away all determinations of a thing: length, breadth, depth, color, properties. What remains? If pure matter remains, it has no determination at all, and is therefore unknowable and cannot be "this one." Aristotle's conclusion is that pure matter is insufficient to serve as substance.
+
+This paper extracts a conclusion crucial to the whole argument:
+
+  In its most rigorous self-reflection, substantialism has already discovered that the "pure bearer" is an empty limit-concept.
+
+A bearer with no determination cannot be individuated, known, or counted. Therefore, if substantialism is to work, the bearer must already carry determinations—and these determinations must come either from form (internal) or from relations (external). Aristotle chooses the former and thus retains S2. This paper chooses the latter and thus abandons S2. The fork in the road lies here, not in "whether there are substances." [Defensible inference]
+
+(3) The triadic structure of change. Physics I.7 analyzes change through bearer, privation, and form: change must have something that persists, or "change" cannot be spoken of. This is the classic answer to the meta-group question "in what does change occur?", and it is the strongest intuitive support for substantialism. Chapter Five must provide a functional replacement, or this paper fails. Its strength is acknowledged here.
+
+2.3 Early Modern Views of Substance: Two Extremes Each Destroy Half of the Other
+
+This paper offers a unified diagnosis to organize three early modern thinkers rather than introduce them separately:
+
+  Pushing S3 (independence) to its rigorous extreme destroys most substances; pushing S1 (substratum) to its rigorous extreme destroys real relations. Hence the commonsense combination "many independent substances + real external relations" is unstable once made rigorous.
+
+(1) Descartes: the extremization of S3 and its self-correction. Part I, section 51 of the Principia Philosophiae defines substance as "that which requires nothing else in order to exist." By this strict standard, only God satisfies it. Descartes immediately concedes in section 52 that created substances still require God's concurrence, so the word "substance" is not univocal between creatures and God. This is the necessary consequence of pushing S3 to its rigorous extreme: once independence is complete, plurality disappears.
+
+(2) Spinoza: pushing this consequence to the end. Part I, definition 3 of the Ethica: "By substance I understand that which is in itself and conceived through itself." From this follows the one substance (proposition 14), and individual things are demoted to modes (definition 5). The commonsense "many substances" is thus eliminated, but relations (the differentiation among modes) are retained as real. Spinoza is therefore the thinker in the substantialist camp closest to this paper: he retains S1, S2, and S5, but nearly abandons the plural version of S3 and the individual-persistence version of S4. The disagreement with this paper is that he still posits one unique bearer with an intrinsic nature.
+
+(3) Leibniz: the opposite extreme. To preserve many substances, he posits infinitely many monads; but to preserve S3, he must deny real interaction among monads—"monads have no windows" (Monadologie §7). Relations are thus demoted to an ideal order of representation guaranteed by pre-established harmony. The result: many substances are preserved, but real interaction disappears.
+
+[Steelman correction] The above summary is somewhat harsh on Leibniz and must be supplemented with its strongest form: Leibniz does not deny the reality of relations but places the reality of relations in the divine intellect—the coordination among monads is real, but its ground lies not in interaction among monads but in the divine intellect's comparison and selection among all possible worlds. Thus Leibniz's position is not "relations do not exist" but "the reality of relations is ideal rather than operative." The more accurate diagnosis is: what Leibniz eliminates is operative relations, not relations themselves. This adjustment does not change the conclusion of this paper (the commonsense "real external relations" are still canceled), but it makes the critique fairer.
+
+(4) Diagnostic conclusion. Commonsense ontology wants "many independent substances" plus "real external relations." The Descartes–Spinoza line shows that pushing the former to its rigorous extreme does not preserve plurality; the Leibniz line shows that pushing the latter to its rigorous extreme does not preserve real interaction. Each line sacrifices half of common sense.
+
+  [Defensible inference] Commonsense substantialism is therefore not a stable rigorous position but a compromise that has not been made rigorous. The motive for the priority of relations can thus arise from within substantialism rather than being imposed from outside. This is a non-intuitive answer to "why consider the priority of relations?"
+
+(5) Kant: demoting substance from ontology to a transcendental condition. The First Analogy of Experience in the Kritik der reinen Vernunft (A182/B224) argues that the perception of change presupposes something that persists, because the unity of time itself requires something enduring in time to be represented. Substance here is a category of the understanding, whose objective validity is restricted to possible experience.
+
+This paper must be fair: this is one of the strongest arguments for substantialism, because it does not appeal to intuition but to the conditions of the possibility of experience. The response proceeds in two steps:
+
+  Step one (acknowledgment): Kant does indeed establish that "there must be something that persists." This paper does not dispute this; Chapters Five and Seven provide a relational version of the persisting item.
+  Step two (distinction): Kant's argument requires that "there is something that persists," but does not require that the persisting thing be a bearer with an intrinsic nature. What persists can be the constraint structure itself. The First Analogy therefore supports "persistence," not "S2."
+
+It must be noted that Kant himself would very likely not accept this reading; he understands the persisting item as the objectification of the category of substance. The second step is an inference of this paper, not Kant's claim. [Inference of this paper]
+
+2.4 Substance and Properties: Three Models and the Commitments Each Retains
+
+  Model 1  The substratum–attribute model: properties inhere in an intrinsic substratum. Retains all of S1–S5. Difficulty: the emptiness of the bare substratum (2.2).
+  Model 2  Bundle theory: an object is a collection of properties, with no substratum. Eliminates S1 but retains S2—properties themselves still have an intrinsic nature. Hume's bundle of perceptions, Williams's trope theory (Williams 1953), and Campbell's abstract particulars (Campbell 1990) are different versions of this line. Difficulty: the unity of the bundle—what makes these properties one bundle rather than an arbitrary set? If the answer is "they are together," the account is circular.
+  Model 3  The structure–position model (this paper): eliminates S1 and S2, replacing the bearer with positions in a constraint system and replacing the unity of the bundle with organizational closure.
+
+Key distinction: bundle theory is not the position of this paper. Bundle theory eliminates the bearer but retains the intrinsic nature of properties, so it merely moves S2 from objects to properties. This paper seeks to eliminate S2 itself, whether it hides in objects or in properties. This point will reappear in Chapter Three's treatment of structural realism: many "non-substantialist" versions merely give substance a new address. [Defensible inference]
+
+[Steelman correction] Bundle theory is not without resources on the unity of property attribution (E1). Its strongest version does not appeal to the empty answer "they are together" but to compresence or natural kinds: certain properties necessarily co-occur because of natural laws, so the unity of the bundle is guaranteed by lawlike necessity rather than being arbitrary. This version is already close to this paper's organizational closure—both replace the bearer with "non-arbitrary constraint." The real disagreement with it is therefore only one: the properties in bundle theory still have an intrinsic nature (S2), while the positions in this paper do not. This paper acknowledges that this disagreement is narrower than the usual charge of "bundle circularity" suggests, and that the lawlike version of bundle theory is one of the direct predecessors of this paper.
+
+2.5 The Explanatory Advantages of Substance Ontology: First Acknowledge, Then Test Whether They Can Be Replaced
+
+This paper lists five advantages and indicates whether it provides a functional replacement:
+
+  E1  Unity of property attribution: why do red, round, and sweet belong to the same apple rather than to an arbitrary combination? Substance provides a non-arbitrary answer.
+      → Replacement in this paper: organizational closure (Chapters Five and Seven). Whether the replacement succeeds is adjudicated in Chapter Ten.
+  E2  Bearing of change: change must be "the same thing changing." Substance provides a tracking anchor.
+      → Replacement in this paper: continuity of the positional bundle + invariants (Chapter Five). Partially successful; see the "problem of identity" in Chapter Ten.
+  E3  Units of counting and quantification: science needs countable units. Substance provides natural units.
+      → Replacement in this paper: weak discernibility (Chapter Seven). The replacement is incomplete; this paper acknowledges that counting loses a determinate answer in some cases.
+  E4  Bearers of dispositions and causation: forces, dispositions, and capacities belong to something.
+      → Replacement in this paper: the distribution of constraint strength (Chapter Eight). Moderately successful.
+  E5  Cognitive economy: the cognitive cost of the substance format is extremely low, and it fits the grammar of action.
+      → This paper does not replace it, and acknowledges it as an irreducible practical advantage of substantialism. This paper does not claim that everyday language should switch to relational vocabulary.
+
+The acknowledgment of E5 matters: a theory that is practically inferior across the board, even if metaphysically simpler, can hardly claim to be "better." This paper therefore limits its claim to ontological omissibility, not practical replaceability. [Honest qualification]
+
+2.6 Theoretical Difficulties of Substance Ontology: Four
+
+  D1  The emptiness of the bare substratum: a bearer without determination cannot be individuated or known (Aristotle himself conceded this).
+  D2  The tension between independence and interaction: once pushed to their rigorous extremes, each of the two positions collapses (2.3).
+  D3  The untestability of the identity guarantee: if cross-temporal identity is guaranteed by an intrinsic bearer with no observable determination, then the guarantee is epistemically idle—it does no testable work. This paper does not therefore assert that it does not exist, but only that it is explanatorily redundant. This is an Ockhamist argument, not a refutation. [Defensible inference, limited in strength]
+  D4  The circle of individuation: if a substance is individuated by its essence, and its essence is borne by the substance, then individuation has no independent starting point. Simondon offers a systematic critique of this (Chapter Three).
+
+Chapter conclusion: substantialism is not a foolish default but a position with genuine explanatory advantages and genuine internal cracks. The opportunity of this paper lies not in its foolishness but in its cracks—especially the bundling of the task of determination with the task of bearing. Chapter Three will test whether the relational camp really provides the tools for disassembly, or merely replaces one bundle with another.
+
+═══════════════════════════════════════════════════════════════════════════
+Chapter Three: The Philosophical Foundations of Relational Ontology
+═══════════════════════════════════════════════════════════════════════════
+
+The task of this chapter is not to introduce the relational camp but to prevent non-equivalent positions from being merged. The methodological requirement is: the different philosophical theories above must not be simply reduced to one position. Using S1–S5 as coordinates, this chapter examines which of these commitments each version denies and which it retains, and on that basis locates the real position of this paper.
+
+3.1 The Philosophical Meaning of Relation: Internal and External
+
+The traditional dichotomy is usually stated as follows:
+
+  The internal-relations view: relations constitute the nature of their relata; if a term loses the relation, it ceases to be what it is. Bradley pushes this toward monism: if all relations constitute their terms, then terms have no independent nature, and ultimately there is only one whole (Appearance and Reality, 1893).
+  The external-relations view: relations do not constitute the nature of their terms; the nature of a term can be determined independently of relations. Russell holds this view in order to preserve plurality and the legitimacy of logical analysis (The Principles of Mathematics, 1903).
+
+This paper adopts the constitutive reading of the internal-relations view, but it must be distinguished from two misreadings.
+
+  The first misreading takes internal relations to mean "a term first has a nature, and a relation subsequently changes it." This is not the internal-relations view but the external-relations view plus causal action.
+  The second misreading equates internal relations with monism. Relations constituting terms does not entail that there is only one whole; structural realism likewise holds that relations constitute terms while denying monism.
+
+The position of this paper can therefore be stated precisely: relations are constitutive. This formulation is consistent with the standard meaning of the internal-relations view; its point is not that "relations change terms" but that "relations give the entire determination of terms." The difference from the external-relations view is testable: the external view allows a term to retain its nature when it stands in no relations, while the constitutive view does not. The difference from Bradley's monism is that this paper does not claim there is only one whole. Rejecting monism requires an independent argument; this paper does not treat it as an automatic consequence of the constitutive view. [Defensible inference]
+
+3.2 Process Philosophy and Relational Being: Process Is Not Relation
+
+(1) Whitehead. Process and Reality (1929) takes the "actual entity" or "actual occasion" as the final reality, uses "concrescence" to explain how many become one, and uses "prehension" to explain how one occasion incorporates other occasions into itself. Its "principle of process" holds that what an actual entity is, is determined by its process of becoming.
+
+This paper must make a crucial honest distinction: Whitehead is not a relationist who denies relata. Prehension always has something prehended; concrescence always has a prehending subject; the actual entity has self-enjoyment and intrinsic self-constitution. What he denies is the static-substratum version of S1 and the enduring-substance version of S4, while retaining a weak version of S2 (intrinsic self-determination) and a weak version of S3 (self-constitution). Reading Whitehead as "having eliminated substance and left only relations" is inaccurate. [Defensible inference, based on his categorial scheme]
+
+This paper borrows his "determination is given by genesis" (P3), not his category of subjectivity.
+
+(2) Bergson. Durée is qualitative, non-spatializable continuous change. Bergson opposes dividing time into juxtaposed instants, and therefore opposes dividing change into "state + bearer." This is directly useful for Chapter Five: if change cannot be cut into static slices, the representational basis of the "enduring bearer" is weakened. But Bergson's durée is a continuous stream of consciousness; this paper does not adopt his philosophy-of-consciousness premise, only his argument for "indivisibility into slices." [Inference of this paper]
+
+(3) Rescher and Seibt. Rescher (1996) systematizes process metaphysics and holds that process is prior to things. Seibt's general process theory goes further, proposing "free processes"—non-individual, non-countable processes—and handling the composition of processes through non-transitive parthood. This technical line is extremely important for this paper: it shows that "there are processes" does not entail "there are countable units," thereby directly responding to the advantage of E3 (units of counting). Chapter Seven will borrow this idea without adopting its formal details.
+
+3.3 Genesis and Individuation: The Predecessors Closest to This Paper
+
+(1) Simondon. His core claims can be summarized in four points:
+  1. Individuation precedes the individual: the individual is the result of an operation of individuation, not its starting point.
+  2. Being is pre-individual (pré-individuel): being is not undifferentiated sameness but a metastable state (métastabilité) containing tensions.
+  3. Individuation occurs through transduction: an operation gradually structures the domain it operates on as it propagates.
+  4. Individuation is never completed: the individual always carries a pre-individual reserve and can therefore continue to individuate.
+
+Simondon also criticizes both substantialism and the hylomorphic model: the latter presupposes that form and matter are each already in place, and therefore cannot explain how form acts on matter. This critique is isomorphic to this paper's diagnosis of Hypothesis 5.
+
+The disagreement with Simondon must be stated: Simondon's "pre-individual being" is not relation but a reserve of being. It is a layer deeper than relation. This paper's "residue of distinguishability" (the counter-thesis of 0.4) is therefore not an invention of this paper but a renaming and repositioning of Simondon's layer. Honestly acknowledging this is part of this paper's statement of originality. [Honest inheritance]
+
+(2) Deleuze. Difference and Repetition (1968) holds to difference in itself (différence en soi) and opposes understanding difference as a comparison between two already-identical terms. The point is: if difference presupposes identity, difference is forever derivative; the order must be reversed, and identity is a derivative effect of difference.
+
+This paper's judgment: Deleuze is one layer deeper than relationism. A relation R(a,b) presupposes that a and b are distinguishable; if distinguishability itself needs explanation, then relation is not the final term. Deleuze's "difference" occupies precisely the position of this paper's "distinguishability." This paper does not adopt the entire metaphysics of virtuality (virtualité) and intensity (intensité), but acknowledges his order-diagnosis: difference precedes relation, and relation precedes identity. [Defensible inference]
+
+3.4 Relation and Structure: Cassirer and Structural Realism
+
+(1) Cassirer. Substance and Function (1910) holds that the concept formation of modern science shifts from the substance concept to the function concept: an object is no longer determined by an intrinsic essence but by its position in functional relations.
+
+This paper must make a second honest distinction: Cassirer's thesis is epistemological and methodological, not ontological. He is talking about how science constitutes object-concepts, not about whether the world contains bearers. Treating Cassirer directly as a non-substantialist ontologist is to treat R-cognitive as R-ontological—precisely the slide forbidden in 1.3.
+
+This paper borrows his form of "determination by position," but must provide a separate ontological argument before using it for R-ontological purposes. Chapter Four undertakes this task and marks the cost of the transformation. [Honest qualification]
+
+(2) Structural realism. Worrall (1989) proposes structural realism as a middle path for scientific realism; Ladyman (1998) distinguishes epistemic and ontic versions; French and Ladyman (2003) argue that relations can lack an intrinsic bearer; Esfeld and Lam (2008) propose a moderate version, acknowledging that relations and relata are equally fundamental, with relata retaining only primitive numerical identity. Psillos (2001) objects: structure must be the structure of something.
+
+The position of this paper was stated in Chapter One: it accepts the criticism of "eliminating positions" and rejects its extension to "eliminating bearers." Here a methodological disagreement with that camp is added: OSR is naturalized metaphysics, and its arguments depend on physical cases such as quantum indistinguishable particles. This paper does not use physics as proof, and must therefore provide a purely philosophical argument independent of physics. This means it cannot borrow OSR's strongest empirical support, and its argument is therefore weaker than OSR's is within OSR's own domain. This paper acknowledges this disadvantage. [Honest qualification]
+
+[Direct treatment of affinity] The relation between this paper and the moderate version (Esfeld & Lam 2008) must be stated directly; otherwise the claim to originality becomes too broad. The moderate version acknowledges that relations and relata are equally fundamental, with relata retaining only numerical identity; this paper acknowledges that positions cannot be eliminated and that numerical individuality has a residue (U4). The two are highly similar in the shape of their conclusions. There are two real differences: first, this paper does not retain "numerical identity" as a primitive property but hands it over to tracking operations and the residue of distinguishability, so its residue is a cognitive–structural hybrid rather than purely structural; second, this paper provides a purely philosophical argument independent of physics (the domain argument and the position/bearer distinction). This paper honestly acknowledges that it is to a considerable extent a non-physical, numerical-identity-stripped version of moderate structural realism. Its increment therefore shrinks further to the path of argument and the location of the residue, rather than to the conclusion itself. This shrinkage makes the statement of originality more cautious. [Honest inheritance]
+
+3.5 Comparison of Six Versions: Who Denies Which Commitments
+
+  Version            Basic item              Denies            Retains                 Relation to this paper
+  A Whitehead        Actual entity           S1-static, S4     weak S2, weak S3        Borrows P3, not the subject
+  B Bergson/Seibt    Durée / free process    S1, S4            weak S2 (Bergson)       Borrows indivisibility / non-countability
+  C Simondon         Pre-individual being    S1, S2, S4, S5    pre-individual layer    Closest predecessor; same residual layer
+  D Structural realism Structure             S1, S2            position / numerical identity  Borrows arguments, not physics
+  E Cassirer         Functional relation     epistemic S1      ontologically non-committal  Borrows form; requires separate ontology
+  F Deleuze          Difference in itself    priority of identity  difference layer     Borrows order-diagnosis
+
+This yields the core conclusion of the chapter:
+
+  Most "non-substantialist" versions merely move S2 to a new address rather than eliminating S2.
+
+Bundle theory moves S2 from objects to properties; some versions of structural realism move S2 from objects to structure (structure has an intrinsic nature); Whitehead moves S2 from the enduring thing to the self-enjoyment of the occasion. The versions that genuinely attempt to eliminate S2 itself are the strong versions of C and D, and each leaves a deeper layer (pre-individual being / the distinguishability of structure). This paper travels the same road and explicitly acknowledges that this deeper layer is not relation. [Defensible inference]
+
+3.6 Phenomenology and Ontology: Relation as a Condition of Existential Experience and Its Limits
+
+Phenomenology is an important line of inquiry into the problem of relation. This paper treats it here and makes explicit the limit that it cannot directly yield ontological conclusions.
+
+(1) Husserl. Intentionality (Intentionalität): consciousness is always consciousness of something, and subject and object are inseparable in the intentional act (Ideen zu einer reinen Phänomenologie, i.e., Ideen I, 1913, the analysis of intentionality). This cancels the schema according to which "there is first an isolated subject, which then establishes a relation to an object."
+
+But this paper must honestly distinguish: Husserl's transcendental ego remains a constitutive pole, retaining weak versions of S2 and S3. Intentionality is a structure at the experiential and constitutive level (R-cognitive), not an ontological relation. Reading intentionality directly as "the world contains only relations" is the slide forbidden in 1.3.
+
+(2) Heidegger. Being-in-the-world (In-der-Welt-sein): Dasein and world are not two prior substances that then enter into a relation; readiness-to-hand (Zuhandenheit) in concernful dealings precedes presence-at-hand (Vorhandenheit); equipment is what it is only within its referential context (Bewandtnisganzheit, the involvement whole) (Sein und Zeit, 1927, §§12–13, 15–18).
+
+This is the resource in phenomenology closest to this paper: the being of equipment is determined by its referential context, which is precisely an example of constitutive relations (3.1). A hammer does not first have an intrinsic essence and then get used for hammering; what it is, is its position in the involvement whole.
+
+But this paper does not adopt the priority of Dasein: Heidegger's "world" is an existential determination of Dasein, not a constraint system independent of human beings. This paper borrows his order of "relation before the subject–object divide," not his existential subject. This borrowing is isomorphic to the treatment of Cassirer. [Inference of this paper]
+
+(3) Merleau-Ponty. The chiasm (chiasme) of body and world, and flesh (chair): the body is neither pure subject nor pure object but the common element of both; the visible and the seer are intertwined (Phénoménologie de la perception, 1945; Le visible et l'invisible, 1964, posthumous manuscript edited by Claude Lefort).
+
+This cancels the subject–object divide and is consistent with this paper's elimination of the bearer. But this paper points to a risk: "flesh" is an ontological element-concept and risks becoming a new substance—precisely the phenomenological version of H5 (covert re-substantivalization). This paper does not adopt "flesh" as an ontological element, only its order-diagnosis that "intertwining precedes the divide."
+
+(4) The judgment of this paper. Phenomenology provides a strong argument for "relation as a condition of existential experience," but its argument lies at the experiential and constitutive level (R-cognitive). This paper borrows its order, not its transcendental subject, existential Dasein, or the elemental concept of "flesh." Phenomenology is therefore a supporting resource for this paper, not an ontological proof. This limit is consistent with the limits this paper sets for Cassirer and for physics: this paper refuses to upgrade any conclusion at a non-ontological level directly into an ontological conclusion. [Honest qualification]
+
+3.7 Internal Difficulties of Relational Ontology: Five That This Paper Must Take Up One by One
+
+  H1  Intelligibility of relations without terms: if relations have no terms, does the word "relation" still mean anything? (Handled in Chapter Four)
+  H2  The domain problem of structure: structure is always the structure of something; what is structure without a domain? (Handled in Chapter Four)
+  H3  The difference problem of relations: if everything is relation, how are relations distinguished from one another? If by terms, circularity; if by the intrinsic properties of relations, S2 is reinstated. (Handled in Chapters Four and Eight)
+  H4  The presupposition of change and time: process theory presupposes genesis; if time itself is relation, "relations constantly change" is circular; if time is prior, there is a non-relational foundation. (Handled in Chapter Five; this paper acknowledges only mitigation, not solution)
+  H5  Covert re-substantivalization: structure, network, field, and constraint system themselves become new substances. (T1–T3 self-check in Chapter Nine; acknowledged as unresolved in Chapter Ten)
+
+Chapter conclusion: the relational camp is not one position but six non-equivalent positions; none of them has eliminated S2 without cost. This paper therefore cannot claim that "relational ontology has already been established by predecessors," but only that "this paper attempts a version with a more explicit cost." Chapter Four begins that attempt.
+
+═══════════════════════════════════════════════════════════════════════════
+Chapter Four: From Substance Priority to Relation Priority: The Transformation of the Basic Hypothesis
+═══════════════════════════════════════════════════════════════════════════
+
+This chapter handles the three questions of the foundational group: can relations hold independently of substances? Do relations require a foundation? Does a relation between relations lead to an infinite regress? The chapter offers two technical results: the domain argument (which establishes the counter-thesis in a conditional manner) and a consistency note on the Yoneda formal model (which clarifies the position/bearer distinction but does not bear its weight).
+
+4.1 Precise Formulations of Two Priority Theses
+
+  The Substance Priority thesis (SP): S1 ∧ S2 ∧ S3 ∧ S4 ∧ S5. That is: there are bearers with intrinsic natures; properties inhere in them; cross-temporal identity is guaranteed by them; relations are derivative.
+  The Strong Relational Priority thesis (RP-strong): only relations exist; no relata exist at all.
+  The Weak Relational Priority thesis (RP-weak, this paper): there are no substratal relata; there are positional relata; the determination of positions derives entirely from constraint structures.
+
+This chapter will argue: under the filtering model, RP-strong is false; S2 in SP is explanatorily redundant; RP-weak is defensible but requires acknowledging a non-relational residue.
+
+4.2 The Strongest Form of the Relata Objection: Not a Grammatical Problem but a Semantic One
+
+Section 0.3 formulated the relata objection as "a predicate requires arguments." That formulation is not strong enough; this paper here gives its strongest form. The strongest form of the objection lies not at the grammatical level but at the semantic level:
+
+  Any standard model-theoretic semantics requires a non-empty domain D. Truth values are determined by a valuation, which maps variables to elements of D. If D is empty or unspecified, "R(a,b) is true" is meaningless. Therefore "a relation without terms" is not merely ungrammatical; it cannot be assigned a truth value.
+
+This form is far stronger than the grammatical version, and this paper must address it directly rather than dismissing it as "only a formal constraint."
+
+The response proceeds in three steps:
+
+  Step one (acknowledgment): any formalizable theory of relations requires a domain. This paper does not attempt to eliminate the domain. A position that eliminates the domain is unintelligible; Psillos's criticism is entirely valid here.
+  Step two (distinction): the elements of the domain need not be bearers. The domain can be a set of positions, and the entire determination of a position derives from the constraint structure. The question then becomes: can positions be generated by structure rather than given in advance?
+  Step three (argument): partly yes, partly no. The next two sections address this respectively.
+
+4.3 The Yoneda Formal Model: One Theorem, Two Observations
+
+[Theorem-level] The Yoneda lemma in category theory: for an object X in a category C, the functor Hom(−, X) (the relational profile constituted by "all morphisms from any object to X") completely determines X up to isomorphism. In other words, the information carried by an object is no more than the information carried by its relational profile. (See standard textbooks, e.g., Mac Lane, Categories for the Working Mathematician.)
+
+This paper extracts two observations, opposite in direction, which must be held together:
+
+  Observation 1 (the informational redundancy of the bearer): if all the information of an object is already given by its relational profile, then the hypothesis that "there is an intrinsic bearer beyond the profile" does no informational work. It is an explanatorily idle hypothesis. But this only shows that S2 adds no information; it is not yet sufficient to prove that S2 can be eliminated. The argument for eliminating S2 is found in D3 and in the self-limitations below.
+  Observation 2 (the non-eliminability of positions, which also exposes the limit of Observation 1): what Yoneda gives is determination up to isomorphism, not determination of numerical identity. Two distinct but isomorphic objects have exactly the same relational profile and therefore cannot be distinguished by that profile. This means that relational structure itself cannot generate the distinction between "this one rather than that one." The plurality and difference of positions must have another source.
+
+The self-limitations of this model must be stated immediately; otherwise this paper violates its own methodological prohibition:
+
+  Limitation 1: category theory takes objects and morphisms as primitive. Yoneda therefore does not prove that objects are eliminable, nor does it directly adjudicate whether objects have an intrinsic nature; it shows only that, with respect to information, an object does not exceed its relational profile. Reading it as "relational ontology has been proven by mathematics" is mistaken.
+  Limitation 2: this is a formal model, not empirical evidence, and still less an ontological proof. Its role is to clarify what the distinction between the two kinds of relata corresponds to formally, not to establish the structure of the world.
+  Limitation 3: this paper does not claim that the world "is" a category. It claims that category theory provides a precise language in which the distinction "the bearer is redundant while positions are necessary" can be checked.
+
+[Defensible inference] Combining the two observations: the relata objection is valid, but what it proves is the necessity of positions, not the necessity of bearers. This paper also acknowledges three limits of the Yoneda model. First, Yoneda is silent on whether objects have an intrinsic nature: a category constituted by entities with rich intrinsic natures satisfies the lemma equally well. Second, the domain and codomain of Hom(−,X) are objects themselves, so using a theorem that presupposes objects to prove the redundancy of objects is circular. Third, there is a tension between Observation 1 (information is no more than the profile) and Observation 2 (the profile omits numerical identity): numerical identity is precisely a piece of information that does not enter the profile, so Observation 1 cannot be used as a universal proposition. Accordingly, this paper does not treat Yoneda as an ontological proof for eliminating the bearer. The positional/substratal distinction is supported mainly by the D3 redundancy argument—the bearer is a posit that does no observable work and can therefore be omitted by Ockham's razor; Yoneda is at most a consistency note.
+
+4.4 The Domain Argument: The Residual Cost of Pure Relationism
+
+Observation 2 has already suggested that the plurality and difference of positions cannot be generated by relational structure. This section turns that point into an independent argument.
+
+  Premise 1: the function of a constraint system is filtering, not creation. Given a candidate configuration set Σ, a constraint C selects the subset Σ_C ⊆ Σ that satisfies it.
+  Premise 2: filtering presupposes what is filtered. If Σ is not given or is empty, C has no object on which to act and therefore has no content.
+  Premise 3: the elements of Σ are "distinguishable candidate positions." Their distinguishability cannot be given by C—if C must first act on something in order to generate Σ, and that something must already be distinguishable, the account is circular.
+  Conclusion 1: there is a domain of distinguishability that is not given by relations.
+  Conclusion 2: this domain is neither a substance (it has no intrinsic nature, bears no properties, and guarantees no identity) nor a relation (it is not a restriction on configurations but the condition under which restrictions can be applied).
+  Conclusion 3: therefore, under the filtering model, RP-strong is false. At the same time, "the world consists only of substances and relations" is also false, because this domain is neither.
+
+Argument grade: [Defensible inference]. Premise 3 is contestable and must be answered after a steelman of the opponent.
+
+  The opponent's strongest response (self-application construction): a constraint system can apply to itself and generate its own domain, as in fixed-point constructions, self-referential structures, and recursive definitions. Hence Σ need not be prior.
+  This paper's response: even if self-application construction succeeds formally, the construction rule itself still requires a starting point at which "difference can be applied"; self-application upon nothing produces no difference. More importantly, self-application moves the residue to the meta-level (the distinguishability of the construction rule) without eliminating it. Self-application therefore does not refute Conclusion 1; it only changes the location of the residue.
+  The honest conclusion of this paper: this paper cannot exclude the possibility that "the residue can be moved indefinitely and never settle." It therefore does not claim that Conclusion 1 is a theorem, but only that it is a residue that has not been eliminated in any construction examined so far. [Unresolved element explicitly retained]
+
+A deeper tension must also be acknowledged: the constitutive-relations view of this paper (3.1) holds that positions are constituted by relations, while Premise 1 of the domain argument understands constraint as filtering a pre-given candidate domain Σ. If positions are entirely constituted by relations, then Σ should not be prior to relations; if Σ must be prior to relations, the constitutive-relations view is weakened. This paper does not conceal this tension. The domain argument therefore directly refutes only "filtering" relationism; for the constitutive version, it shows that if relations are to apply, a condition of distinguishability is still required, or relations have nothing on which to operate. Whether this condition is Σ is left unresolved.
+
+This argument is also isomorphic to a more general observation: no formal system can fully ground itself; its basic rules ultimately terminate in the practice being modeled, not in another formal system. Here likewise: the chain of constraint systems terminates in a domain of distinguishability, not in a final constraint. This paper acknowledges that this isomorphism may mean that the two share the same untested deeper premise. [Self-criticism]
+
+4.5 Adjudicating Bradley's Regress: A Type Distinction
+
+Objection: if R relates a and b, then R₁ is needed to relate R to a, and R₂ to relate R to b, and so on indefinitely.
+
+This paper's adjudication rests on a type distinction (see the SEP entry "Bradley's Regress" for a survey of the versions of the regress):
+
+  The instance level: configurations, positions, and the values of positions.
+  The rule level: constraints, i.e., restrictions on possible configurations.
+
+The regress starts only when a rule is treated as an instance. If R is treated as a third inhabitant of the world, it requires a new connection; if R is treated as a restriction on the configuration space, it does not need to be "attached" to what it restricts. Analogy: a grammatical rule does not need another rule to connect the rule to a sentence; the rules of chess do not need another rule to attach the rules to a game. The relation between a rule and an instance is not a relation between instances.
+
+[Defensible inference] Accordingly, Bradley's regress does not start for "relation as constraint."
+
+The status of this adjudication must be honestly marked: the type distinction is a decision, not a discovery. This paper chooses to place relations at the rule level because this choice blocks the vicious regress and does no other bad work. An opponent may perfectly well choose to place relations at the instance level, accept the regress, and push toward monism (Bradley's own choice). This paper does not claim that the opponent's choice is a logical error; it claims only that its own choice has a lower cost. This is an argument from theoretical choice, not a refutation. [Honest qualification]
+
+The costs this paper must pay:
+  Cost 1: abandoning the claim that "a relation is a kind of entity." A relation is not an inhabitant but a restriction.
+  Cost 2: the status of the rule level needs explanation. If the rule level is itself a kind of being, it may become a new substance (H5). This paper self-checks in Chapter Nine and acknowledges in Chapter Ten that this is not fully solved.
+  Cost 3: the interaction between the rule level and the instance level needs a mechanism. This paper provides "constraints filter configurations," but whether "filtering" is itself a process, and therefore requires time, remains the difficulty H4.
+
+4.6 Precise Restatement of the Basic Propositions
+
+This paper unfolds the core thesis into six propositions, giving each a precise formulation and a grade:
+
+  Proposition 1 (literal formulation: there is no concrete thing wholly independent of all relations)
+    Precise formulation: there is no bearer possessing an intrinsic nature that does not derive from a constraint structure.
+    Grade: [Defensible inference], based on the D3 redundancy argument (Yoneda serves only as a consistency note).
+    Note: this paper does not claim that "there are no separable positions." Positions are separable, but they have no intrinsic nature.
+
+  Proposition 2 (literal formulation: the mode of existence of things cannot be understood apart from relational structure)
+    Precise formulation: the entire determination of a position is given by its relational profile within a constraint system.
+    Grade: [Defensible inference], based on the constitutive-relations view (3.1).
+
+  Proposition 3 (literal formulation: relational structures constantly change)
+    Precise formulation: the set of configurations allowed by a constraint system changes with parameters; change is an order in configuration space, not motion within a presupposed flow of time.
+    Grade: [Working hypothesis], H4 unresolved.
+
+  Proposition 4 (literal formulation: stability can be explained by dynamic relational structure)
+    Precise formulation: stability = organizational invariance under a given family of transformations, maintained by organizational closure.
+    Grade: [Working hypothesis], constructed in Chapter Five, tested in Chapter Ten.
+
+  Proposition 5 (literal formulation: individuals and boundaries are patterns of distinction and organization within relational structure)
+    Precise formulation: boundary = threshold band of coupling asymmetry; individual = trackable positional bundle of organizational closure.
+    Grade: [Working hypothesis], constructed in Chapters Six and Seven.
+
+  Proposition 6 (literal formulation: the persistence of matter can be explained by the continuity of relational structure)
+    Precise formulation: materiality = resistance to reconfiguration; persistence = invariance of the distribution of resistance.
+    Grade: [Working hypothesis], constructed in Chapter Eight.
+
+4.7 The Theoretical Boundary of the New Ontology: What This Paper Does Not Claim
+
+  Non-claim 1: this paper does not claim that substance should be eliminated from everyday language or scientific practice (E5 is acknowledged).
+  Non-claim 2: this paper does not claim that relations are unconditionally prior in ontology (the domain argument acknowledges a residue).
+  Non-claim 3: this paper does not claim that physics or mathematics proves it (limits of the Yoneda model; methodological disagreement with OSR).
+  Non-claim 4: this paper does not claim to have solved all versions of the relata problem (only the "eliminating the bearer" version).
+  Non-claim 5: this paper does not claim that its formal characterization is a complete axiomatic system (the self-check in Chapter Nine is a conceptual check).
+
+Chapter conclusion: the transformation of the basic hypothesis is possible, but the position after the transformation is not "only relations" but "constraint + position + residue of distinguishability." This position is weaker than the original hypothesis, but it is the strongest position this paper can hold consistently. From Chapter Five onward, the four core concepts are constructed on this basis.
+
+═══════════════════════════════════════════════════════════════════════════
+Chapter Five: Relational Structure and the Generation of Stability
+═══════════════════════════════════════════════════════════════════════════
+
+This chapter answers the first question of the generative group: if there are only constantly changing relations, how is stability possible? The core claim is: stability is not a one-place property but a ternary relation; what is usually called a substance corresponds to structural stability, not fixed-point stability.
+
+5.1 The Traditional Definition of Stability and Its Implicit Commitments
+
+Traditional definition: stability is the tendency of something to keep its properties unchanged through time. This definition implicitly commits to three claims:
+
+  1. There is a "something" that persists through time (S4).
+  2. It has "properties" that can be kept (S1).
+  3. "Unchanged" is the literal content of stability (the static version of S2).
+
+The traditional definition has therefore already put the conclusion into the premises: it defines stability by substance and then uses stability to prove substance. This paper must redefine stability without using these three commitments.
+
+5.2 The Difference between Stability and Invariance: Stability Is a Ternary Relation
+
+This paper's definition:
+
+  D5.1  Stability: a structure S is stable relative to a family of transformations T if and only if some organizational feature I of S remains invariant under T. Written Stable(S, T, I).
+
+Three points:
+
+  (1) There is no absolute stability. "Something is stable" is an incomplete statement; it must be supplemented with "relative to what perturbation." A stone is stable relative to everyday mechanical perturbations, but unstable relative to geological time and weathering. The traditional substance view misreads "stability relative to the scale of human action" as "absolute stability"; this is a scale extrapolation—mistaking a locally valid description for an unconditional one. [Defensible inference]
+  (2) What remains invariant is an organizational feature, not the components. I can be topological, statistical, or functional; it need not be a material composition.
+  (3) Stability can fail. Stable(S,T,I) is a fact with a truth value, not a definition. This point will become a key criterion in 5.4.
+
+Accordingly, the answer to "does stability mean complete invariance?" is no. Stability means a specified invariant under a specified family of transformations, while the components may be entirely replaced.
+
+5.3 The Tripartition of Stability: A Formal Distinction
+
+This paper distinguishes three levels, which must not be conflated:
+
+  S-1  Fixed-point stability: the state itself does not change; the system is at a fixed point.
+        Examples: mechanical equilibrium, thermal equilibrium. This is the model of the traditional substance view and the literal version of "stability = invariance."
+  S-2  Dynamic stability: the state keeps changing, but the trajectory is confined to an attractor, or the statistical features remain invariant.
+        Examples: steady states, limit cycles, dissipative structures. Components and instantaneous states are both changing; what is identifiable is the qualitative feature of the trajectory.
+  S-3  Structural stability: when parameters are perturbed, the topological type of the phase portrait remains invariant.
+        This is a precise technical concept in dynamical systems theory, usually traced to the work of Andronov and Pontryagin in 1937, and available in standard textbooks (e.g., Guckenheimer & Holmes, Nonlinear Oscillations, Dynamical Systems, and Bifurcations of Vector Fields, 1983).
+        Key point: S-3 is neither invariance of state nor invariance of trajectory, but invariance of qualitative organization under perturbation.
+
+[Formal-model disclaimer] The above tripartition is borrowed from dynamical systems theory, but this paper does not claim that the world is a dynamical system, nor does it presuppose the empirical truth of that theory. It claims that this distinction provides a precise language in which "stability" no longer has to be read as "something unchanging."
+
+The core claim of this paper:
+
+  What is usually called a "substance" corresponds to S-3, not S-1.
+
+An organism, a vortex, an institution, or a personality has components and instantaneous states that never remain unchanged for a moment, yet its type of organization persists across a fairly wide range of perturbations. To understand them as unchanging things in the S-1 sense is a mistaken description of experience; to understand them as organizational invariants in the S-3 sense requires no bearer. [Defensible inference]
+
+5.4 Organizational Closure: How Stability Maintains Itself
+
+Question: if stability is produced by relations, how do relations maintain stability?
+
+This paper's answer: through organizational closure.
+
+  D5.2  Organizational closure: let P be a set of processes, K a set of components, and C a constraint. If P under C produces K, and K under C allows P to continue, then the system is organizationally closed.
+
+This model is borrowed from autopoiesis theory (Maturana & Varela 1980; Varela 1979). [Formal-model disclaimer] This paper does not claim that every stable system is an autopoietic system; it claims only that autopoiesis provides a precise example of "how closure is possible," whose abstract form can be used for non-living systems (e.g., vortices, dissipative structures, institutions).
+
+Now the circularity charge. The charge: closure is used to explain identity, while the identification of closure presupposes identity; hence circularity.
+
+This paper offers an operational criterion. It must first be said what the criterion proves and what it does not: it does not prove that the definition is non-circular; it proves only that the maintenance relation is empirically substantive.
+
+  Failability criterion: a definition that holds in every possible case excludes no case and therefore has no empirical content; a maintenance relation that can stop excludes some cases and therefore has empirical content.
+
+Argument:
+  If A is maintained by B and B by A, the maintenance can stop: the supply of components is interrupted, constraints change, perturbations exceed a threshold, and the system disintegrates. Death, extinction, and collapse are real possibilities.
+  A maintenance relation that can stop is not an empty definition but an empirical fact.
+  Therefore organizational closure has empirical content, and its empirical content consists precisely in its failability. [Defensible inference]
+
+But this does not mean that the definitional circle has been eliminated. The individual is specified through closure, while the identification of closure depends on tracking the individual; this circle still exists. The criterion shows only that this is not an empty definition that excludes no case. How the definitional circle is to be handled is deferred to the tracking and counting problems of Chapter Seven; this chapter does not claim to have solved it. [Unresolved element deferred to Chapter Seven]
+
+5.5 The Persistence of Relational Structure: Realizers Are Replaceable, Bearers Are Not
+
+This paper introduces a key distinction in order to reinterpret the Ship of Theseus:
+
+  Realizer: the concrete components that realize a position at a given moment. Replaceable.
+  Substratum: a bearer that by definition has an intrinsic nature not derived from structure. Not replaceable (if it were replaceable, it would not be a bearer).
+
+The traditional Ship of Theseus asks: "If all the planks are replaced, is it still the same ship?" This way of asking presupposes S4: identity must be guaranteed by something irreplaceable.
+
+This paper asks instead: "Is the organizational closure continuous?" If closure is continuous and the positional bundle is continuous, identity holds; the replacement of all planks as realizers makes no difference, because realizers are not bearers.
+
+  [Defensible inference] The paradoxical feel of the Ship of Theseus comes from mistaking realizers for bearers. Once the distinction is made, the paradox disappears—not by being solved, but by being diagnosed as resting on a false premise.
+
+But this paper must acknowledge a residual difficulty: if the old planks are reassembled into another ship, which one is the original? This paper's answer: both are different continuations of the original positional bundle, and numerical identity loses a determinate answer here. This paper does not force an adjudication. This is consistent with its treatment of identity: identity is maintained by tracking operations, and once tracking bifurcates, numerical identity has no determinate answer; this is not a defect of the theory but the structure of the problem itself. This paper acknowledges that this means the replacement of E3 (units of counting) is incomplete. [Honest admission]
+
+5.6 Stability and Identity: A Division of Labor That Must Be Maintained
+
+  Stability explains: why an organization can be identified as the same kind, the same organization (qualitative identity).
+  Stability does not explain: why it is this one rather than that one (numerical identity).
+
+The latter requires tracking, and tracking is a cognitive operation. This paper therefore does not claim that "the theory of stability has solved the problem of identity." It claims that the theory of stability solves "why there is still something identifiable through change," while "why an identifiable something is counted as the same one" is another question, handled in Chapter Seven, which will acknowledge that its cognitive component cannot be entirely eliminated. [Honest qualification]
+
+This division of labor also marks the boundary of this paper: tracking is a cognitive operation, while why the tracked item has trackable stability is a question at another level. The two are complementary and do not reduce to each other.
+
+5.7 H4: Does Change Require Prior Time? This Paper Only Mitigates, It Does Not Solve
+
+Difficulty: this paper says "relations constantly change." Change seems to presuppose time. If time is a relation, circularity; if time is prior, there is a non-relational foundation.
+
+This paper's mitigation: define "change" as an accessibility order on configuration space (a partial order in which one configuration can reach another), with time derived from that order rather than presupposed as a flow. This is compatible with this paper's treatment of time: time is not a container but a way of slicing the accessibility order.
+
+But mitigation is not solution: the accessibility order is itself a structure, and its distinguishability still returns to the domain residue of Chapter Four. This paper therefore acknowledges:
+
+  [Unresolved] H4 is not solved. This paper can claim only that "time need not be a prior container," not that "time is entirely generated by relations."
+
+5.8 The Construction of the Theory of Stability: Summary and Self-Check
+
+  D5.1  Stability = Stable(S, T, I), a ternary relation; no absolute stability.
+  D5.2  Organizational closure = the mutual maintenance of processes and components under constraints.
+  D5.3  Substance corresponds to S-3 (structural stability), not S-1 (fixed-point stability).
+  D5.4  Realizers are replaceable, bearers are not; the premise of the Ship of Theseus does not hold.
+  Criterion  The failability criterion: failable maintenance has empirical content but does not eliminate the definitional circle.
+
+Self-check (a rehearsal of T1–T3 in Chapter Nine):
+  T1  Can "organizational closure" be removed? Yes: if closure fails, the system disintegrates and the positional bundle dissolves. Closure is therefore not a bearer. Pass.
+  T2  Does "invariant I" have an intrinsic nature? I is jointly determined by the structure and the family of transformations, with no independent determination. Pass.
+  T3  What guarantees the cross-temporal identity of "structure S"? The continuity of closure plus tracking. No intrinsic carrier is invoked. Pass, but the cognitive component of tracking is not eliminated (deferred to Chapter Seven).
+
+Chapter conclusion: stability can be defined and explained without introducing a bearer, at the cost of abandoning absolute stability, acknowledging that numerical identity has another source, and acknowledging that H4 is unresolved.
+
+═══════════════════════════════════════════════════════════════════════════
+Chapter Six: Relational Structure and the Formation of Boundaries
+═══════════════════════════════════════════════════════════════════════════
+
+This chapter answers the second question of the generative group: if there are no independent substances, where do boundaries come from? The core claim is: a boundary is not a surface but a band; it is not a geometric limit belonging to one side but coupling asymmetry itself.
+
+6.1 The Substantialist Understanding of Boundaries and the Problem of Ownership
+
+Traditional understanding: a boundary is the interface between two independent substances. This presupposes two prior substances and treats the boundary as a third geometric item (a two-dimensional surface).
+
+This generates a genuine philosophical problem—the boundary-ownership problem: to whom does this surface belong?
+
+  If it belongs to A, then B has no boundary, and B's "outside" is undefined.
+  If A and B each own half, the surface is cut into two; but a surface has no thickness, and what has no thickness cannot be divided.
+  If the surface is independent of A and B, then the surface itself becomes a third substance and requires a new boundary to define it, generating a regress.
+
+Smith and Varzi's (2000) distinction between fiat and bona fide boundaries, and Casati and Varzi's (1994) study of holes and surfaces, both show that this problem is not pseudo. This paper's diagnosis: the ownership problem is a direct consequence of Hypothesis 5—once a boundary is represented as "a surface between two already-positioned parties," the ownership question cannot be avoided. The way out is therefore not to answer the ownership question but to cancel the representational format of "surface."
+
+6.2 A Relational Definition of Boundary: The Threshold Band of Coupling Asymmetry
+
+[Formal model] Let there be a coupling function κ(p,q) on a set of positions, representing the strength of constraint or interactive accessibility between p and q. κ is not a physical quantity; this paper does not claim that the world really contains a κ field. It is a formal device for expressing "the density and looseness of relations" precisely.
+
+  D6.1  Boundary: for an organizationally closed system O, its boundary B(O) is the transition region where κ crosses a threshold θ, i.e., the zone in which coupling asymmetry is pronounced.
+
+Three points respond respectively to three sub-questions:
+
+  (1) Boundaries have thickness. A boundary is not a geometric surface but a gradient band. A cell membrane is physically a transition zone composed of a phospholipid bilayer, membrane proteins, and a glycocalyx, with measurable thickness; a national border is in practice a buffer zone, a checkpoint area, or an overlapping jurisdiction, not a line. The answer to "does a boundary have absoluteness?" is therefore negative: boundaries have width, permeability, and fuzzy edges.
+  (2) Boundaries are two-sided: separation is connection. The traditional "surface" model cannot explain selective permeability—a surface either isolates or does not. The band model naturally accommodates gradient permeation: a membrane is a boundary precisely because it connects selectively. A boundary is not the interruption of connection but a modulator of connection. This is a genuine explanatory advantage of the band model over the surface model, not a difference in wording. [Defensible inference]
+  (3) Boundaries can move while the system remains the same. The threshold θ changes with the state of the system, so the boundary can expand, contract, and be reconfigured while organizational closure (S-3 in Chapter Five) remains invariant. This answers "does the boundary of a system change as relations change?": yes, and this does not threaten the identity of the system, because identity is guaranteed by closure, not by the location of the boundary.
+
+6.3 Inside and Outside: A Relation of Participation, Not a Spatial Region
+
+  D6.2  Inside/outside: a position p is inside O if and only if p participates in the organizational closure of O; otherwise it is outside.
+
+Key point: inside and outside are not spatial regions but a relation of participation. This yields a counterintuitive but substantive corollary: "inside" can be spatially located outside.
+
+  Example: gut microbiota are spatially located in the intestinal lumen (topologically outside the body), but they participate in the host's metabolic closure and are therefore inside in the metabolic sense.
+  Example: outsourced functions, symbiotic partners, and extended cognitive tools can be partly inside according to the relation of participation.
+
+This is consistent with this paper's view of space: space is not a container but action-anchored gradient proximity; the substance of proximity is coupling, not metric distance. Advancing this view from R-cognitive to R-ontological has a cost marked in 6.4.
+
+6.4 Objectivity: A Relational Reconstruction of Fiat and Bona Fide Boundaries
+
+Smith and Varzi (2000) distinguish:
+  fiat boundary: drawn by convention (national borders, the equator, time-zone lines).
+  bona fide boundary: grounded in physical discontinuity (coastlines, membranes, phase boundaries).
+
+This paper's reconstruction: both are coupling gradients; the difference lies in the source that maintains the gradient:
+  the gradient of a fiat boundary is maintained by cognitive cuts or institutional arrangements;
+  the gradient of a bona fide boundary is maintained by the system's own organizational closure.
+
+Core claim: a bona fide boundary is not "a surface between substances" but "the coupling differential of organizational closure." Objective boundaries therefore do not require substances.
+
+It must be tested whether this reconstruction is merely a renaming. This paper offers a testable difference:
+
+  Physical discontinuity ≠ boundary. After a cell dies, the physical discontinuity of the membrane remains, but it no longer exists as "the boundary of that cell," because organizational closure has stopped. Conversely, a forming cell colony may not yet have a clear physical discontinuity, yet may already have a boundary in the sense of organizational closure.
+
+This corollary is testable (whether the cessation of closure and the disappearance of the boundary are synchronized), so the reconstruction is not a pure renaming but yields different empirical predictions. [Defensible inference]
+
+Honest marking of the cognitive component: the choice of threshold has a conventional component (how much θ counts as a boundary), but the existence and location of the coupling differential do not depend on convention. The position of this paper is therefore: a boundary has an objective core (the differential) and a conventional shell (the threshold). This paper does not claim that boundaries are entirely conventional, nor that they are entirely given ready-made. [Honest qualification]
+
+6.5 Distinction and Difference: The Order Is Not Circular
+
+Risk: a boundary produces distinction, while distinction seems to presuppose a boundary; circularity.
+
+This paper's order:
+  distinguishability (the residual primitive of Chapter Four) → coupling gradient → threshold band (boundary) → inside/outside distinction.
+
+There is no circle, because distinguishability is neither a boundary nor a relation; it is the condition under which both are possible. This paper here explicitly depends on the counter-thesis of Chapter Four: it has abandoned pure relationism. If a reader insists on pure relationism, the construction of this chapter does not hold for that reader. This paper does not conceal this dependence. [Honest qualification]
+
+6.6 The Dynamism and Multivaluedness of Boundaries: A Cost That Must Be Paid
+
+Boundaries change with relations and can therefore be fuzzy, multiple, and nested. Example: where is the boundary of a person? Skin? Gut microbiota? Tools? A mobile phone?
+
+This paper's answer is not sophistry but precision: a boundary is relative to a particular closure system. By physiological closure, microbiota are partly inside and a mobile phone is outside; by cognitive closure, a mobile phone can be partly inside. "Individual boundary" is therefore multivalued and varies with the chosen closure.
+
+This paper acknowledges that this is a cost rather than an advantage: it makes the everyday intuition of "one clear boundary" fail. This paper does not claim that this failure is a good thing; it claims only that it is more faithful to the facts of organizational closure than "a boundary is a ready-made surface." [Honest qualification]
+
+6.7 The Construction of the Theory of Boundaries and Self-Check
+
+  D6.1  Boundary = threshold band of coupling asymmetry (thick, two-sided, movable).
+  D6.2  Inside/outside = a relation of participation in organizational closure, not a spatial region.
+  D6.3  Bona fide boundary = the coupling differential maintained by organizational closure; physical discontinuity is not the same as boundary.
+  D6.4  A boundary has an objective core (the differential) and a conventional shell (the threshold).
+
+Self-check:
+  T1  Can "boundary" be removed? Yes: if closure stops, the boundary disappears (6.4). A boundary is therefore not a bearer. Pass.
+  T2  Does the "threshold band" have an intrinsic nature? Its determination derives from κ and θ, with no independent determination. Pass.
+  T3  What guarantees the cross-temporal identity of a boundary? The continuity of closure. No intrinsic carrier is invoked. Pass.
+  Residual risk  Is κ itself reified into a "field"? This paper acknowledges the risk; Chapter Nine addresses it. [Unresolved, deferred]
+
+Chapter conclusion: boundaries can be defined without presupposing two independent substances, and their objectivity can be guaranteed by organizational closure. The cost is that boundaries lose absoluteness and single-valuedness, and depend on the residue of distinguishability from Chapter Four.
+
+═══════════════════════════════════════════════════════════════════════════
+Chapter Seven: Relational Structure and the Generation of Individuals
+═══════════════════════════════════════════════════════════════════════════
+
+This chapter answers the third question of the generative group: if an individual is not an independent unit prior to relations, what exactly is an individual? The core claim is: an individual is a trackable positional bundle of organizational closure, and the concept of an individual is a mixed category that cannot be fully de-cognitiveized. The chapter also clarifies a layer that is easily confused: the occurrence of individuation and the counting of individuals are not the same thing.
+
+7.1 The Traditional Definition of the Individual and Its Etymological Trap
+
+The Latin individuum means "that which cannot be divided." The traditional definition therefore contains three claims: indivisibility, independent existence, and essential identity.
+
+This paper's diagnosis: indivisibility is a negative definition that nonetheless performs a positive function. "Indivisible" is always relative to some operation of division: an electron is indivisible under current experimental conditions, a cell is divisible but still an individual, and a crowd is divisible but is an individual in certain functional senses. Indivisibility is therefore not the essence of the individual but a resolution function of the operation of division. This is consistent with a basic judgment of this paper: individuation is always relative to some resolution of division.
+
+But this paper must here make a distinction; otherwise it will mistake a conclusion at the cognitive level for an ontological conclusion.
+
+7.2 The Distinction between Occurrence and Counting
+
+A set of common conclusions about individuation, identity, and the subject falls mostly at the R-cognitive level: individuation is a cut, identity is tracking, and the subject is the cut itself. If these conclusions are read directly as R-ontological, they amount to the claim that "the world has no independent individuals; individuals are entirely cognitive constructions." Chapter One has marked this leap as illegitimate.
+
+This chapter makes the following distinction:
+
+  Layer of occurrence (R-ontological): the establishment of organizational closure is a process that does not depend on an observer. The formation of a vortex, the division of a cell, and the differentiation of an ecological niche are physical facts; their closure does not require someone to cut in order to occur.
+  Layer of counting (R-cognitive): which closure counts as "one individual," where to draw the boundary, and how to track it across time are cognitive operations.
+
+  [Defensible inference] Therefore: the occurrence of individuation is real; the counting of individuation is cognitive.
+
+This distinction separates this paper both from substantialism (the individual is not a ready-made independent unit) and from the constructivism that treats the individual entirely as a cognitive product (the individual is not entirely a cognitive product). This is the most crucial stratification this paper makes on the question of the individual.
+
+Argumentative support: a vortex still maintains its organizational closure when no one observes it; its components are constantly replaced while the vortex structure persists. If individuation were purely a cut, then no vortex should exist when no one cuts—but this conflicts with the fact that "a vortex still carries away sand and mud where no one is present." Hence the occurrence of closure does not depend on cutting. [Defensible inference]
+
+[Examination of the premise] This argument depends on the premise "a vortex is closed when no one is present," whose ontological status must be made explicit: it is a commonsense-realist intuition, not a purely philosophical theorem. This paper does not pretend that it has been independently proven. It can offer two supports: first, it is consistent with the definition of objectivity in Chapter Eight—the distribution of resistance in closure does not change with cognitive cuts, so its occurrence does not depend on cutting; second, denying it would require admitting that sand and mud are not carried away when no one observes them, a cost that is extremely high. But this paper acknowledges that these two supports themselves presuppose a kind of realism, so the argument is invalid against a thoroughgoing anti-realist. This paper therefore labels "occurrence is real" as [Defensible inference, dependent on a commonsense-realist premise], not as an unconditional conclusion. This is the limit of the distinction: the distinction itself also rests on a premise that has not been fully examined. [Honest qualification]
+
+Honest qualification: this paper does not therefore claim that "the world supplies individual units ready-made." What is given in the world is closure processes, not countable units. Units still require counting operations. The replacement of E3 is therefore still incomplete.
+
+7.3 The Definition of the Individual: A Mixed Category
+
+  D7.1  Individual: I = ⟨O, B, T⟩, where
+    O = organizational closure (the existential component),
+    B = positional bundle (the structural component),
+    T = tracking (the cognitive component).
+
+Three points:
+
+  (1) The individual is not a purely ontological item. It is a mixed category. This paper honestly acknowledges that it is impossible to fully de-cognitiveize "the individual," because the quantifier "one" itself carries a counting operation.
+  (2) The three components cannot be reduced to one another. O does not entail T (there can be closure without anyone tracking it); T does not entail O (one can track a phantom with no closure, such as a fictional character). The concept of the individual therefore has failure cases: with O but no T, the individual is not recognized; with T but no O, the individual is misidentified. Both failures are real, so the definition has empirical content.
+  (3) The individual is a result rather than a starting point (Simondon). The operation of individuation produces the individual, and the individual always carries an unindividuated reserve and can therefore continue to individuate. This paper does not adopt Simondon's entire metaphysics of pre-individual being, only his order of genesis.
+
+7.4 Identity and Persistence: An Operational Criterion
+
+This paper distinguishes three kinds of identity: qualitative identity, numerical identity, and sortal identity, which cannot be reduced to one another. This paper does not attempt to unify them by relational structure, but gives the source of each:
+
+  Qualitative identity ← invariants (D5.1 in Chapter Five).
+  Numerical identity ← tracking operations (T).
+  Sortal identity ← classificatory cuts.
+
+The criterion of persistence (an increment claimed by this paper):
+
+  D7.2  Persistence criterion: the identity boundary of an individual lies at the interruption of organizational closure, not at the change of components.
+
+  If closure is continuous while all components are replaced → the same individual (the Ship of Theseus, Chapter Five).
+  If closure is interrupted and then restarts → numerical identity loses a determinate answer; this paper does not force an adjudication of "the same" or "not the same."
+  If closure is continuous but the type of organization changes abruptly (metamorphosis, phase transition, institutional revolution) → qualitative identity breaks while numerical identity may persist; this paper acknowledges that the use of "the same individual" here is a continuation of tracking, not a continuation of essence.
+
+This criterion is more operational than the traditional question "has the essence changed?", because the interruption of closure is observable (death, disintegration, extinction), whereas a change of essence is often undecidable. [Defensible inference]
+
+7.5 Difference and Identifiability: Weak Discernibility and Its Limits
+
+Question: if individuals have no fixed essence, how are they distinguished from one another?
+
+This paper's answer: weak discernibility—two individuals can be distinguished by the relations between them without requiring a difference in intrinsic properties.
+
+[Formal model] The discussion of quantum indistinguishable particles provides an example of this formal possibility: two particles can be distinguished by the relation "being in the same antisymmetric state," even though their intrinsic properties are exactly the same (Saunders 2006; Muller & Saunders 2008).
+
+[Formal-model disclaimer] This paper does not claim that quantum mechanics proves it, nor that individuals are quantum particles. It borrows only the formal possibility that "relations can distinguish without intrinsic difference," in order to show that the inference "without essence, no distinction" does not hold. This is another expression of the methodological disagreement with OSR: this paper does not use physics as proof.
+
+Limits (which must be acknowledged):
+
+  Limit 1: weak discernibility gives difference, not thisness (haecceity). Two weakly discernible individuals can still be exchanged without changing any relational fact. The replacement of E3 (units of counting) is therefore incomplete.
+  Limit 2: this paper's supplement is the historical trajectory of the positional bundle: two isomorphic individuals with different trajectories can be numerically distinguished. But the distinction of trajectories presupposes the distinguishability of positions, and so returns to the domain residue of Chapter Four. This paper does not claim that this supplement eliminates the residue.
+  Limit 3: this paper therefore acknowledges that numerical individuality has an unrelationalizable residue. It does not name this residue a substance (it has no intrinsic nature and bears no properties), but it does not reduce it to relations either. It is part of the residue. [Unresolved]
+
+7.6 Handling the Circularity Charges: What Is Solved and What Is Merely Deferred
+
+Charge 1: "stability" presupposes identity. → The failability criterion in Chapter Five shows that failable maintenance has empirical content, but the definitional circle is deferred. Mitigated.
+Charge 2: "pattern" presupposes identifiability. → Identifiability is given by tracking, and tracking is an operation, not a substance. Mitigated, but the cognitive component is not eliminated.
+Charge 3: the identification of closure presupposes an individual. → Handled by the occurrence/counting distinction in 7.2: the occurrence of closure does not presuppose an individual, while the counting of closure presupposes a cut. Mitigated.
+Charge 4: if one demands an individual entirely free of cognitive components, the circle cannot be eliminated. → Unresolved. This paper abandons that demand and acknowledges the cost.
+
+This paper does not claim that "the circularity has been thoroughly solved." It claims that the circle has been decomposed into four sub-problems, three of which are mitigated and one of which is explicitly abandoned. The reason for abandonment is that the demand for a concept of the individual entirely free of cognitive components may itself be a residue of Hypothesis 4 (counting precedes units). [Honest qualification]
+
+7.7 A Non-Substantialist Theory of the Individual: Summary and Self-Check
+
+  D7.1  Individual = ⟨organizational closure, positional bundle, tracking⟩, a mixed category.
+  D7.2  Persistence criterion: the identity boundary lies at the interruption of closure.
+  D7.3  Occurrence is real; counting is cognitive.
+  D7.4  Difference is given by weak discernibility + trajectory; numerical individuality has an unrelationalizable residue.
+
+Contrast with substantialism:
+  Substantialism: individual = bearer + essence; identity is guaranteed by the bearer; difference is given by essence.
+  This paper: individual = closure + positional bundle + tracking; identity is guaranteed by continuous closure + tracking; difference is given by relations + trajectory.
+  What this paper loses: absolute numerical identity, a fully de-cognitiveized concept of the individual.
+  What this paper gains: operational handling of component replacement, closure interruption, and isomorphic individuals.
+
+Self-check:
+  T1  Can the "positional bundle" be removed? Yes: if closure dissolves, the bundle dissolves. Pass.
+  T2  Does the "positional bundle" have an intrinsic nature? Its determination derives from the constraint structure. Pass.
+  T3  Is the cross-temporal identity of the "individual" guaranteed by an intrinsic carrier? No. It is guaranteed by closure + tracking. Pass, but T is a cognitive component, which this paper acknowledges.
+  Residual risk  Does "organizational closure" become a new substance? Chapter Nine addresses this. [Unresolved, deferred]
+
+Chapter conclusion: the individual can be defined without presupposing an independent bearer, but the concept of the individual necessarily contains a cognitive component, and numerical individuality has a residue. This paper does not conceal either point.
+
+═══════════════════════════════════════════════════════════════════════════
+Chapter Eight: Relational Structure and the Mode of Existence of Matter
+═══════════════════════════════════════════════════════════════════════════
+
+This chapter answers the fourth question of the generative group: if there is no independent material substance, what exactly is matter? The core claim is: materiality = resistance to reconfiguration; objectivity = cross-cut invariance. This is also the chapter in which the discipline concerning physics is strictest.
+
+8.1 Three Commitments of the Traditional View of Material Substance
+
+  Descartes: matter = extended substance, self-subsistent, whose essence can be determined apart from all relations (S2, S3).
+  Aristotle: matter = the bearer of potentiality, on which form acts (S1).
+  Modern atomism: matter = impenetrable particles, with hardness and impenetrability as intrinsic properties (S2).
+
+All three share three commitments: self-subsistence, impenetrability, and substratum. This paper tests what work "matter" can still do once these three are canceled.
+
+8.2 Materiality = Resistance to Reconfiguration
+
+  D8.1  Materiality: the materiality M(B) of a positional bundle B is the distribution of resistance to reconfiguration of its relational configuration, i.e., the structure of the cost required to change the couplings in B.
+
+Key point: matter is not "material" but a modal fact—some relational changes are unavailable to a system, or extremely costly.
+
+Why does this explain hardness and impenetrability? Because the substance of "impenetrability" is: my action cannot rewrite the coupling configuration at that place. I cannot pass my hand through the wall, not because there is an impenetrable substance inside the wall, but because the constraint configuration there is not open to my intervention.
+
+This is consistent with this paper's treatment of causation: the causal arrow is the shadow of the intervenor. Here likewise: the resistance of matter is the shadow of failed intervention. Resistance is not an intrinsic property of things but an asymmetry between intervention and constraint. [Defensible inference]
+
+Subjectivization must be prevented immediately: resistance is not "I feel it is difficult." If resistance were merely a subjective feeling of ease or difficulty, materiality would change with mood, which is plainly absurd. The definition of objectivity in 8.4 is designed precisely for this.
+
+8.3 The Relationality of Material Properties
+
+Traditionally, matter is thought to have intrinsic properties (mass, hardness, charge), while relations are external. This paper reverses the order:
+
+  So-called "intrinsic properties" are features of resistance that remain invariant under an extremely wide family of transformations.
+  So-called "external relations" are couplings that vary under a narrower family of transformations.
+
+Intrinsic and extrinsic are therefore not two kinds of property but differences in degree of invariance. Mass appears intrinsic because it is extremely stable under the everyday family of transformations; hardness appears intrinsic because it is not open to most mechanical interventions. Once the family of transformations is enlarged (high temperature, high energy, strong fields), so-called intrinsic properties change.
+
+[Defensible inference] Intrinsicality is a limit case of invariance, not another category alongside relations. This removes the last hiding place of S2 in the domain of matter.
+
+[Discipline-of-physics disclaimer] The "high temperature, high energy, strong fields" in this section are only everyday examples, used to show that invariance is scale-dependent. This paper does not cite any specific physical theory (quantum entanglement, field theory, interaction) as proof, nor does it claim that any physical conclusion follows from it. This paper explicitly excludes the substitution of philosophical speculation for physics.
+
+8.4 Objectivity = Cross-Cut Invariance
+
+  D8.2  Objectivity: a quantity or structure X is objective if and only if X remains invariant under different cognitive cut schemes.
+
+This definition preserves the entire work of objectivity:
+  Intersubjective agreement: different observers using different cut schemes obtain the same X.
+  Predictability: X does not change with my will, so it can be used for prediction.
+  Non-arbitrariness of failed intervention: I cannot think the stone soft, because the distribution of resistance remains invariant when my cut scheme changes.
+
+This is more precise than "an independent bearer," because it provides a test procedure for objectivity: vary the cut scheme and see what remains invariant. The traditional definition says only "independent of the mind" without saying how to test independence. [Defensible inference]
+
+Steelman objections (the strongest forms must be given):
+  Objection 1: cross-cut invariance still presupposes "something that is cut," so it is still substantialism.
+  Objection 2: invariance is something we identify, so objectivity is still idealism.
+  Objection 3: this is merely a refined version of "everyone agrees."
+
+This paper's responses:
+  To objection 1: what is cut need not be a bearer; it can be a constraint configuration. Chapter Four has already argued that the bearer is redundant.
+  To objection 2: this paper distinguishes the fact of objectivity from the statement of objectivity. The fact (the distribution of resistance does not change with cuts) does not depend on our identifying it, just as a vortex remains closed when no one is present; the statement ("X is objective") requires a cut scheme and is therefore cognitively relative. Confusing the two generates objection 2.
+  To objection 3: agreement is fallible and variable; cross-cut invariance is not agreement but what remains when people disagree. Two people can both be wrong, but the invariant does not change because of their error. It is therefore not conventionalism.
+
+Honest conclusion: the definition of objectivity in this paper belongs to a kind of transcendental structuralism, not strong realism. Strong realism requires the world to supply ready-made units and intrinsic natures; this paper denies this. It holds that objects are constituted by cuts and tracking, and that objectivity is invariance under these constitutive operations. For a strong realist, this is indeed a form of anti-realism, and this paper does not conceal it. This paper does not claim that this disagreement has been resolved. [Unresolved]
+
+[Self-identification of the explanatory circle] This definition contains an explanatory circle, which must be made explicit rather than concealed: objectivity = cross-cut invariance, while the selection of "which cut schemes count as a valid family of transformations" depends on the prior identification of invariants. In other words, we use invariants to filter cut schemes, and we use cut schemes to define invariants. This paper's mitigation: this circle is not a purely formal definitional circle but a constitutive circle in inquiry—every identification starts from some provisional scheme and tests the robustness of invariants by expanding the family of schemes. But it cannot be "gradually eliminated," because identifying X across cuts already presupposes the identity of X. The circle is therefore mitigated rather than eliminated, and is placed on the list of unresolved items (U8). This paper does not claim that the definition of objectivity is free of circularity. [Unresolved]
+
+8.5 Matter, Energy, Space-Time, and Change: Unified in the Constraint System
+
+This paper offers relational restatements of four categories:
+  Materiality = resistance to reconfiguration (D8.1).
+  Energy = the available budget of transformation, i.e., the amount of configurational change that can be brought about.
+  Space-time = accessibility order (Chapter Five) and coupling gradient (Chapter Six).
+  Change = order in configuration space, not motion within a container.
+
+The four are unified in the constraint system; four kinds of substance are not required.
+
+[Honest qualification] This is only a conceptual restatement, not a physical theory. In physics, energy has precise dimensions and conservation laws, and space-time has a metric structure; this paper's "budget" and "order" are only formal analogies and cannot be equated with physical quantities. This paper does not claim that this restatement yields any physical prediction, nor that it is superior to physical definitions. Its role is only to show that the four categories can be placed within one non-substantialist framework without positing a different substance for each.
+
+8.6 The Persistence of Material Structure
+
+The persistence of matter = invariance of the distribution of resistance (S-3 in Chapter Five).
+
+Example: the rusting of iron. The traditional description: "the same substance lost metallic properties and acquired oxide properties"—this presupposes bearer + property change. This paper's description: "the constraint configuration of the positional bundle changes, and the distribution of resistance changes accordingly"—no bearer is required.
+
+This paper does not claim that this description is more useful chemically; it claims only that it is more economical ontologically. [Honest qualification]
+
+8.7 Theoretical Limits of the Relational View of Matter: Four
+
+  L1  Resistance requires measurement, measurement requires units, and units require counting → returns to E3 and the residue of Chapter Four. This paper does not solve this.
+  L2  Cost relative to which system? Costs differ for different intervenors. This paper defines objective materiality as "the part invariant across intervenors," but this makes materiality stratified and relational rather than absolute. This paper acknowledges the cost.
+  L3  This paper cannot explain why there is resistance rather than no resistance, i.e., why the constraint system is non-trivial. This is another manifestation of the residue of Chapter Four. This paper does not explain it and explicitly acknowledges this.
+  L4  The physical concept of matter has precise mathematical structure and empirical content; this paper's "resistance" does not. The view of matter here is therefore a restatement of ontological categories; it cannot replace physics, nor compete with it on empirical predictions.
+
+Chapter conclusion: matter can be restated as resistance to reconfiguration without positing an independent substance, and its objectivity is guaranteed by cross-cut invariance. The cost is abandoning strong realism, acknowledging the stratified character of materiality, and acknowledging the four limits L1–L4. This paper regards the cost as acceptable, but does not claim that it is costless.
+
+═══════════════════════════════════════════════════════════════════════════
+Chapter Nine: The Systematic Construction of a Relation-Generative Ontology
+═══════════════════════════════════════════════════════════════════════════
+
+This chapter assembles the results of the previous eight chapters into a testable framework and performs a self-check for covert re-substantivalization on the framework itself. The honest declaration of this chapter: the following axiomatization is semi-formal; its consistency check is a conceptual check, not a model-theoretic proof. This paper does not claim to provide a complete axiomatic system.
+
+9.1 Basic Concepts and Primitives
+
+  Δ   domain of distinguishability (the residual primitive, neither substance nor relation)
+  P   set of positions (distinguishable sites in Δ)
+  C   constraint system (the rule level)
+  Σ   candidate configuration set; Σ_C   the configuration set allowed by C
+  κ   coupling function (a formal device)
+  Cl  organizational closure (a process)
+  Tr  tracking (a cognitive operation)
+  Inv invariant operator
+
+9.2 Basic Propositions (Axiomatic Statement)
+
+  A1  Non-bearerhood: there is no bearer whose determination is independent of C.
+  A2  Constitutivity: the entire determination of a position p is given by its relational profile.
+  A3  Filtering: C acts on Σ to yield Σ_C ⊆ Σ; C does not create Σ.
+  A4  Failability of closure: Cl is a process that can fail in time, not a definition.
+  A5  Invariance: Stable(S,T,I) ⟺ I is invariant under T.
+  A6  Boundary generation: Bd(O) = the transition band where κ crosses θ.
+  A7  Mixed nature of the individual: I = ⟨Cl, B, Tr⟩.
+  A8  Modal nature of matter: M(B) = the distribution of resistance to reconfiguration.
+  A9  Objectivity: Obj(X) ⟺ X is invariant across cut schemes.
+  A10 Residue: Δ is neither substance nor relation, and is not generated by C.
+
+9.3 Theoretical Structure: Two Levels and One Residue
+
+  The rule level: C (constraint). Not an inhabitant but a restriction.
+  The instance level: P, Σ_C, κ, Cl. Configurations and processes.
+  The residue: Δ. The condition under which the two levels are possible.
+
+This structure follows directly from the two adjudications of Chapter Four: the type distinction (rule/instance) blocks Bradley's regress; the domain argument establishes Δ. This paper does not claim that this structure is unique, only that it is the one it can hold consistently.
+
+9.4 Relation, Change, and Generation
+
+  Relation = constraint (not a term).
+  Change = accessibility order in configuration space (not motion in a container).
+  Generation = the establishment of closure under constraints (not assembly from ready-made materials).
+
+The three are unified in "the dynamics of configuration space." This paper acknowledges that H4 (the grounding of time) is unresolved, so the word "dynamics" here is formal and does not presuppose physical time.
+
+9.5 Unified Explanation: The Quartet of Invariants
+
+This paper proposes a framework of unified explanation: each of the four core concepts can be formulated in the format "remains invariant relative to some family of transformations."
+
+  Concept      Family of transformations     Invariant (broad sense)
+  Stability    temporal perturbation family   organizational feature I
+  Boundary     coupling family                the location of the κ differential
+  Individual   component-replacement family   organizational closure Cl
+  Matter       intervention family            distribution of resistance M
+
+The nature of this unity must be limited immediately: the four do not share one transformation group, nor do they constitute a strict structural homomorphism. What they share is one format of questioning—not "what thing persists?" but "what remains invariant under what transformations?" The "quartet of invariants" is therefore a methodological unity, not a structural identity.
+
+  [Defensible inference] Traditional substantialism explains the four by one substance; this paper explains the four by one "transformation–invariant" format. The former is a unity in substance, the latter a unity in the format of questioning. This paper does not claim that the latter is stronger than the former; it shows only that the four can be placed within one analytical framework without introducing a bearer. Its limits are tested in Chapter Ten.
+
+9.6 Consistency Check: Five Pairs of Latent Tensions
+
+  K1  A1 (no bearer) vs. A10 (Δ is not generated by C).
+      Tension: is Δ itself the bearer?
+      Response: Δ has no intrinsic nature, bears no properties, and guarantees no identity, so it satisfies neither S1, S2, nor S4. It is only distinguishability.
+      Honest marking: this is the most tense pair in the whole system. The response is definitional (Δ does not satisfy the definition of substance) and therefore not an independent proof. If an opponent claims that "the ultimate foundation is substance," this paper cannot refute it without changing the definition. [Unresolved risk, listed in Chapter Ten as one of the weakest points]
+
+  K2  A3 (C only filters) vs. Proposition 3 (constant change).
+      Tension: if C only filters, where does change come from?
+      Response: the parameters of C can vary, or the candidates in Σ can vary.
+      Honest marking: this requires a "source of change," which this paper does not explain. [Unresolved]
+
+  K3  A4 (closure is a process) vs. A1 (no bearer).
+      Tension: does a process require a bearer?
+      Response: a process is an order of configurations, not a thing.
+      Honest marking: the distinguishability of the order still returns to Δ. The residue is located, not eliminated.
+
+  K4  A7 (Tr is a cognitive operation) vs. A1.
+      Tension: is the cognitive system a substance?
+      Response: on the theory of this paper, the cognitive system is also a positional bundle + closure, so there is no contradiction.
+      Honest marking: this produces self-reference—the theory is proposed by a system constructed according to the theory. Self-reference is not contradiction, but the stability of self-reference is not proven here. [Unresolved]
+
+  K5  A9 (cross-cut invariance) vs. A2 (all determination comes from C).
+      Tension: if C changes, positions change; what remains invariant?
+      Response: what remains invariant is a higher-order invariant across C.
+      Honest marking: this pushes toward "the structure of structures" and carries a risk of regress. This paper takes Δ as the endpoint, but this is a decision, not a discovery. Recursion has no natural end; every stopping point is a choice. This paper explicitly marks the choice and does not pretend that it is necessary. [Honest qualification]
+
+9.7 Self-Check for Covert Re-Substantivalization: The Full T1–T3 Table
+
+  Concept      T1 removable   T2 no intrinsic nature   T3 identity not bearer-guaranteed   Verdict
+  Position p   yes            yes                      yes                                  pass
+  Bundle B     yes            yes                      yes                                  pass
+  Closure Cl   yes            yes                      yes (failable)                       pass
+  Invariant I  yes            yes                      yes                                  pass
+  Threshold Bd yes            yes                      yes                                  pass
+  Resistance M yes            yes                      yes                                  pass
+  Tracking Tr  yes            yes (operation)          not applicable                       pass (cognitive component acknowledged)
+  Constraint C partial        doubtful                 doubtful                             not fully passed
+  Distinguishability Δ  no     doubtful                 not applicable                       not passed (as foundation)
+
+The probative force of this table must be limited: T1–T3 are necessary tests, not sufficient tests. T2 in particular is easily passed trivially—any item defined as structural will pass the test "its determination comes from structure," but this confirms only the form of the definition, not that the item has not been covertly re-substantivalized. T1 tests functional replaceability, not "whether it is posited as a bearer." Thus "pass" means only that, according to this paper's definition of substance, these items are not assigned an S2 residue; it does not mean that the vocabulary of this paper is immune to re-substantivalization. A genuine test should ask whether an item bears explanatory work that can only be borne by something more than structure. The judgments that C and Δ do not pass are made in precisely this sense.
+
+Honest account of the two failures:
+
+  The problem of C: C has content (which configurations are allowed), and this content does not come from a higher-level structure. C therefore has a suspected S2 residue—it may be a "rule-entity with an intrinsic nature." This paper's mitigation: understand C as "a distribution of differences" rather than a thing. But this is mitigation, not solution. C is the item most likely to become a new substance in this paper. [Unresolved, explicitly acknowledged]
+
+  The problem of Δ: Δ is a primitive and cannot be removed, so T1 fails. This paper does not claim that Δ is a substance, but acknowledges that Δ takes over part of the function of traditional substance—the ultimate foundation. This is the largest honest concession of this paper: it eliminates most substances but retains a residual item functionally similar to a foundation. It does not call Δ a substance because it has no intrinsic nature; but it acknowledges that if "substance" is functionally defined as "ultimate foundation," then Δ is a substance. This paper does not claim to have won this definitional dispute. [Unresolved]
+
+9.8 Comparison of Explanatory Power with Traditional Substance Ontology
+
+  Explanandum              Substantialism        This paper              Assessment
+  Unity of property attribution  bearer          organizational closure   this paper is more operational, but contains a cognitive component
+  Bearing of change        enduring substance    continuous closure + invariant  this paper is more operational
+  Units of counting        natural units         weak discernibility + tracking  substantialism is superior
+  Objectivity              independent existence cross-cut invariance    this paper is more testable, but is transcendental structuralism
+  Individual boundary      ready-made surface    threshold band           this paper is more faithful to the facts, but multivalued
+  Theoretical simplicity   substance + relation + property  constraint + position + residue  this paper has fewer items, but the nature of the residue is unclear
+  Practical economy        high                  low                      substantialism is superior
+
+Honest conclusion: this paper is not comprehensively superior to substantialism. It is more precise in the treatment of change, boundaries, and stability; it is weaker on counting and practical economy. It therefore does not claim that "substantialism should be abandoned," but only that "the S2 commitment of substantialism is explanatorily omissible, and that once omitted, stability and boundaries can receive a more operational formulation." This is a limited claim, and this paper regards it as more credible than a claim of comprehensive replacement. [Honest qualification]
+
+9.9 A Precise List of Theoretical Contributions
+
+The contributions claimed by this paper are limited to:
+  C1  The decomposition of S1–S5 and the precise targeting of S2; the diagnosis of the bundled tasks of determination and bearing.
+  C2  The distinction between positional and substratal relata (supported by the D3 redundancy argument; Yoneda serves only as a consistency note).
+  C3  The distinction between relation-as-term and relation-as-constraint; the type-distinction adjudication of the regress.
+  C4  The quartet of invariants (a unified analytical framework for stability, boundary, individual, and matter; the four share a "transformation–invariant" format but not one transformation group).
+  C5  The T1–T3 self-check and the failability criterion; the occurrence/counting distinction (T1–T3 are necessary but not sufficient; the criterion shows that closure can fail but does not eliminate the definitional circle).
+  C6  The domain argument (establishing a non-relational residue under the filtering model; a conditional conclusion for constitutive relationism).
+
+What is not a contribution of this paper: relational ontology, process ontology, structural realism, individuation theory, organizational closure, weak discernibility, and the fiat/bona fide distinction. All have clear predecessors, identified one by one in Chapter Three.
+
+═══════════════════════════════════════════════════════════════════════════
+Chapter Ten: Objections and Theoretical Limits
+═══════════════════════════════════════════════════════════════════════════
+
+This chapter gives the strongest form (steelman) of ten objections, then a response, then an adjudication. Adjudications are of three grades: solved (the argument is closed), mitigated (the difficulty is located or reduced but not eliminated), and unresolved (this paper cannot handle it). This paper does not use the device of "dissolving a difficulty by redefinition"; wherever a difficulty is handled by definition, it is marked as mitigated or unresolved.
+
+10.1 Objection One: Without Substances, How Do Relations Exist?
+
+Strongest form: a relation is something "between." "Between" presupposes two ends. Without two ends, "between" is meaningless; therefore relations cannot exist.
+
+Response: this paper distinguishes positional relata from substratal relata (C2). It acknowledges that "between" presupposes two ends, but the two ends can be positions rather than bearers. Positions are determined by constraint structures and have no intrinsic nature.
+
+Adjudication: mitigated. This paper does not eliminate "two ends"; it eliminates "the intrinsic nature of the two ends." If an opponent insists that "the two ends must have an intrinsic nature," this paper responds with the D3 redundancy argument (Yoneda serves only as a consistency note), but that is an Ockhamist argument, not a refutation. This paper does not claim to have solved the objection.
+
+10.2 Objection Two: Do Relations Necessarily Require Relata?
+
+Strongest form: the semantic objection—any model requires a non-empty domain D, and valuation requires elements of D. Without terms, no truth value.
+
+Response: Chapter Four addresses this directly. This paper acknowledges the necessity of a domain, distinguishes the elements of the domain as positions rather than bearers, and uses Yoneda to show that positions cannot be eliminated; the redundancy of the bearer is supported by the D3 redundancy argument.
+
+Adjudication: solved (under the distinctions of this paper). But it must be limited: what is solved is "whether eliminating the bearer requires terms," not "whether eliminating all terms is possible." This paper regards the latter as impossible and has abandoned it. The "solved" here is therefore bounded. [Honest qualification]
+
+10.3 Objection Three: Does Denying Independent Substances Covertly Presuppose Some Substance?
+
+Strongest form: your "constraint system C" has content, has identity, and does not depend on anything else, so C is a substance. Your "domain of distinguishability Δ" is the ultimate foundation, so Δ is a substance. You have merely changed the names.
+
+Response: the T1–T3 self-check in Chapter Nine has already acknowledged that C does not fully pass T2 and Δ does not pass T1. This paper does not deny the force of this charge. Its mitigation: C can be understood as a distribution of differences rather than a thing; Δ has no intrinsic nature and bears no properties.
+
+Adjudication: unresolved. This is the most serious unresolved item of this paper. It acknowledges that if "substance" is functionally defined as "an ultimate foundation with content," then it has retained substance. It holds only under the definition "substance = a bearer with an intrinsic nature." This paper does not claim to have won the definitional dispute. [Unresolved, listed as weakest points W1 and W2]
+
+10.4 Objection Four: Does "Everything Is Relation" Fall into Infinite Regress?
+
+Strongest form: Bradley's regress; or the regress of "the structure of structures" (K5).
+
+Response: the type distinction of Chapter Four (rule level/instance level) blocks Bradley's regress; the higher-order invariant regress of K5 terminates at Δ.
+
+Adjudication: mitigated. Bradley's regress does not start under this paper's type choice, but that choice is a decision, not a discovery. The endpoint of K5 is a choice, not a necessity. This paper does not claim that the regress is "solved," only that it is stopped at an explicitly marked choice. Recursion has no natural end; every end is a decision. [Honest qualification]
+
+10.5 Objection Five: Do Relational Patterns Themselves Become New Substances?
+
+Strongest form: "stable pattern," "organizational closure," and "positional bundle" are all things that can be referred to, counted, and persist, so they are substances.
+
+Response: the T1–T3 tests: the positional bundle can be removed (if closure dissolves, the bundle dissolves), has no intrinsic nature, and its identity is guaranteed by closure + tracking. It therefore does not satisfy the definition of substance.
+
+Adjudication: mitigated. These items pass the tests, but the tests themselves depend on the definition "substance = S1–S5"; moreover, T1–T3 are only necessary tests, not sufficient tests (see 9.7). If an opponent uses a broader definition of substance, the tests fail. This paper acknowledges this definitional dependence.
+
+10.6 Objection Six: If Matter Is Only Relational Structure, How Is Objectivity Explained?
+
+Strongest form: cross-cut invariance is still an invariance we identify, so it is idealism; or it is merely intersubjective agreement.
+
+Response: Chapter Eight distinguishes the fact of objectivity from the statement of objectivity; invariance does not depend on identification (a vortex remains closed when no one is present); agreement is fallible, and the invariant does not change because of error.
+
+Adjudication: mitigated. This paper offers transcendental structuralism, not strong realism. For a strong realist, the position of this paper is indeed anti-realist. This paper does not claim that this disagreement has been resolved. [Unresolved element]
+
+10.7 Objection Seven: If the World Contains Only Relations, How Are Relations Distinguished from One Another?
+
+Strongest form: how are R1 and R2 distinguished? If by their terms, circularity (terms are determined by relations); if by the intrinsic properties of relations, S2 is reinstated.
+
+Response: this paper offers an extensional distinction: R1 ≠ R2 if and only if Σ_R1 ≠ Σ_R2, i.e., the sets of configurations they exclude differ. This does not require an intrinsic nature of relations. The distinguishability of the elements of the configuration set comes from Δ, not from C, so there is no circle.
+
+Cost: this paper accepts extensionalism—if two constraints exclude the same set of configurations but are formulated differently, this paper does not distinguish them. Moreover, the ultimate source of relational difference is Δ, so the account partly depends on a non-relational residue.
+
+Adjudication: mitigated. There is no circle, but the account depends on the residue and pays the price of extensionalism. This paper does not claim that this is a costless solution.
+
+10.8 Objection Eight: Does Persistence Already Presuppose Identity?
+
+Strongest form: the "persistence" in "persisting relational structure" already presupposes cross-temporal identity, hence circularity.
+
+Response: the failability criterion of Chapter Five (failable maintenance has empirical content but does not eliminate the definitional circle); the occurrence/counting distinction of Chapter Seven (the occurrence of closure does not presuppose an individual); D7.2, the persistence criterion (the identity boundary lies at the interruption of closure).
+
+Adjudication: mitigated. Three sub-problems are handled, but the demand for "an individual entirely free of cognitive components" is abandoned. This paper acknowledges that this is a cost rather than a solution. [Unresolved element]
+
+10.9 Objection Nine: Does Relational Ontology Really Have Greater Explanatory Power?
+
+Strongest form: all your "explanations" are restatements. You replace "substance persists" with "closure is continuous," and "intrinsic property" with "invariant"; the information content has not increased, so there is no explanatory advantage.
+
+Response: this paper acknowledges that the charge is valid for some restatements (the restatement of matter and energy in Chapter Eight indeed yields no new predictions). But it claims two non-restatement increments:
+  Increment 1: the failability criterion provides an operational boundary of identity (the interruption of closure), an observable criterion that the essentialist criterion of substantialism cannot provide.
+  Increment 2: the boundary-band model yields a testable corollary—physical discontinuity is not the same as boundary (after a cell dies, the membrane remains but the boundary disappears). This is a prediction the surface model does not yield.
+
+Adjudication: mitigated, but the advantage is limited. This paper does not claim comprehensive superiority. The comparison table in 9.8 already acknowledges that substantialism is superior on counting and practical economy.
+
+10.10 Objection Ten: Is There a Specific Problem That Substantialism Cannot Explain but Relationism Can?
+
+Strongest form: if there is no such case, your theory is superfluous.
+
+This paper's honest answer: it cannot find a decisive problem that substantialism cannot in principle handle but this paper can.
+
+This paper can offer two non-physical cases that it handles more operationally:
+  Case 1  The life/non-life boundary: viruses, prions, autocatalytic networks. Substantialism asks "is it a biological substance?", which is hard to adjudicate; this paper asks "is it organizationally closed, and is the closure self-maintaining?", which is more operational.
+  Case 2  Boundary movement with systemic identity: endocytosis and exocytosis of the cell membrane, boundary drift in ecosystems. The surface model struggles with thickness and selective permeability; the band model accommodates them naturally.
+
+But this paper must acknowledge: substantialism is flexible enough—it can posit abstract substances, adopt four-dimensionalism, or treat boundaries as relational properties. The above cases are therefore advantages of degree, not a matter of principled unhandleability.
+
+Adjudication: unresolved (as a decisive argument). The explanatory claim of this paper is therefore limited to a local, gradual, operational improvement, not a paradigm replacement. This is one of the most important honest concessions of this paper. [Unresolved, listed as weakest point W3]
+
+10.11 Unresolved Problems: A List
+
+  U1  The S2 residue of C: the constraint system may itself be a new substance. (W2)
+  U2  The status of Δ: whether the ultimate foundation is a substance; the definitional dispute is not won. (W1)
+  U3  The grounding of time in H4: whether change presupposes prior time; this paper only mitigates.
+  U4  The residue of numerical individuality: weak discernibility does not yield "this one."
+  U5  The absence of a decisive case for explanatory power. (W3)
+  U6  The stability of self-reference: the theory is proposed by a system constructed according to the theory, and its stability is not proven.
+  U7  The source of change: under the filtering character of A3, where change comes from is not explained.
+  U8  The explanatory circle in the definition of objectivity: the selection of cut schemes depends on invariants, and the definition of invariants depends on cut schemes. This paper acknowledges that this is a constitutive circle that can be mitigated but not eliminated (see the self-identification in 8.4).
+
+This paper does not force an explanation of the above eight items. Where it cannot solve a difficulty, it explicitly acknowledges the limit and does not conceal it by definition or rhetoric.
+
+10.12 Identification of the Weakest Arguments
+
+Ordered by degree of weakness:
+  W1 (weakest)  The response in K1 that "Δ is not a substance" is definitional, not an independent proof. If an opponent claims that the ultimate foundation is substance, this paper has no independent resource to refute it.
+  W2  The covert re-substantivalization of C is unresolved; T2 is not passed.
+  W3  The comparison of explanatory power lacks a decisive case, so the claim of this paper can only be local.
+  W4  H4, time, is unresolved, so the formulation "relations constantly change" has a suspicion of circularity.
+  W5  The residue of numerical individuality makes the replacement of E3 incomplete.
+
+This paper regards W1 and W2 as structural: they cannot be repaired by further argument, only acknowledged as unresolved in order to remain honest. W3 sets the upper bound of the strength of the claim. W4 and W5 are local defects that later work may mitigate.
+
+═══════════════════════════════════════════════════════════════════════════
+Chapter Eleven: Conclusion
+═══════════════════════════════════════════════════════════════════════════
+
+11.1 Summary of the Study
+
+This paper begins from a thought experiment: suppose there are no independent things, only constantly changing relations. After a feasibility analysis, textual decomposition, transformation of the basic hypothesis, and the construction of four core concepts, the conclusion has a different shape from the starting point:
+
+  Non-substantialism (eliminating substratal relata) is defensible.
+  Pure relationism (only relations) is indefensible in the versions examined by this paper.
+  The final position is "constraint + position + residue of distinguishability," not "only relations."
+
+This result is not a departure from the starting point but a rule of honesty that constrains itself: it does not force the conclusion that substances do not exist merely because the initial hypothesis gives priority to relations.
+
+More precisely, the position of this paper is a kind of transcendental structuralism: objects are constituted by cuts and tracking; objectivity is invariance under these constitutive operations; the ultimate term Δ is the condition under which relations are possible. The work of this paper is therefore mainly rewriting rather than elimination—it offers a replaceable vocabulary rather than claiming that substantialism has been refuted. The negative conclusion (pure relationism requires a non-relational residue) remains credible, but its argument is conditional; this paper does not treat it as a completed proof.
+
+11.2 Item-by-Item Answers to the Ten Core Questions
+
+  Question 1  How is stability generated?
+    Answer: stability = organizational invariance relative to a family of transformations (D5.1), maintained by organizational closure (D5.2). Substance corresponds to structural stability S-3, not fixed-point stability S-1. [Defensible inference]
+
+  Question 2  Where do boundaries come from?
+    Answer: boundary = threshold band of coupling asymmetry (D6.1), thick, two-sided, and movable. Inside and outside are relations of participation in closure, not spatial regions (D6.2). [Defensible inference]
+
+  Question 3  How are individuals formed?
+    Answer: individual = ⟨organizational closure, positional bundle, tracking⟩ (D7.1). Occurrence is real; counting is cognitive (D7.3). The identity boundary lies at the interruption of closure (D7.2). [Working hypothesis + defensible inference]
+
+  Question 4  What exactly is matter?
+    Answer: materiality = the distribution of resistance to reconfiguration (D8.1). Intrinsicality is a limit case of invariance, not a category alongside relations. [Working hypothesis]
+
+  Question 5  Do relations require a foundation?
+    Answer: yes. The foundation is the domain of distinguishability Δ, which is neither substance nor relation (A10, domain argument). [Defensible inference]
+
+  Question 6  Why is the world not an indistinguishable chaos?
+    Answer: because the constraint system non-trivially filters configurations, and Δ guarantees distinguishability. But this paper does not explain why the constraint is non-trivial (U7/L3). The answer is therefore conditional: if the constraint is non-trivial, there is order; why it is non-trivial remains unresolved. [Unresolved element]
+
+  Question 7  Can a stable structure still be called a substance?
+    Answer: by the S1–S5 definition, no. By the functional definition of "ultimate foundation," Δ is. The answer is therefore definition-dependent, and this paper does not force an adjudication (W1). [Unresolved]
+
+  Question 8  Do relations depend on prior entities?
+    Answer: they do not depend on a prior bearer, but they do depend on prior distinguishability. The latter is not an entity (it has no intrinsic nature) but a condition. [Defensible inference]
+
+  Question 9  In what does change occur?
+    Answer: in the accessibility order of configuration space, not in a container. But the distinguishability of the order returns to Δ. H4 is unresolved. [Unresolved element]
+
+  Question 10  Can reality be explained without reintroducing substances?
+    Answer: not completely. This paper eliminates the bearer but retains the risk of re-substantivalizing Δ and C (U1, U2). It can explain the organizational level of stability, boundaries, individuals, and matter, but not their ultimate grounding. [Honest admission]
+
+11.3 Theoretical Contributions (A Limited List)
+
+  C1  The decomposition of S1–S5, the precise targeting of S2, and the diagnosis of the bundled tasks of determination and bearing.
+  C2  The distinction between positional and substratal relata; supported by the D3 redundancy argument (Yoneda serves only as a consistency note).
+  C3  The distinction between relation-as-term and relation-as-constraint; the type-distinction adjudication of the regress.
+  C4  The quartet of invariants (a unified analytical framework for stability, boundary, individual, and matter; the four share a "transformation–invariant" format but not one transformation group).
+  C5  The T1–T3 self-check, the failability criterion, and the occurrence/counting distinction (T1–T3 are necessary but not sufficient; the criterion shows that closure can fail but does not eliminate the definitional circle).
+  C6  The domain argument (establishing a non-relational residue under the filtering model; a conditional conclusion for constitutive relationism).
+
+This paper does not claim to have founded a new scholarly school. "Relation-generative ontology" is a working name; its content is a precise recombination and self-limitation of existing resources (Simondon, Cassirer, Whitehead, structural realism, autopoiesis, boundary theory).
+
+11.4 Research Limits
+
+  1. Semi-formal axiomatization, not a complete formal system; the consistency check is a conceptual check.
+  2. No use of physics as proof, and therefore the loss of OSR's strongest empirical support; the argument is weaker than OSR is within its own domain.
+  3. Eight unresolved items (U1–U8), of which U1 and U2 are structural (corresponding to W2 and W1).
+  4. The explanatory advantage is local and gradual, not a paradigm replacement.
+  5. This paper is a study in philosophical ontology; it does not provide a scientific theory or adjudicate scientific explanation.
+
+11.5 Directions for Further Research and the Deeper Container
+
+Directions:
+  Direction 1: provide a precise non-substantialist formulation of C (perhaps with the help of non-classical logic or process algebra), in order to address U1.
+  Direction 2: address H4, either by giving a non-container grounding of time or by explicitly acknowledging time as primitive.
+  Direction 3: test the operationality of D7.2 in cases such as the boundary of life and the persistence of institutions, accumulating non-physical evidence of explanatory power.
+  Direction 4: address the stability of self-reference (U6): can a cognitive system constructed according to the theory of this paper consistently propose this theory?
+
+The deeper container:
+
+This paper cancels the untested premise of "substance" but retains the deeper premise of "distinguishability." The next question is therefore: why is there distinguishability rather than indistinguishability? What is the condition of the possibility of difference itself?
+
+This paper must make an honest self-diagnosis: moving from "individuation is an operation of resolution" to "distinguishability is the residual primitive" appears to advance from cognitive operation to existential condition, but may in fact push the same premise deeper without eliminating it. That is, this paper may only be relocating the residue rather than eliminating it.
+
+This is isomorphic to a more general observation: the chain of formal systems terminates in practice, not in a final system. Here: the chain of constraint systems terminates in distinguishability, not in a final constraint. Both terminations are decisions, not discoveries.
+
+What this paper can do is mark the decision and point to the next stone. The starting point for further inquiry lies in the question "the condition of distinguishability"—and this paper suspects that there may be no stone there, only another decision. This suspicion itself is the only untested intuition this paper leaves to further work. [Working hypothesis, explicitly marked as an intuition]
+
+═══════════════════════════════════════════════════════════════════════════
+References
+═══════════════════════════════════════════════════════════════════════════
+
+[Note on sources] This list includes original-language editions only; translations are not listed. Details that could not be verified (such as particular editions or page numbers) are omitted rather than filled in by conjecture. Citations in the text follow the author–year system and do not give unverified page numbers. Locators for classical works use standard pagination: Bekker numbers for Aristotle, A/B pagination for Kant, section numbers for the Monadologie, and part/definition/proposition numbers for the Ethica.
+
+1. Classical and Early Modern Sources
+
+Aristotle. Categoriae; Metaphysica; Physica.
+  Locations: Categoriae 2a11–14; Metaphysica Z.1 (1028a10–31), Z.3 (1029a); Physica I.7.
+
+Descartes, R. (1641). Meditationes de Prima Philosophia.
+Descartes, R. (1644). Principia Philosophiae.
+  Locations: Principia Philosophiae I.51–52.
+
+Spinoza, B. (1677). Ethica.
+  Locations: Part I, definitions 3–5; propositions 1–15.
+
+Leibniz, G. W. (1714). Monadologie.
+Leibniz, G. W. Nouveaux essais sur l'entendement humain.
+  Locations: Monadologie §§1–7, 18, 56.
+
+Kant, I. (1781/1787). Kritik der reinen Vernunft.
+  Locations: First Analogy of Experience, A182/B224.
+
+2. Process Philosophy, Individuation, and Difference
+
+Whitehead, A. N. (1925). Science and the Modern World. New York: Macmillan.
+Whitehead, A. N. (1929). Process and Reality: An Essay in Cosmology. New York: Macmillan.
+  Corrected edition: ed. D. R. Griffin & D. W. Sherburne. New York: Free Press, 1978.
+
+Bergson, H. (1889). Essai sur les données immédiates de la conscience. Paris: Félix Alcan.
+Bergson, H. (1896). Matière et mémoire. Paris: Félix Alcan.
+Bergson, H. (1907). L'évolution créatrice. Paris: Félix Alcan.
+
+Simondon, G. (1958). Du mode d'existence des objets techniques. Paris: Aubier.
+Simondon, G. (1964). L'individu et sa genèse physico-biologique. Paris: PUF.
+Simondon, G. (2005). L'individuation à la lumière des notions de forme et d'information. Grenoble: Jérôme Millon.
+
+Stengers, I. (2011). Thinking with Whitehead: A Free and Wild Creation of Concepts. Harvard University Press.
+
+Cassirer, E. (1910). Substanzbegriff und Funktionsbegriff. Untersuchungen über die Grundfragen der Erkenntniskritik. Berlin: Bruno Cassirer.
+
+Deleuze, G. (1968). Différence et répétition. Paris: PUF.
+Deleuze, G. & Guattari, F. (1980). Mille plateaux. Capitalisme et schizophrénie 2. Paris: Éditions de Minuit.
+
+3. Phenomenology and Ontology
+
+Husserl, E. (1913). Ideen zu einer reinen Phänomenologie und phänomenologischen Philosophie, Erstes Buch. Halle: Max Niemeyer.
+
+Heidegger, M. (1927). Sein und Zeit. Halle: Max Niemeyer.
+  Locations: §§12–13, 15–18.
+
+Merleau-Ponty, M. (1945). Phénoménologie de la perception. Paris: Gallimard.
+Merleau-Ponty, M. (1964). Le visible et l'invisible. Éd. Claude Lefort. Paris: Gallimard.
+
+4. Analytic Tradition: Structural Realism, the Relata Debate, Mereology, and Boundaries
+
+Bradley, F. H. (1893). Appearance and Reality: A Metaphysical Essay. London: Swan Sonnenschein.
+Russell, B. (1903). The Principles of Mathematics. Cambridge: Cambridge University Press.
+
+Worrall, J. (1989). Structural Realism: The Best of Both Worlds? Dialectica 43(1–2): 99–124.
+Ladyman, J. (1998). What is Structural Realism? Studies in History and Philosophy of Science Part A 29(3): 409–424.
+French, S. & Ladyman, J. (2003). Remodelling Structural Realism: Quantum Physics and the Metaphysics of Structure. Synthese 136(1): 31–56.
+Psillos, S. (2001). Is Structural Realism Possible? Philosophy of Science 68(S3): S13–S24.
+Psillos, S. (2006). The Structure, the Whole Structure, and Nothing but the Structure? Philosophy of Science 73(5): 560–570.
+Esfeld, M. & Lam, V. (2008). Moderate Structural Realism about Space-Time. Synthese 160(1): 27–46.
+Esfeld, M. & Lam, V. (2011). Ontic Structural Realism as a Metaphysics of Objects. In P. Bokulich & A. Bokulich (eds.), Scientific Structuralism. Springer.
+Ladyman, J. & Ross, D., with Spurrett, D. & Collier, J. (2007). Every Thing Must Go: Metaphysics Naturalized. Oxford: Oxford University Press.
+French, S. (2014). The Structure of the World: Metaphysics and Representation. Oxford: Oxford University Press.
+Maurin, A.-S. (2012). Bradley's Regress. Philosophy Compass 7(11): 794–807.
+
+Saunders, S. (2006). Are Quantum Particles Objects? Analysis 66(1): 52–63.
+Muller, F. A. & Saunders, S. (2008). Discerning Fermions. British Journal for the Philosophy of Science 59(3): 499–548.
+
+Smith, B. (1997). Boundaries: An Essay in Mereotopology. In Lewis Edwin Hahn (ed.), The Philosophy of Roderick Chisholm (Library of Living Philosophers). Open Court, 534–561.
+Smith, B. & Varzi, A. (2000). Fiat and Bona Fide Boundaries. Philosophy and Phenomenological Research 60(2): 401–420.
+Casati, R. & Varzi, A. (1994). Holes and Other Superficialities. Cambridge, MA: MIT Press (Bradford Books).
+Simons, P. (1987). Parts: A Study in Ontology. Oxford: Clarendon Press.
+
+Williams, D. C. (1953). On the Elements of Being: I. Review of Metaphysics 7(1): 3–18; II. Review of Metaphysics 7(2): 171–192.
+Campbell, K. (1990). Abstract Particulars. Oxford: Basil Blackwell.
+Lowe, E. J. (2006). The Four-Category Ontology: A Metaphysical Foundation for Natural Science. Oxford: Clarendon Press.
+Fine, K. (1995). Ontological Dependence. Proceedings of the Aristotelian Society 95(1): 269–290.
+Hawley, K. (2001). How Things Persist. Oxford: Clarendon Press.
+Sider, T. (2001). Four-Dimensionalism: An Ontology of Persistence and Time. Oxford: Clarendon Press.
+Kim, J. (1999). Making Sense of Emergence. Philosophical Studies 95(1–2): 3–36.
+
+5. Process Ontology, Systems Theory, and Autopoiesis
+
+Rescher, N. (1996). Process Metaphysics: An Introduction to Process Philosophy. Albany: State University of New York Press.
+Seibt, J. (2009). Forms of Emergent Interaction in General Process Theory. Synthese 166(3): 479–512.
+Seibt, J. (2015). Non-Transitive Parthood, Leveled Mereology, and the Representation of Emergent Parts of Processes. Grazer Philosophische Studien 91(1): 165–190.
+Bertalanffy, L. von (1968). General System Theory: Foundations, Development, Applications. New York: George Braziller.
+Laszlo, E. (1972). Introduction to Systems Philosophy: Toward a New Paradigm of Contemporary Thought. New York: Gordon & Breach.
+Bunge, M. (1977). Treatise on Basic Philosophy, Vol. 3: Ontology I: The Furniture of the World. Dordrecht: D. Reidel.
+Bunge, M. (1979). Treatise on Basic Philosophy, Vol. 4: Ontology II: A World of Systems. Dordrecht: D. Reidel.
+Maturana, H. R. & Varela, F. J. (1980). Autopoiesis and Cognition: The Realization of the Living. Dordrecht: D. Reidel.
+Varela, F. J. (1979). Principles of Biological Autonomy. New York: North-Holland.
+Gergen, K. J. (2009). Relational Being: Beyond Self and Community. New York: Oxford University Press.
+
+6. Sources for Formal Models (Mathematics and Dynamical Systems)
+
+Mac Lane, S. (1971; 2nd ed. 1998). Categories for the Working Mathematician. New York: Springer. (Yoneda lemma: 2nd ed., ch. 3, §2.)
+Guckenheimer, J. & Holmes, P. (1983). Nonlinear Oscillations, Dynamical Systems, and Bifurcations of Vector Fields. New York: Springer. (Standard textbook source for structural stability.)
+Andronov, A. A. & Pontryagin, L. S. (1937). Rough systems (Systèmes grossiers / грубые системы). Doklady Akademii Nauk SSSR 14(5): 247–250.
+
+7. Cognitive Science (Object Tracking and Individuation)
+
+Kahneman, D., Treisman, A. & Gibbs, B. J. (1992). The Reviewing of Object Files. Cognitive Psychology.
+Pylyshyn, Z. W. (1989). The Role of Location Indexes in Spatial Perception. Cognition.
+Spelke, E. S. (1990). Principles of Object Perception. Cognitive Science.
+
+8. Encyclopedic and Reference Entries (Stanford Encyclopedia of Philosophy)
+
+"Substance," by Howard Robinson & Ralph Weir. Stanford Encyclopedia of Philosophy.
+"Process Philosophy," by Johanna Seibt (first published 2002 by Nicholas Rescher; rewritten 2012). Stanford Encyclopedia of Philosophy.
+"Structural Realism," by James Ladyman. Stanford Encyclopedia of Philosophy.
+"Ontological Dependence," by Tuomas E. Tahko & E. Jonathan Lowe. Stanford Encyclopedia of Philosophy.
+"Mereology," by Achille Varzi. Stanford Encyclopedia of Philosophy.
+"Identity Over Time," by Andre Gallois & Irem Kurtsal. Stanford Encyclopedia of Philosophy.
+"Intrinsic vs. Extrinsic Properties," by Dan Marshall & Brian Weatherson. Stanford Encyclopedia of Philosophy.
+"Bradley's Regress," by Kosta Perović. Stanford Encyclopedia of Philosophy.
+"Ernst Cassirer," by Michael Friedman. Stanford Encyclopedia of Philosophy.
+"Alfred North Whitehead," by Ronald Desmet & Andrew David Irvine. Stanford Encyclopedia of Philosophy.
