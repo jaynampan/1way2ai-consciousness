@@ -1,0 +1,931 @@
+The Possibility of a Non-Human Logical World: An Alternative Logical System Based on Multiple Interdependent States and Its Philosophical Foundations
+— From Binary Truth Values to a Logical Restructuring of Dynamic State-Based Reasoning
+
+
+Abstract
+
+This paper is a foundational thought experiment in the philosophy of logic. It temporarily suspends the assumption that "the basic unit of cognition and judgment is a proposition carrying a bivalent truth value," and instead asks: if there were an E-type intelligence that does not first judge propositions as true or false, but expresses information through multiple interdependent states—support, opposition, conditional dependency, compatibility, certainty, degree of informational completeness, and structural constraints—what kind of logic would it form?
+
+The result of this paper is the construction of a formal system with the working name "Multiple Interdependent State Logic" (MISL). Its basic unit is not a truth value but a state—a structured object carrying multidimensional information (support set, opposition set, dependency set). Its semantics maps each state to one of four statuses: accepted, rejected, conflicted, and undetermined. These four statuses are derived from two independent dimensions, "support" and "opposition," and are isomorphic to Belnap's four-valued logic. On this basis, MISL introduces two things absent from classical logic: a first-order dependency relation (the acceptance of a state is conditioned on the acceptance of the states it depends on), and non-monotonic state-update rules (when new information arrives, previously derived conclusions can be withdrawn).
+
+This paper advances four core claims: (1) the basic unit of logic can shift from truth values to structured states; (2) contradiction is not the absolute incompatibility of a proposition and its negation, but a structural conflict in which "support and opposition coexist at the same state"; it is local, non-explosive, gradable, and tolerable; (3) certainty is not scalar but a multidimensional structural property (degree of support, degree of opposition, dependency closure, source reliability); (4) inferential validity is not truth preservation but "state-structure preservation"—the conclusion must not exceed the state structure permitted by the premises.
+
+This paper clearly distinguishes existing theory from its own contribution: the four statuses are isomorphic to the FDE semantics of Belnap and Dunn; the support/conflict relations are isomorphic to Dung's abstract argumentation frameworks and bipolar argumentation; non-monotonicity comes from the default-logic and non-monotonic-logic traditions. The originality of this paper lies not in inventing these components but in integrating them into a single formal system whose basic unit is the "state" and whose first-order semantic relation is "dependency," and in arguing that this integration is strictly superior to classical logic in expressing "information absence," "information conflict," "conditional holding," and "local contradiction," without paying the price that "contradiction yields any conclusion."
+
+Keywords: Multiple Interdependent State Logic; state; Belnap's four values; paraconsistent logic; argumentation framework; non-monotonic reasoning; conflict; certainty; validity of inference
+
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 1: Introduction
+═══════════════════════════════════════════════════════════════════════
+
+1. Research Background: The Philosophical Status of Bivalent Logic
+
+Since Aristotle established the law of non-contradiction and the law of excluded middle, since Frege's Begriffsschrift formalized propositions and truth values, since Russell and Whitehead's Principia Mathematica reduced mathematics to bivalent logic, and since Gödel revealed the internal limits of that system, bivalent logic has been the default model of "rational inference." Its strength lies in this: truth-preserving deduction guarantees the reliability of conclusions; the law of non-contradiction guarantees the consistency of the system; and the principle of explosion (ex falso quodlibet), though counterintuitive, draws a clear forbidden zone at the boundary of a consistent system.
+
+But the default status of this model is itself worth examining. It presupposes three things: first, the basic unit of inference is the proposition; second, a proposition has a uniquely determined truth value (true or false); third, validity is the preservation relation "from true premises to a true conclusion." These three things are not self-evident; they grew out of specific cognitive needs (certainty in mathematical proof, decidable inference).
+
+What this paper does is not to reject bivalent logic but to temporarily suspend its presuppositions and observe what follows if the basic unit of inference is not a truth value but multiple interdependent states.
+
+2. Research Questions
+
+The core question of this paper can be stated as follows:
+
+If an intelligence does not take truth and falsity as its most basic unit of judgment, but expresses information through multiple interdependent states, how does it define information, contradiction, certainty, and possibility? What kind of logic would it form? Can this logic explain complex situations that classical logic cannot easily express directly? Can it generate new philosophical problems?
+
+3. Core Hypotheses
+
+The core hypotheses of this paper (the thought-experiment setting):
+
+H1: There exists an E-type intelligence (this paper's term for a hypothetical non-human intelligence) that does not use truth and falsity as its most basic classification of information, but takes interdependent states as its basic unit.
+
+H2: The relations of support, opposition, conflict, and dependency among states, together with the relations of compatibility and constraint derived from them, suffice to constitute a self-consistent and formalizable basis for inference.
+
+It must be stated: H1 and H2 are thought-experiment hypotheses. They do not imply that any such intelligence has actually been found, nor do they claim that classical logic is false. This paper's approach is to "temporarily not use" these presuppositions, not to assert that they are mistaken.
+
+4. Significance
+
+There are three theoretical implications. First, it brings to the table the almost never-questioned premise of "the basic unit of logic"—if the basic unit can be changed from truth values to states, then a great many debates about "what logic is" need to be restated. Second, it provides a unified framework perspective for the scattered non-classical traditions of paraconsistent logic, non-monotonic logic, and argumentation theory. Third, it provides a philosophically grounded formal tool for the real problems in artificial intelligence of "multi-source information fusion, conflicting evidence handling, and the expression of uncertainty."
+
+5. Method
+
+This paper employs: philosophical thought experiment, conceptual analysis, logical formalization, axiom-system construction, semantic-model construction, proof-theoretic analysis, cross-system comparison, scientific case testing, counterexample construction, and theoretical stress testing. It conducts both philosophical argument and formal analysis, neither merely talking about logic in philosophical language nor manufacturing depth by piling up symbols.
+
+6. Contributions and Limitations
+
+This paper's contribution: it establishes the state as the basic unit of logic, establishes dependency as a first-order semantic relation, provides a formal characterization of the four statuses and multidimensional certainty, and demonstrates a derivation with a worked example.
+
+Limitations: the four statuses are not original (they are isomorphic to FDE); whether the originality of the integration suffices to constitute a "new logic" rather than an "assemblage of old logics" is a challenge this paper must address; Chapters 9 and 11 engage it directly.
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 2: The Basic Structure of Human Logical Systems
+═══════════════════════════════════════════════════════════════════════
+
+This chapter diagnoses the basic structure of classical logic in order to see exactly what must be dismantled in the step "from bivalent truth to states."
+
+1. Origins and Basic Principles of Classical Logic
+
+In the Metaphysics and On Interpretation, Aristotle established three basic principles: the law of non-contradiction (a thing cannot both be and not be), the law of excluded middle (a thing either is or is not), and the law of identity. These three principles envisage the world as follows: every judgment falls within a determinate bivalent alternative. In the Begriffsschrift (1879) and "On Sense and Reference" (1892), Frege formalized this conception: the reference of a proposition is a truth value (true or false), and logical connectives are truth functions. In Principia Mathematica (1910–1913), Russell and Whitehead pushed this system to its extreme, attempting to build the whole of mathematics upon it.
+
+Gödel's incompleteness theorem (1931) is the internal limit of this system: in sufficiently strong formal systems there exist undecidable propositions. This shook the naive belief that "every proposition has a determinate truth value," but what it shook was the completeness of the system, not the reliability of inference within the system.
+
+2. Propositions and Truth Values
+
+The basic unit of classical logic is the proposition—a complete thought that is "either true or false." Propositions have two features: first, they carry a unique truth value; second, their truth value does not vary with context, information, or time (at least within the same model). Truth value is scalar: true and false are two atomic values, with no intermediate state, no dimension, no structure.
+
+This "scalar truth value" is the first object this paper dismantles. The paper argues that truth value can be two-dimensional—support and opposition are two independent dimensions whose combination yields four statuses, and "true" and "false" are only two of them (see Chapter 6).
+
+3. Contradiction and Negation
+
+In classical logic, a contradiction is the conjunction of a proposition and its negation (P ∧ ¬P). Negation is the sole "flipping" operation: ¬P flips the truth value of P. The law of non-contradiction asserts that P ∧ ¬P is always false; the principle of explosion asserts that from P ∧ ¬P any proposition Q can be derived.
+
+The principle of explosion is the most contested feature of classical logic. Its formal rationale comes from truth-functional semantics (the conjunction of contradictory propositions has no model and therefore vacuously entails everything), but it magnifies a local situation that may only be an information conflict (receiving evidence both for and against P) into "the failure of the entire system." This paper argues that this magnification is not a necessity of inference but an artificial consequence of bivalent semantics (see Chapter 5).
+
+4. Certainty and Possibility
+
+Classical logic has no independent concept of "certainty"—a proposition is either true or false, and certainty is folded into truth value. Possibility is handed over to modal logic: possible-world semantics (Kripke) interprets "possibly P" as "there exists an accessible world in which P is true." In the classical framework, possibility is derivative and parasitic on truth value (see Chapter 7).
+
+5. Validity of Inference
+
+Classical validity is truth preservation: an inference is valid if and only if there is no case in which all premises are true and the conclusion is false (Tarski semantics). This is "truth-preserving" validity. This paper argues that when the basic unit is the state, validity should be generalized to "structure preservation"—the state structure of the conclusion must not exceed the state structure permitted by the premises (see Chapter 6, Section 7).
+
+6. The Scope of Classical Logic
+
+The scope of classical logic coincides exactly with its three presuppositions: when the objects of inference are propositions with determinate truth values, when contradiction is an error that ought to be excluded, and when we need truth-preserving determinate conclusions, classical logic is the optimal tool. Mathematical proof, formal verification, and decidable inference all fall within this scope.
+
+But beyond this scope there is a large territory: multi-source information conflict, information absence, conditional holding, local contradiction, dynamically updated belief, and multiple feedback in complex systems. In these territories, classical logic is either powerless or must barely cover them by adding a great deal of external structure (modality, probability, context, time)—and these external structures precisely betray the inadequacy of classical logic's basic unit (scalar truth value) in these territories. This paper's position is that the difficulties in these territories stem from choosing the wrong basic unit, not from having too few inference rules.
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 3: The Cognitive Structure of E-Type Intelligence
+═══════════════════════════════════════════════════════════════════════
+
+This chapter, following the thought-experiment setting, characterizes ten cognitive features of E-type intelligence and identifies what each feature demands of the basic unit of logic.
+
+1. Non-Bivalent Information Expression
+
+E-type intelligence does not use true and false as its most basic classification of information (Feature 1). This means it has no "true/false" dichotomy prior to all reasoning. The minimal unit by which it expresses information is a state—a configuration of "things being thus and so"—and "whether this state holds" is not a bivalent question but a multidimensional one: "to what extent is it supported, to what extent opposed, on what does it depend, with what is it compatible?"
+
+Note: this does not mean E-type intelligence never makes true/false judgments. When needed, it can collapse a multidimensional state into true/false (e.g., recording "sufficiently certain acceptance" as true), but collapse is a derived operation, not the basic unit. Just as humans can talk about "high and low temperature" without at every moment reducing it to the bivalent "cold/hot."
+
+2. Multiple States and Interdependent Information Structure
+
+E-type intelligence can simultaneously receive multiple states that support or conflict with one another (Feature 2), and can identify which other states a state depends on (Feature 3). This means its information is not atomic and independent but network-like: each state carries a "signature"—what it supports, what it opposes, what it depends on.
+
+3. Support, Conflict, Compatibility
+
+E-type intelligence can recognize support, conflict, and compatibility among states (Features 2 and 4). These are three different relations and must be kept apart:
+
+— Support: the support of state s increases the tendency of state t to hold. Support has strength and is direct or indirect.
+— Conflict: states s and t cannot be fully accepted at the same time. Conflict is local and does not necessarily cause the whole system to fail.
+— Compatibility: two states can coexist without weakening each other.
+
+Classical logic compresses these three relations into one (the exclusion and conjunction of true/false); E-type intelligence keeps them apart. This is the starting point of this paper's formal system.
+
+4. Constraints and Information Sources
+
+E-type intelligence can recognize constraint relations among different information sources (Feature 5). This means it is sensitive to "where the information comes from": different sources have different reliability, and constraints among sources (e.g., "two independent sources supporting at once is stronger than a single source") enter into judgment.
+
+5. Dynamic Information Update
+
+E-type intelligence can reorganize existing judgments in light of new information (Feature 6). This is the direct source of non-monotonicity: new information can overturn old conclusions. Classical deduction is monotonic (adding premises only adds conclusions, never removes them); E-type intelligence's reasoning is not.
+
+6. Recognition of Certainty
+
+E-type intelligence can recognize whether a judgment is sufficiently certain (Feature 7), and can distinguish information absence, information conflict, and insufficient information (Feature 8). These three must be strictly separated:
+
+— Information absence: there is simply no information about the state (the "undetermined" status among the four).
+— Information conflict: there is information both supporting and opposing it (the "conflicted" status).
+— Insufficient information: there is a little information, but not enough to make a judgment (a matter of degree, "undetermined").
+
+Classical logic folds all three into "false" or "unknown"; E-type intelligence separates them. This is one of the most important cognitive distinctions in this paper.
+
+7. Multi-Condition Holding and Complex Reasoning
+
+E-type intelligence can handle cases in which multiple conditions hold simultaneously or partially (Feature 9), and can reason among complex states (Feature 10). This means its unit of reasoning is not an isolated proposition but a conditional, interdependent combination of states.
+
+8. Summary: Demands on the Basic Unit of Logic
+
+Across the ten features, E-type intelligence imposes four demands on the basic unit of logic: (1) it must carry the two dimensions of support and opposition (otherwise conflict cannot be expressed); (2) it must carry dependency structure (otherwise conditional holding cannot be expressed); (3) it must express the distinction among the four statuses "undetermined/conflicted/accepted/rejected" (otherwise information absence cannot be distinguished from information conflict); (4) it must support dynamic update (otherwise belief revision cannot be expressed).
+
+Classical propositions (scalar truth values) satisfy only the distinction between the two statuses "accepted/rejected" and fail the other three. Therefore, if H1 holds, classical logic is insufficient as the basic logic of E-type intelligence. This conclusion is not drawn from philosophical preference but from cognitive demands and formal construction.
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 4: Basic Concepts of the New Logic
+═══════════════════════════════════════════════════════════════════════
+
+This chapter constructs the basic concepts of MISL and examines, one by one, whether each concept is genuinely basic and whether it can be reduced.
+
+1. State
+
+[Definition] A state s is the basic unit of MISL, an ordered structure s = ⟨C⁺, C⁻, D⟩, where:
+- C⁺ is the support set of s (the set of states or sources that support s's holding);
+- C⁻ is the opposition set of s (the set of states or sources that oppose s's holding);
+- D is the dependency set of s (the set of states on which s's holding depends).
+For notational uniformity, sources are treated as dependency-free atomic states.
+Compatibility is not an independent component of the state; it is derived from the conflict relation (see Section 5 of this chapter).
+
+[Is it basic?] The state is a basic concept and cannot be reduced to truth values. A state is not "true or false" but a ternary structure of "how it is supported, how it is opposed, and on what it depends"; compatibility is separately derived from the conflict relation.
+
+[Clarification] Can the state replace the truth value as the basic unit of judgment?—Yes, and it must, otherwise conflict and conditional holding cannot be expressed. What information does a state consist of?—Support, opposition, and dependency. Does a state have clear boundaries?—Not necessarily: a state can have vague boundaries (support/opposition are matters of degree). Can a state contain sub-states?—Yes: states have levels (see Chapter 6, Section 4). Does a state change with new information?—Yes: state update is a basic operation (Chapter 6).
+
+2. The Support Relation
+
+[Definition] s ⇒⁺ t: state s supports state t, i.e., s's holding increases the tendency of t to hold. s ⇒⁻ t: state s opposes state t, i.e., s's holding increases the tendency of t not to hold; opposition is the opposite polarity of support (support for ¬t). Support has strength (denoted w ∈ [0,1] or a discrete grade) and is direct or indirect (direct support is a basic edge; indirect support is the composition of support transmission).
+
+[Is it basic?] Support (including its opposite polarity) is a basic relation. It cannot be reduced to truth values (truth values have no "tendency" dimension).
+
+[Clarification] Does support imply truth?—No: support only raises a tendency; no matter how strong, support is not equivalent to "true" (unless an acceptance threshold is added). How are multiple support sources combined?—By aggregation according to independence and reliability (Chapter 6, Rule R1).
+
+3. The Conflict Relation
+
+[Definition] s ⊥ t: state s conflicts with state t, i.e., the two cannot be fully accepted at the same time. Conflict is a local relation and does not necessarily cause the whole system to fail.
+
+[Is it basic?] Conflict is a basic relation. Note: conflict ≠ logical contradiction (detailed in Chapter 5)—conflict is a relation between two states; contradiction is the special case in which "support and opposition coexist at the same state."
+
+[Clarification] Does conflict imply logical contradiction?—No. Can conflict exist locally?—Yes, and this is precisely the source of paraconsistency. Can conflict generate new information?—Yes: conflict itself is meta-information ("there is a problem here") and can trigger further information acquisition.
+
+4. The Dependency Relation
+
+[Definition] s ▷ t: state t depends on state s, i.e., t's acceptance is conditioned on s's acceptance (s is one of the necessary conditions for t's holding).
+
+[Is it basic?] Dependency is a basic relation, and it is the most original part of MISL—it is a first-order semantic relation that directly constrains the acceptance conditions of states, rather than externalizing "conditions" as accessibility relations among possible worlds, as modal logic does.
+
+[Clarification] Does dependency have a direction?—Yes (s ▷ t ≠ t ▷ s). Can dependency be circular?—Yes (s ▷ t and t ▷ s); circular dependency does not necessarily lead to logical error (Chapter 7). Can dependency become the basic unit of logic?—Dependency is a basic relation; together with the state as basic entity, it constitutes the two cornerstones of MISL.
+
+5. Compatibility
+
+[Definition] s ∼ t: states s and t are compatible, i.e., they can be accepted at the same time without conflict.
+
+[Is it basic?] Compatibility is not an independent basic concept but the complement of conflict (s ∼ t iff not s ⊥ t, or "no known conflict"). This paper treats compatibility as a derived concept and does not list it at the basic level. This is consistent with this chapter's screening of basic concepts.
+
+[Clarification] Does compatibility mean that both propositions are true?—No; compatibility only excludes conflict and does not guarantee holding.
+
+6. Certainty
+
+[Definition] Certainty cert(s) is a multidimensional structure, not a scalar: cert(s) = ⟨supp-deg(s), opp-deg(s), dep-closure(s), rel(s)⟩, denoting respectively the degree of support, the degree of opposition, the state of dependency closure, and source reliability.
+
+[Is it basic?] Certainty is a derived concept, composed of support, opposition, and dependency (including the reliability of support sources). This paper places it at the derived level (Chapter 6) and does not treat it as basic.
+
+[Four concepts that must be distinguished]: logical certainty (the conclusion follows necessarily from the premises) ≠ epistemic certainty (the subject's degree of confidence in a judgment) ≠ probabilistic credence (confidence within a stochastic framework) ≠ evidential sufficiency (the quantity and quality of supporting evidence). MISL's cert(s) is a combination of evidential sufficiency and structural certainty; it is neither a probability nor a subjective degree of confidence.
+
+7. Possibility
+
+[Definition] Possibility is a derived concept: a state s is possible if and only if it does not conflict with any accepted constraint state (i.e., it lies within the solution space of the constraint structure). Possibility does not presuppose truth values.
+
+[Is it basic?] Possibility is derived, from conflict and constraint. This differs from the "possible worlds" of modal logic—MISL's possibility is "compatibility within a state network," not "the truth value of another world."
+
+[Clarification] Does possibility presuppose truth and falsity?—No; it presupposes conflict/constraint. Logical possibility (not contradicting constraints), epistemic possibility (not excluded by known information), and physical possibility (satisfying physical constraints) correspond in MISL to three levels of the constraint set.
+
+8. Conclusion of the Screening of Basic Concepts
+
+After examining them one by one, the basic level of MISL consists of four things: the state (basic entity), support and opposition (the two polarities of the support relation), conflict (a basic relation), and dependency (a basic first-order semantic relation). The remaining concepts—compatibility, certainty, possibility, and necessity—are all derived from them. This screening is not arbitrary: the state is the entity; support/opposition, conflict, and dependency are relations among entities that cannot be reduced to one another (support and opposition are the two polarities of a "tendency" relation, conflict is an "exclusion" relation, and dependency is a "condition" relation); compatibility, certainty, possibility, and necessity can all be constructed by definition from them.
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 5: Redefining Contradiction, Negation, and Certainty
+═══════════════════════════════════════════════════════════════════════
+
+This chapter redefines contradiction and explains its relation to paraconsistent logic, relevance logic, intuitionistic logic, and classical logic; the complete item-by-item comparison is in Chapter 9.
+
+1. The Traditional Concept of Contradiction
+
+In classical logic, a contradiction is P ∧ ¬P: the conjunction of a proposition and its negation. Negation ¬ is semantic flipping (true ↔ false). The law of non-contradiction asserts that P ∧ ¬P is always false; the principle of explosion asserts that everything follows from it.
+
+The traditional concept of contradiction presupposes two things: first, contradiction occurs between a proposition and its negation (i.e., between the two truth-value states of the same proposition); second, contradiction is a global disaster (explosion).
+
+2. State Conflict: Dismantling the First Presupposition
+
+MISL dismantles the first presupposition. It distinguishes two levels:
+
+— Conflict: a relation of exclusion between two different states (s ⊥ t). It is an edge in the graph and is local.
+— Contradiction: the situation in which support and opposition coexist at the same state, i.e., the state is at once "supported" and "opposed" (the "conflicted" status K among the four statuses).
+
+This distinction is this paper's first redefinition of "contradiction": contradiction is not a relation between a proposition and its negation, but a structural situation in which a state is simultaneously supported and opposed. Classical logic's P ∧ ¬P is only the degenerate expression of this situation after "collapsing into bivalence"—when E-type intelligence records "support for P" as true and "opposition to P" as ¬P, the conflicted status K is expressed as P ∧ ¬P. In other words, classical contradiction is the bivalent projection of state conflict, and the projection loses the information that "this is an information conflict, not a factual contradiction."
+
+3. Local and Global Contradiction: Dismantling the Second Presupposition
+
+MISL dismantles the second presupposition (explosion). It distinguishes:
+
+— Local contradiction: some state s is in the conflicted status K. The system can continue reasoning: it need only mark s as "disputed" and let conclusions that depend on s inherit "conditionality" (Chapter 6, R6), without magnifying s's conflict into a global failure.
+— Global contradiction: conflict spreads through the entire dependency structure, making it impossible to distinguish any two states. This is the MISL counterpart of explosion, but it arises only under extreme conditions (e.g., all states conflict with one another), and is not a necessary consequence of local contradiction.
+
+Thus MISL is paraconsistent: local contradiction does not lead to explosion. But this paper must be honest: this is not original—da Costa's Cn systems and Priest's LP long ago established paraconsistent logics in which "contradiction does not explode." The relation of this paper to them is: in MISL, paraconsistency is a derived property (naturally generated by the semantic design that "a state can be in the conflicted status and conflict does not propagate"), rather than being posited as an axiom. This difference is developed in Chapter 9.
+
+4. Insufficient Information and Negation: Two Kinds of "Not True" That Must Be Strictly Distinguished
+
+Classical logic equates "not true" with "false" (law of excluded middle), so that "no information supports P" and "there is information opposing P" are both folded into ¬P. MISL strictly distinguishes:
+
+— Information absence (undetermined U): neither support nor opposition.
+— Negation/opposition (rejected R): opposition without support.
+— Both (conflicted K): support and opposition coexist.
+
+This is the semantic core of the four statuses and the insight of Belnap's four-valued logic (FDE): opposition and absence of support are two different things. It must be made explicit: this distinction was fully established in Belnap (1977) and Dunn (1976); this paper merely takes it as the semantic base of MISL and superimposes dependency and update structure on it.
+
+5. Does a Proposition's Holding under Different Conditions Count as Contradiction?
+
+It does not. This is conditional holding: state s is accepted under condition c1 and rejected under condition c2; this is not a contradiction, but s's holding has a conditional dependency. MISL's dependency relation (s depends on c1) expresses this directly. To express it, classical logic must rewrite s as two different conditional propositions, "if c1 then s" and "if c2 then ¬s"—which again shows that conditional holding is something classical logic can cover only by adding external structure.
+
+6. How Are Conflicts among Different Sources Graded?
+
+MISL grades conflict: conflict between two independent sources > conflict within a single source; conflict among highly reliable sources > conflict among less reliable sources. The basis of grading is source reliability rel(s) (Chapter 4, Section 6). The grading of conflict determines subsequent reasoning: high-grade conflict triggers the meta-action "acquire more information"; low-grade conflict can be tolerated.
+
+7. Conditions for the Formation of Multidimensional Certainty
+
+This section answers "how certainty arises and how it is formed."
+
+— Certainty is not truth value: a state can be "accepted" yet have low certainty (supported by only one weak source), and can be "rejected" yet have high certainty (opposed by several strong sources).
+— Certainty comes from a network of mutual support: the support dimension of cert(s) looks not only at direct support C⁺(s), but also at whether the states in C⁺(s) are themselves certain (support transmission).
+— Absence of opposing evidence ≠ presence of supporting evidence: this is a key distinction in MISL. "No opposition" means only that opp-deg(s) is low; it does not mean that supp-deg(s) is high—a state that has not been investigated at all is "undetermined," not "certainly accepted."
+— Certainty is structural, not scalar: cert(s) is a four-dimensional structure, and two states cannot be compared for certainty on a single scale (one may have high support but also high opposition, another low support but also low opposition—the former is "disputed," the latter "uninformed"; they are not high and low on the same dimension).
+
+Thus MISL rejects the scalar view that "certainty is a number between 0 and 1" and replaces it with a multidimensional structural view. This differs from the scalar credence of probabilistic logic and the membership degree of fuzzy logic: MISL's certainty preserves the two separable dimensions of "support" and "opposition," whereas probability and membership fold information into a single number.
+
+8. Can Contradiction Be a Source of New Information?
+
+Yes, and this is a positive contribution of MISL. In classical logic, contradiction is an error to be eliminated; in MISL, the conflicted status K is meta-information—it tells the system "there are two opposing sources here, requiring further investigation." Contradiction changes from "a failure of reasoning" into "a signal of informational incompleteness." This turn transforms contradiction from an enemy of epistemology into a resource for epistemology.
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 6: The Construction of Multiple Interdependent State Logic (MISL)
+═══════════════════════════════════════════════════════════════════════
+
+This chapter constructs the formal system of MISL and distinguishes three levels: syntax, semantics, and philosophical interpretation.
+
+1. Basic Symbols and Formal Language
+
+[Primitive symbols]
+- State variables: s, t, u, … (a countably infinite set S)
+- Relation symbols: ⇒⁺ (support), ⇒⁻ (opposition), ▷ (dependency), ⊥ (conflict)
+- Status symbols: A (accepted), R (rejected), K (conflicted), U (undetermined)
+- Parentheses and auxiliary symbols
+
+[Formation of states] A state s is either atomic or a bundle composed of sub-states: s = ⟨C⁺, C⁻, D⟩, where C⁺, C⁻, and D are all sets of states. Atomic states are the special case of a bundle (all three components empty).
+
+[Well-formed formulas] MISL has two kinds of well-formed formulas:
+- State sentences: σ(s) = X, where X ∈ {A, R, K, U}, read as "state s has status X";
+- Relation sentences: s ⇒⁺ t, s ⇒⁻ t, s ▷ t, s ⊥ t.
+
+Note: MISL does not have the classical propositional connectives ¬, ∧, ∨ as primitive symbols. They can be defined (see Section 5), but they are not primitive symbols—this is the formal expression of "the basic unit shifts from truth values to states."
+
+2. Semantic Model
+
+[Definition: state evaluation] A MISL model M = ⟨S, σ, δ, ω⟩, where:
+- S is a non-empty set of states;
+- σ: S → {A, R, K, U} is the status assignment function;
+- δ ⊆ S × S is the dependency edge set (s ▷ t iff (s,t) ∈ δ);
+- ω comprises the sets of support, opposition, and conflict edges, together with their weight structure.
+
+[Core: two-dimensional derivation of status] Status is derived from two independent dimensions. Let supp(s) ∈ {0,1} mean "support for s reaches the acceptance threshold," and opp(s) ∈ {0,1} mean "opposition to s reaches the rejection threshold." Then:
+
+σ(s) = A  iff supp(s)=1 and opp(s)=0
+σ(s) = R  iff supp(s)=0 and opp(s)=1
+σ(s) = K  iff supp(s)=1 and opp(s)=1
+σ(s) = U  iff supp(s)=0 and opp(s)=0
+
+These four lines are the semantic base of MISL. It must be stated honestly: this two-dimensional → four-status construction is isomorphic to Belnap's four-valued logic (1977) and Dunn's FDE semantics (1976). The semantic innovation of this paper lies not in these four lines but in the following two items: the dependency constraint and non-monotonic update.
+
+[Dependency constraint (one of this paper's semantic innovations)] Dependency edges impose constraints on status assignment:
+
+(DC) If s ▷ t and σ(t) = A, then σ(s) = A (t's acceptance is conditioned on the acceptance of the state it depends on).
+
+What (DC) says is: a state cannot be accepted "out of thin air"—its acceptance must be grounded in the acceptance of its dependencies. This is a first-order semantic constraint that directly acts on status assignment, not a second-order accessibility relation in a modal framework. This is the key difference between MISL and FDE and argumentation frameworks: dependency enters the semantics, not merely as an edge in the graph.
+
+[Conflict constraint]
+
+(CC) If s ⊥ t, then ¬(σ(s) = A ∧ σ(t) = A): two conflicting states cannot be accepted at the same time.
+
+(CC) is the only "negative" constraint, and it is defeasible (it can be overridden by stronger information in non-monotonic update; see Section 6).
+
+[Information order] Define the information order ⊑ on the four statuses: U ⊑ A ⊑ K, U ⊑ R ⊑ K (A and R are incomparable). ⊑ represents an increase in information (U least, K most), not an order of "more accepted." This order can be used to compare the completeness of evidential states.
+
+3. Basic Axioms
+
+MISL has few axioms because most of the structure is in the semantics:
+
+(A1) Statuses are exhaustive and mutually exclusive: every state has exactly one of A, R, K, U (guaranteed by the two-dimensional derivation).
+(A2) Symmetry of conflict: s ⊥ t iff t ⊥ s.
+(A3) Irreflexivity of dependency: not s ▷ s (a state does not depend on itself; circular dependency is realized through multiple states; see Chapter 7).
+(A4) Support/opposition aggregation: the aggregation of C⁺(s) and C⁻(s) proceeds by the independence rule (see R1).
+
+4. State Composition and State Update
+
+[State composition] Two states s and t can be combined into a bundle [s, t], whose status is aggregated componentwise from the statuses of the sub-states:
+
+supp([s,t]) = min(supp(s), supp(t))
+opp([s,t]) = max(opp(s), opp(t))
+
+That is, the combined bundle is "supported" iff both sub-states are supported, and "opposed" iff either sub-state is opposed. This definition makes the four statuses of the combined bundle arise naturally (this is exactly the FDE truth table for conjunction), and the combination satisfies associativity, commutativity, and idempotence (directly verifiable).
+
+[State update (non-monotonic, this paper's second semantic innovation)] Let M be a model and let new be a new piece of information (a new state or a new relational edge). The update M' = M ⊕ new is defined as: incorporate new into M, then recompute the statuses of all states (re-propagate support/opposition/dependency), rather than monotonically accumulating. Therefore:
+
+Non-monotonicity: σ(s) = A holding in M does not guarantee that σ(s) = A holds in M ⊕ new.
+
+This is the formalization of belief revision: new information can withdraw old conclusions. The monotonicity of classical deduction (Γ ⊢ φ implies Γ∪Δ ⊢ φ) does not hold in MISL.
+
+5. Definable Connectives
+
+Although MISL does not take propositional connectives as primitive symbols, they can be defined (in this sense, MISL can express the connectives used by the classical propositional fragment):
+
+¬s (negation): accept the opposition information of s, i.e., define σ(¬s) by swapping supp and opp.
+s ∧ t (conjunction): the bundle [s, t].
+s ∨ t (disjunction): defined via De Morgan, or as "¬(¬s ∧ ¬t)."
+
+Note: these connectives are defined on states; they are syntactically similar to classical propositional connectives but qualitatively different—MISL's ¬s satisfies double negation elimination (¬¬s has the same status as s, because swapping supp and opp twice restores them), but does not satisfy the law of excluded middle (on U or K, s ∨ ¬s is not accepted), and rejects explosion. Hence it is a De Morgan negation, not classical negation; it is also not exactly intuitionistic negation (the latter does not satisfy double negation elimination). See Chapter 9 for details.
+
+6. Inference Rules
+
+The following is a core set of inference rules for MISL. Each gives a precise definition, input, output, scope, failure condition, logical basis, and example.
+
+[R1 Support aggregation]
+Definition: If s1 ⇒⁺ t and s2 ⇒⁺ t, and s1 and s2 are independent sources, then supp-deg(t) is aggregated from the strengths of s1 and s2 (independent sources strengthen support; non-independent sources are not double-counted).
+Input: two or more support edges pointing to the same target + source-independence information.
+Output: the aggregated support strength of the target state.
+Scope: all support aggregation.
+Failure condition: sources are not independent (repeated reports from the same source).
+Logical basis: the principle of evidential independence.
+Example: two independent sensors both report "temperature rising"; the support for the state "temperature rising" is stronger than that of a single sensor.
+
+[R2 Support transmission]
+Definition: If s ⇒⁺ t and σ(s) = A, then supp(t) = 1.
+Form: s ⇒⁺ t, σ(s) = A ⊢ supp(t) = 1.
+Input: a support edge plus the acceptance of the support source.
+Output: the target is supported.
+Scope: direct support.
+Failure condition: σ(s) ≠ A (the source is not accepted, or is merely supported but not accepted).
+Logical basis: transitivity of acceptance (weakened version).
+Example: σ("pathogen present") = A and "pathogen present" ⇒⁺ "symptom appears"; then "symptom appears" is supported.
+
+[R3 Opposition transmission]
+Definition: If s ⇒⁻ t and σ(s) = A, then opp(t) = 1.
+Form: s ⇒⁻ t, σ(s) = A ⊢ opp(t) = 1.
+(The rest is the same as R2, acting on the opposition dimension.)
+
+[R4 Dependency gate]
+Definition: If s ▷ t and σ(t) = A, then σ(s) = A.
+Form: s ▷ t, σ(t) = A ⊢ σ(s) = A.
+Input: dependency edge + dependent state is accepted.
+Output: the depended-on state is accepted.
+Scope: all conditional holding.
+Failure condition: none (this is the proof-theoretic version of semantic constraint DC).
+Logical basis: acceptance cannot be grounded in a dependency that is not accepted.
+Example: σ("diagnosis holds") = A and "pathogen present" ▷ "diagnosis holds"; then "pathogen present" is accepted.
+
+[R5 Conflict exclusion]
+Definition: If s ⊥ t, then ¬(σ(s)=A ∧ σ(t)=A).
+Form: s ⊥ t ⊢ ¬(σ(s)=A ∧ σ(t)=A).
+Input: conflict edge.
+Output: exclusion of "simultaneous acceptance."
+Scope: all conflicts.
+Failure condition: the conflict is overridden by stronger information (see R7).
+Logical basis: semantic constraint CC.
+Example: "it is raining" ⊥ "it is sunny"; hence the two cannot be accepted at the same time.
+
+[R6 Conflict isolation (core of paraconsistency)]
+Definition: If σ(s) = K (conflicted status), it does not follow that any t is accepted; reasoning proceeds after removing s and its dependency closure from the active derivation, and any conclusion that depends on s is marked "conditional."
+Form: σ(s)=K ⊬ σ(t)=A (for any t, unless t's acceptance does not depend on s).
+Input: a state in conflicted status.
+Output: none (no explosion); dependent conclusions are marked conditional.
+Scope: local contradiction.
+Failure condition: none.
+Logical basis: rejection of the principle of explosion—conflict is local.
+Example: σ("pathogen present") = K (two tests conflict); then "diagnosis holds" is not directly accepted, but is "conditionally supported, pending resolution of the pathogen state."
+
+[R7 Non-monotonic update]
+Definition: Suppose Γ ⊢ σ(s)=X holds in model M, and M' = M ⊕ new; then Γ may no longer entail σ(s)=X in M'; conclusions that are withdrawn must be withdrawn together with their dependency closure.
+Input: new information new.
+Output: revised status assignment.
+Scope: all dynamic updates.
+Failure condition: none.
+Logical basis: new information can overturn old conclusions (belief revision).
+Example: first "pathogen present" is supported by a single weak test (σ=A); later a new test strongly opposes it; after update σ=K, and the original "diagnosis holds" is withdrawn to conditional status.
+
+[R8 Certainty formation]
+Definition: cert(s) = ⟨supp-deg(s), opp-deg(s), whether the dependency closure is complete, source reliability⟩, where supp-deg(s) and opp-deg(s) are the aggregated support and opposition strengths.
+Input: the support/opposition/dependency structure of the state.
+Output: four-dimensional certainty.
+Scope: all certainty assessment.
+Failure condition: none.
+Logical basis: certainty is structural (Chapter 4, Section 6).
+
+[R9 Counterfactual reasoning]
+Definition: In model M, counterfactually change the status of some state s (e.g., assume σ(s)=A), re-propagate within its dependency closure, and the result is the counterfactual conclusion.
+Input: counterfactual assumption + dependency structure.
+Output: status assignment under the counterfactual.
+Scope: counterfactual reasoning.
+Failure condition: the counterfactual assumption conflicts with a hard constraint (a non-defeasible dependency).
+Logical basis: structural intervention (of the same origin as the do-operator of structural causal models).
+Example: counterfactually "if the pathogen were absent," then "symptom" loses support, and "diagnosis" does not hold.
+
+7. Logical Validity
+
+MISL defines validity as state-structure preservation, not truth preservation:
+
+[Definition] Γ ⊢ φ is valid iff in every MISL model, if all states in Γ have status A (accepted), then φ also has status A; and the dependency closure of φ is contained within the dependency closure of Γ.
+
+This definition generalizes Tarski's truth-preserving validity: what it preserves is not bivalent truth value but the status "accepted," and it requires the conclusion not to exceed the dependency structure of the premises. This makes MISL's validity naturally relevant (the conclusion must genuinely use the state structure of the premises; it cannot, as in classical logic, derive an irrelevant tautology from arbitrary premises).
+
+8. Theoretical Properties (Preliminary)
+
+[Consistency] MISL's rule set is consistent: there exists a model (e.g., the empty model, with all states U) satisfying all rules. But the meaning of "consistency" in MISL needs restatement: since there is no principle of explosion, "consistency" is no longer "cannot derive a contradiction" but "cannot derive arbitrary, unsupported acceptance."
+
+[Non-explosiveness] MISL is paraconsistent: from σ(s)=K one cannot derive arbitrary σ(t)=A (guaranteed by R6). This is a core property of this paper, but it is not original (da Costa and Priest already have it); the originality lies in its being naturally derived from the semantic design rather than posited as an axiom.
+
+[Monotonicity and non-monotonicity] R1–R6 of MISL are monotonic (within a fixed model), while R7 is non-monotonic (across updates). Thus MISL is a hybrid system: locally monotonic, globally non-monotonic.
+
+[Soundness] It can be proved (by induction on the rules) that R1–R6 are semantically valid (preserving the "accepted" status); R7 is an update rule whose soundness consists in the updated model still satisfying all semantic constraints; R8 and R9 are, respectively, certainty-assessment and counterfactual-assessment rules that introduce no new unconditional acceptance. Hence MISL is sound.
+
+[Completeness] This paper does not claim that MISL is complete. To be honest: whether completeness holds for MISL relative to the four-status semantics requires an additional canonical-model construction, which this paper has not completed; and because of the non-monotonicity of R7, completeness must be stated relative to "update sequences" rather than a single model. Completeness is listed as an open problem (Chapter 12).
+
+[Decidability and complexity] For the propositional fragment (without quantification), MISL inference is essentially status propagation on a dependency graph, reducible to graph reachability, and decidable in polynomial time. With multiple levels and quantification, complexity rises (comparable to the corresponding first-order logic). This paper does not give a complete complexity analysis, only this preliminary judgment.
+
+9. A Complete Formal Derivation Example
+
+Below we demonstrate a complete derivation in MISL, showing how it expresses situations that classical logic finds hard to express.
+
+[Scenario] Medical diagnosis. States and relations:
+- s1 = "pathogen X present"
+- s2 = "symptom A appears"
+- s3 = "symptom B appears"
+- s4 = "diagnosis D holds"
+- Evidence: test T1 supports s1; test T2 opposes s1.
+- Relations: s1 ⇒⁺ s2; s1 ⇒⁺ s3; s2 ⇒⁺ s4; s3 ⇒⁺ s4; s1 ▷ s4 (the diagnosis depends on the pathogen being present).
+
+[Derivation]
+
+Step 1 (support/opposition injection): from T1 ⇒⁺ s1, supp(s1)=1; from T2 ⇒⁻ s1, opp(s1)=1.
+Step 2 (status computation): from supp(s1)=1 and opp(s1)=1, σ(s1) = K (conflicted).
+Step 3 (R2 support transmission): s1 ⇒⁺ s2. But σ(s1)=K ≠ A, so the antecedent "σ(s)=A" of R2 is not satisfied—support transmission is blocked.
+
+This is the key step: in classical logic, s1 is either true or false, and either s2 is derived or it is not; in MISL, s1's "conflicted" status blocks unconditional transmission to s2 and s3, replacing it with conditional support.
+
+Step 4 (conditional propagation): conclusions that are supported by or depend on s1 (s2, s3, s4) are marked "conditionally supported, on the condition that s1 is resolved as accepted." Formally: supp(s2) = 1 only if σ(s1)=A (written s2↑s1).
+
+Step 5 (R4 dependency gate, reverse check): s1 ▷ s4. Even if s4 is to be accepted, R4 requires σ(s1)=A. Currently σ(s1)=K, so the dependency gate rules: s4 cannot be unconditionally accepted, because its dependency s1 is conflicted.
+
+Step 6 (R8 certainty): cert(s4) = ⟨medium support (two conditional supports, from s2 and s3), opposition degree 0, dependency not closed (s1 conflicted), medium reliability⟩. Conclusion: s4 is in a "conditional, unclosed, pending" state—neither accepted nor rejected.
+
+Step 7 (R7 non-monotonic update): suppose a new test T3 strongly supports s1, overriding opp(s1) (σ(s1) updated to A). Re-propagate: R2 fires, supp(s2)=supp(s3)=1, σ(s2)=σ(s3)=A; from the support of s2 and s3, σ(s4)=A; the dependency gate is thereby satisfied (σ(s1)=A). The diagnosis holds.
+
+[Philosophical value of this example] This derivation displays three expressive capacities of MISL, all of which classical logic lacks:
+
+(1) The intermediate state of conflict: σ(s1)=K is a legitimate reasoning state, allowing the system to "suspend" judgment and continue tracking conclusions that depend on it, rather than being forced to choose between "true" and "false."
+
+(2) Conditional conclusions: s2, s3, and s4 are marked "conditional," and their conditions of holding are explicitly tracked (s2↑s1). Classical logic either derives s2 or does not; it cannot express the intermediate state of "conditional holding."
+
+(3) Non-monotonic withdrawal: when the new test arrives, the status flips from K to A, and the conclusions are revised as a whole. This is belief revision, not monotonic deduction.
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 7: Possibility, Necessity, and the Structure of Reasoning
+═══════════════════════════════════════════════════════════════════════
+
+1. The Definition of Possibility
+
+In MISL, possibility is not "there exists a possible world" but compatibility within a state network:
+
+[Definition] State s is possible in model M iff s does not conflict with any accepted constraint state, i.e., there is no t such that σ(t)=A and s ⊥ t.
+
+Possibility is therefore a relative concept: s is possible relative to the currently accepted set of states. This is fundamentally different from the possible-world semantics of modal logic—MISL's possibility introduces no "other world" and judges compatibility only within the same state network.
+
+[Logical possibility / epistemic possibility / physical possibility] The three correspond to three levels of the constraint set: logical possibility = not contradicting logical constraints (self-conflicting structures); epistemic possibility = not excluded by currently known information; physical possibility = satisfying physical constraints (conservation laws, laws of nature). This stratification is not original to MISL, but MISL expresses it uniformly through "levels of the constraint set."
+
+2. The Definition of Necessity
+
+[Definition] State s is necessary (in M) iff s's acceptance is supported by all status assignments compatible with the constraints—that is, no matter how the conflicted states are resolved, supp(s)=1 holds.
+
+Thus necessity is reduced to the robustness of dependency structure: s is necessary iff s's dependency closure contains no disputed state. This is isomorphic to the modal definition "necessary = true in all possible worlds," but the mechanism differs: MISL's necessity is derived from "no conflict in the dependency closure," not from "quantification over possible worlds."
+
+[Local and global necessity] Local necessity: necessary within a certain substructure (no conflict in that substructure's dependency closure). Global necessity: necessary within the entire model. Distinguishing the two explains the phenomenon "necessary within a domain, not necessarily so in a wider scope."
+
+[Necessity depends on preconditions] s's necessity can be conditional: s is necessary on the premise that state c is accepted. This is a direct corollary of the dependency relation s ▷ c—dependency weakens "unconditional necessity" into "conditional necessity."
+
+3. Conditional Reasoning and Dependency Reasoning
+
+MISL's reasoning is inherently conditional, because the dependency relation s ▷ t makes t's conclusion always "under the condition that s holds." Conditional reasoning (deriving a restricted version of s from "if c then s") and dependency reasoning (tracing back s's conditions of holding along dependency chains) are two sides of the same thing in MISL: conditional reasoning is the forward use of the dependency relation, and dependency reasoning is the backward use of the dependency relation (R4 dependency gate).
+
+4. Multi-Level Reasoning
+
+MISL supports multi-level reasoning because states can have sub-states (bundles). The status of a higher-level state s is aggregated from the statuses of its sub-states (Chapter 6, Section 4); reasoning can proceed at the sub-state level and then aggregate to the higher level. This corresponds to the inferential structure "local judgment → global judgment," and is a formal characterization of "the difference between local and global holding" in complex systems (Chapter 8).
+
+5. Non-Monotonic Reasoning
+
+MISL's non-monotonicity (R7) enables it to express default reasoning: accept s by default unless opposing information appears. This corresponds to the motivations of default logic (Reiter) and circumscription (McCarthy), but the mechanism differs: MISL expresses it through "non-monotonic update of status" rather than "defeasibility of default rules." It must be stated: non-monotonic reasoning is not original to this paper; this paper's contribution is to build it into the update semantics of states, rather than adding a layer of default rules.
+
+6. Counterfactual Reasoning
+
+MISL's counterfactual (R9) is structural intervention: counterfactually set the status of a state and re-propagate within the dependency closure. This is of the same origin as the do-operator of structural causal models (Pearl)—both "intervene on a variable and see how the rest change." The difference is that MISL's intervention object is the status of a state, not the value of a causal variable, and MISL does not presuppose a direction of time.
+
+7. Circular Dependency
+
+Circular dependency (s ▷ t and t ▷ s) is legitimate in MISL. It does not lead to logical error, because the dependency gate (R4) requires only that: if a state is accepted, then the states it depends on in the cycle are also accepted; the two ends of the cycle can support each other (forming a self-sustaining structure). This corresponds to "mutual maintenance" in homeostatic systems (thermostats, ecological balance). The acceptance condition of circular dependency requires additional treatment: a circular dependency structure is accepted as a whole iff there exists a consistent status assignment satisfying the dependencies of every state in the cycle—this is equivalent to solving a fixed-point equation. If a fixed point exists, the cycle is stable; if not, the cycle does not hold. This is MISL's mechanism for handling cycles, and it is close in spirit to constructive treatments of self-reference (appealing to fixed points rather than excluded middle).
+
+8. Summary
+
+Possibility = compatibility within a state network; necessity = robustness of no conflict in the dependency closure; conditional/dependency/multi-level/non-monotonic/counterfactual reasoning are different uses of the dependency relation; circular dependency is handled through fixed points. None of these concepts presupposes truth values; all are derived from the four basic concepts of state, support (including opposition), conflict, and dependency.
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 8: How the New Logic Explains the Real World
+═══════════════════════════════════════════════════════════════════════
+
+This chapter tests MISL against real scientific phenomena, strictly distinguishing physical states, measurement outcomes, propositional truth values, and epistemic uncertainty; it does not equate quantum superposition with logically simultaneous truth and falsity.
+
+1. Quantum Systems
+
+[Scientific facts] The state of a quantum system is described by a wave function and can be in a superposition; measurement yields a determinate outcome; entangled particles exhibit correlations beyond classical locality (violation of Bell inequalities).
+
+[MISL's inspiration, and restraint]
+
+(1) Superposition ≠ logically simultaneous truth and falsity. It must be made clear: quantum superposition is a physical state, not the truth value of a proposition. A quantum system in a "|0⟩+|1⟩ superposition" does not mean that "the proposition 'the system is at 0' is both true and false." Equating superposition with MISL's conflicted status K is a category mistake—superposition is "the state is a linear combination of several eigenstates," whereas conflict is "support and opposition concerning a state coexist"; the two have different structures. This paper explicitly rejects this equation.
+
+(2) Measurement uncertainty ≠ logical uncertainty. The uncertainty of quantum measurement (the outcome is uncertain before measurement) is physical; MISL's status U (undetermined) is at the informational level (lack of information). The two must not be conflated. What MISL can model is "the indeterminacy of the information about the measurement outcome before we obtain it," not the physical randomness of quantum mechanics itself.
+
+(3) The inspiration of entanglement. Entanglement is "a non-local constraint dependency between two states"—the measurement outcome of one particle constrains that of the other. This suggests a natural extension of MISL: constraint dependency (the admissible value of one state is constrained by another, without presupposing direction, time, or distance). This is an analogy between MISL and quantum correlations, not an identification. This paper does not claim that MISL is "quantum logic" (that would require a dedicated quantum logic, such as the Birkhoff–von Neumann orthomodular lattice); it claims only that entanglement provides a physical instance of "directionless constraint dependency."
+
+[Conclusion] Quantum mechanics provides MISL with a physical atmosphere in which "states need not be bivalent," but it does not constitute direct support for MISL. MISL is a logic of information/reasoning, not an interpretation of quantum mechanics.
+
+2. Complex Systems
+
+Complex systems are the most natural application domain for MISL.
+
+[Multiple feedback] Feedback loops are circular dependencies in MISL (Chapter 7, Section 7), handled through fixed points. Classical logic has no concept of cycles.
+
+[Nonlinear relations] Nonlinearity means "the whole is not the simple sum of the parts." MISL's state composition (Chapter 6, Section 4) uses min/max aggregation rather than linear summation, partially capturing nonlinearity, but it must be admitted: this aggregation is only a simple choice and does not claim to characterize general nonlinearity.
+
+[System conflict] In complex systems, local conflict (two sub-goals contradicting each other) is normal. MISL's conflicted status K and conflict isolation (R6) allow the system to "keep operating with local conflict," corresponding to the fault tolerance of real systems.
+
+[Local stability and global instability] MISL's multi-level structure (state bundles) can express "each part is stable while the whole is unstable": each sub-state's dependency closure is closed on its own (local necessity), but after aggregation to the higher level a conflict appears (global non-necessity). This is a formal characterization of "the difference between local and global holding."
+
+[Multi-level constraints] Different levels have different constraints. MISL's constraints belong to different levels of the state bundle; higher-level constraints override lower-level ones (non-monotonic update).
+
+[Emergence] Emergence = the status of a higher-level state cannot be derived from the simple aggregation of lower-level states. MISL admits honestly: its state-composition rule (min/max aggregation) does not produce emergence—emergence is a known blind spot in MISL's expressive power. To express emergence, one would need to introduce new, irreducible higher-level structure into the aggregation rule; this is an open direction for MISL, not an implemented function.
+
+3. Biological Systems
+
+[Processing information conflict] Biological systems (immune, neural, metabolic) continuously process mutually conflicting signals: the immune system receives both "activate" and "inhibit" signals; neural circuits receive both excitatory and inhibitory input. MISL's two dimensions of support/opposition, the conflicted status K, and "conflict as meta-information" (Chapter 5, Section 8) provide a formal model for these biological processes.
+
+[Multi-level conditional judgment] Biological regulation is multi-level conditional judgment: gene expression is regulated at multiple levels (promoters, enhancers, epigenetics). MISL's dependency structure (multiple dependencies s ▷ t, dependency closure) can express "the holding of a state is constrained by multiple levels of conditions."
+
+[Honest boundary] MISL is a descriptive language for biological regulation, not a simulation of biological processes. It generates no new biological predictions.
+
+4. Scientific Models
+
+[Different theories hold at different scales] Classical mechanics holds at the macroscopic scale, quantum mechanics at the microscopic scale, relativity at high speed/strong gravity. If classical logic treats them as "mutually contradictory propositions," it falls into a false either/or. MISL's conditional holding (s depends on its scope of application c) directly expresses: "classical mechanics holds" is a state that depends on the condition "macroscopic, low speed"; it is accepted under that condition and suspended outside it. This is not "contradiction among theories" but "different conditions of holding."
+
+[Differences among scientific theories ≠ contradiction] MISL clearly distinguishes conflict (two states cannot hold at the same time) from conditional holding (two states hold under different conditions). Differences among scientific theories belong to the latter. This is MISL's contribution to the philosophy of science: it provides a logical framework for "theoretical pluralism without mutual contradiction."
+
+5. AI Information Processing
+
+[Multi-source information forming interdependent judgments] Modern AI's multi-source information fusion (multimodal, multi-sensor) is precisely judgment that is "multi-source, interdependent, and possibly conflicting." MISL's formal structure (state + support/opposition/dependency) provides a philosophical foundation different from "single-truth-value reasoning" for such architectures.
+
+[Representing incomplete information] MISL's status U (undetermined) explicitly represents "information absence," as distinct from "information is false." This is a natural logical counterpart to AI's open-world assumption.
+
+[Handling conflicting evidence] MISL's conflicted status K and isolation rule R6 provide rules for AI's handling of conflicting evidence.
+
+[Maintaining consistency under continuous update] MISL's non-monotonic update (R7) is a formalization of belief revision, corresponding to consistency maintenance under continuous learning and streaming data in AI.
+
+[Can one design an inference architecture not based on a single truth value?] Yes—MISL itself is a blueprint. But this paper states honestly: MISL is currently a formal system on paper, not yet implemented as runnable software; it still has an engineering distance to go before becoming a "designable AI inference architecture."
+
+6. Multi-Source Information Conflict (Integrated Case)
+
+Let us integrate the preceding five sections into one running case: an autonomous driving system. The camera says "there is a pedestrian ahead" (support); the radar says "there is an obstacle ahead but it is not a pedestrian" (partial opposition); the map says "this is a crosswalk" (a condition supporting the pedestrian hypothesis). In MISL:
+
+— The state "there is a pedestrian ahead" receives support (camera) and opposition (radar), entering conflicted status K;
+— "There is an obstacle ahead" receives joint support from two sources (the camera supports "something is there," the radar supports "something is there") and is accepted;
+— "Decelerate" depends on "there is an obstacle ahead" (s ▷ decelerate), so it is normally accepted;
+— "Emergency braking" depends on "there is a pedestrian ahead" (s ▷ emergency braking); because this dependency is conflicted, it is only marked conditional and is not unconditionally accepted.
+
+This derivation displays a key capacity of MISL: in the presence of conflict, bypass the contaminated support and dependency chains and use uncontaminated chains to continue deriving reliable conclusions—whereas classical logic, under the bivalent conflict "pedestrian/non-pedestrian," either arbitrarily chooses one side or explodes. This is a real, demonstrable expressive advantage of MISL over classical logic.
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 9: A Rigorous Comparison with Existing Logical Systems
+═══════════════════════════════════════════════════════════════════════
+
+This chapter asks: does MISL have genuinely independent theoretical value, or is it a combination of existing logical systems? This paper's answer is: MISL is an integration of existing components, but the mode of integration constitutes a defensible original structure. The item-by-item comparison follows.
+
+1. Classical Logic
+
+[Relation] Among MISL's four statuses, A and R correspond to the classical "true" and "false"; when all states have only A or R (no K, no U), MISL's status calculus degenerates into classical propositional logic. Hence classical logic is a special case of MISL (the case of informational completeness and no conflict).
+
+[Advantages/limitations] Advantages of classical logic: truth preservation, consistency, decidability, a completeness theorem, and support for all of mathematics. Limitations: it cannot express the distinction between information absence (U) and information conflict (K), and the principle of explosion turns local contradiction into global disaster. MISL supplements these, but at a price: it loses completeness (see Chapter 6, Section 8) and some classical principles (excluded middle, explosion).
+
+[Explosion] MISL rejects explosion (R6). This is the most substantial departure from classical logic and a common feature of the paraconsistent family.
+
+2. Many-Valued Logic (Łukasiewicz et al.)
+
+[Relation] Łukasiewicz's many-valued logic introduces a third truth value (e.g., "indeterminate"), but it still treats truth value as scalar (the truth degrees 0, 1/2, 1 form an order). MISL does not "increase the number of truth values" but changes the nature of the basic unit: MISL's status is a two-dimensionally derived structure (support × opposition), not an intermediate point on a line.
+
+[Key difference] The "intermediate value" of many-valued logic blurs the distinction between "undetermined U" and "conflicted K"—both are expressed as "neither true nor false." MISL strictly distinguishes U (both dimensions 0) from K (both dimensions 1). This is the essential difference between MISL and many-valued logic: many-valued logic is a logic of "degree," MISL is a logic of "evidential structure"; it does not equate probability directly with degree of truth, but uses two independent dimensions of support/opposition.
+
+3. Fuzzy Logic
+
+[Relation] The truth degree (membership degree) of fuzzy logic characterizes vagueness (e.g., the vague boundary of "tall"). MISL's dimensions characterize evidential conflict (support and opposition from multiple sources).
+
+[Key difference] Vagueness and evidential conflict are two different things: a proposition can be "precise but evidentially conflicted" (K), or "vague but evidentially consistent" (membership 0.6). Fuzzy logic and MISL deal with different phenomena and must not be conflated. This paper strictly distinguishes epistemic uncertainty from logical many-valuedness.
+
+4. Paraconsistent Logic (da Costa, Priest)
+
+[Relation] MISL's paraconsistency (non-explosion) is in the same spirit as da Costa's Cn systems and Priest's LP.
+
+[Difference] The mechanisms differ: da Costa achieves paraconsistency by restricting the axioms of negation and non-contradiction; LP by allowing a third truth value of "both true and false"; MISL by "the conflicted status K is local, support/opposition are independent dimensions, and conflict does not propagate (R6)." Moreover, MISL's paraconsistency is semantically derived (naturally generated by the two-dimensional semantics), not axiomatically stipulated. This is a (modest) original point of this paper relative to paraconsistent logic: paraconsistency need not be stipulated; it grows out of the more basic assumption that "support and opposition are independent dimensions."
+
+[Honest statement] This paper does not claim that MISL's paraconsistency is stronger or better than LP or da Costa's; it claims only that its source is different (semantic derivation vs. axiomatic stipulation), and that this brings a benefit: MISL can simultaneously explain "why contradiction does not explode" (because conflict is local and status is isolable).
+
+5. Intuitionistic Logic
+
+[Relation] MISL's negation is De Morgan negation: double negation can be eliminated, but the law of excluded middle does not hold. This agrees with intuitionism on "the law of excluded middle does not hold"; MISL's "acceptance requires the dependency to be accepted" (dependency gate R4) is in the same spirit as intuitionism's "holding requires construction/proof."
+
+[Difference] The motivation of intuitionism is mathematical constructivism ("P is true = there exists a proof of P"); the motivation of MISL is information structure ("P is accepted = there exists support for P and its dependencies are accepted"). Their views of negation also differ: intuitionistic negation does not satisfy double negation elimination, while MISL's does. Hence MISL is closer to FDE negation than to intuitionistic negation; its similarity to intuitionism lies mainly in rejecting excluded middle and requiring positive support.
+
+6. Probabilistic Logic
+
+[Relation] Probabilistic logic expresses uncertainty with credence in [0,1]. MISL uses multidimensional certainty.
+
+[Key difference] Probability folds "evidence for P" and "evidence against P" into a single number P(P) (because P(¬P)=1−P(P); opposition is expressed as the complement of support). MISL retains two independent dimensions—support and opposition can both be high (conflicted K), which probability cannot express (a proposition cannot simultaneously have high probability of being true and high probability of being false). This is a real advantage of MISL over probabilistic logic, and the reason it is closer to Dempster–Shafer evidence theory than to Bayesian probability. It should be stated: Dempster–Shafer theory already provides a framework in which "support and opposition are separable"; MISL is in the same spirit, and the difference is that MISL places this idea within a complete logic (including dependency, update, and validity).
+
+7. Modal Logic (Kripke)
+
+[Relation] Modal logic expresses possibility and necessity through possible-world semantics. MISL expresses them through compatibility within a state network and dependency closure.
+
+[Difference] Modal possibility is second-order (it introduces quantification over possible worlds); MISL's possibility is first-order (it judges compatibility within a single state network). This is a structural difference: MISL does not need the extra ontology of "possible worlds," only conflict/compatibility relations among states. The cost is that MISL's expressive power may be limited when it comes to nested modalities ("possibly necessarily P").
+
+8. Relevance Logic (Anderson–Belnap)
+
+[Relation] Relevance logic requires that the premises of a conclusion be "genuinely used" (relevant implication). MISL's validity (state-structure preservation, Chapter 6, Section 7) is naturally relevant—the conclusion must be grounded in the state structure of the premises.
+
+[Difference] The relevance of relevance logic is syntactic (through restrictions on axioms and rules); MISL's relevance is semantic (the dependency structure ensures that the conclusion does not exceed the states permitted by the premises). This is another example of "semantic derivation rather than axiomatic stipulation."
+
+9. Overall Assessment: Where Does MISL's Originality Lie?
+
+After eight comparisons, this paper draws its conclusion honestly:
+
+[Not original] The four-status semantics (= Belnap/FDE); paraconsistency (= da Costa/LP); support/conflict graphs (= Dung's argumentation framework); non-monotonicity (= default/non-monotonic logic); the two evidential dimensions (= Dempster–Shafer).
+
+[Original (modestly)] The following three points constitute MISL's defensible originality:
+
+(1) The shift of the basic unit: shifting the basic unit of logic from "proposition/truth value" to "structured state," and unifying support, opposition, dependency, conflict, and compatibility as first-order relations of the state. This shift integrates all the above components into one semantic object for the first time, rather than leaving them separate.
+
+(2) Dependency as a first-order semantic relation: MISL's dependency constraint (DC) acts directly on status assignment, making "conditional holding" an intrinsic semantic property, rather than an external attachment through modal accessibility, conditional propositions, or default rules.
+
+(3) Validity as state-structure preservation: generalizing Tarski's truth-preserving validity into a validity that "preserves accepted status + preserves dependency structure," thereby building in relevance and paraconsistency at once, without separately stipulating relevance axioms and paraconsistency axioms.
+
+This paper holds that these three points suffice to make MISL a defensible integrative originality, but it is not a "completely new logic without precedent"; it is a logic that "integrates existing components in a new way and thereby acquires new properties." If the reader holds that "integration does not count as originality," this paper accepts the criticism; the whole purpose of this chapter is to leave that judgment to the reader.
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 10: Philosophical Problems Generated by the New Logic
+═══════════════════════════════════════════════════════════════════════
+
+This chapter actively generates philosophical problems from the basic concepts of MISL and honestly labels the precedent and genuine novelty of each problem.
+
+1. The Relation between Logic and Truth
+
+[Question] If the basic unit of logic is not truth value but state, does the ancient definition "logic is the science of truth" still hold?
+
+[MISL's answer] It does not; at least it must be rewritten. MISL's reasoning does not track "truth" but "the preservation of accepted status." This raises a profound philosophical question: is the object of logic truth (how the world is) or acceptance (how judgments are supported)? MISL chooses the latter, but it must answer: by what right can a logic that does not track truth still guide our knowledge of the world?
+
+[Precedent] This question can be traced to the debate over logical psychologism (Husserl vs. psychologism) and contemporary "logical pluralism" (Beall & Restall). MISL's novelty lies in this: it does not abstractly assert pluralism, but provides a concrete mechanism—the shift of the basic unit—to explain why logic can fail to be a science of truth.
+
+2. The Relation between Judgment and State
+
+[Question] In traditional logic, judgment = proposition + truth value. In MISL, judgment = state + status. Which picture is more basic?
+
+[MISL's answer] The state is more basic. A proposition is the degeneration of a state under "informational completeness and no conflict." This is MISL's core philosophical claim, but it faces a difficulty that must be confronted: a proposition can exist independently of any cognitive subject (e.g., a mathematical proposition), whereas a state (with support/opposition/dependency) seems to presuppose a subject that collects and organizes information. Thus MISL faces the challenge "is logic cognitively dependent?" (Section 6).
+
+3. The Ontological Status of Contradiction
+
+[Question] If contradiction is "support and opposition coexisting at a state," is contradiction a property of the world or a property of cognition?
+
+[MISL's answer] Contradiction is cognitive, not worldly. The world itself has no contradictions (a physical object does not "both exist and not exist"); contradiction arises in the process of information collection—when a system simultaneously receives supporting and opposing information. This explains why contradiction should be eliminated in classical logic (classical logic aims to characterize the world, and the world has no contradictions), whereas it should be tolerated in MISL (MISL aims to characterize information, and information has conflicts). This distinction is MISL's contribution to "the ontological status of contradiction": it reclassifies contradiction from "an anomaly of the world" to "an incompleteness of information."
+
+[Precedent] Dialectical logic (Hegel, contradiction as the driving force of development), the philosophy of paraconsistent logic (Priest's dialetheism holds that the world truly contains contradictions). The disagreement between this paper and Priest must be made explicit: Priest holds that there are true contradictions (dialetheia); this paper holds that contradiction is at the informational level and that the world is without contradiction. MISL is paraconsistent but not dialetheist.
+
+4. The Structure of Certainty
+
+[Question] If certainty is a four-dimensional structure (support, opposition, dependency closure, reliability), can "which of two judgments is more certain" still be compared?
+
+[MISL's answer] It cannot be compared linearly. Certainty is multidimensional, and two judgments may be high and low on different dimensions. This unsettles the commonsense assumption that "certainty is a scalar," and also unsettles the probabilistic assumption that "all uncertainty can be reduced to a single number." The philosophical consequence is: rational management of uncertainty may require a structured language of certainty, rather than a single probabilistic language. This is a substantive contribution of MISL to epistemology.
+
+5. The Basis of Inferential Validity
+
+[Question] If validity is "state-structure preservation" rather than "truth preservation," what is the basis of validity?
+
+[MISL's answer] The basis of validity is structural invariance: an inference is valid iff in all models of the dependency structure, the accepted status of the premises is transmitted to the conclusion, and the dependency closure of the conclusion does not exceed that of the premises. This rewrites "logical necessity" from "necessity of truth functions" to "necessity of structure preservation." The philosophical consequence is: logical validity, relevance, and paraconsistency no longer need separate defenses; they are all natural results of "structure preservation."
+
+6. Is Logic Cognitively Dependent?
+
+[Question] MISL's states (with support/opposition/dependency) presuppose an information-processing subject. Is MISL then a kind of "cognitive relativism"—logic depending on the information state of the cognizer?
+
+[MISL's answer] Partly yes, partly no. Yes: MISL's semantics does involve information (support/opposition), so it is "information-dependent." No: MISL's inference rules (R1–R9) do not vary with the cognizer—any information-processing system, as long as it distinguishes support/opposition/dependency, obeys the same rules. Hence MISL advocates a moderate position of "invariant rules, variable states": logical rules are the general structure of cognition (the common structure of any information processor), while logical objects (states) are the concrete content of cognition (varying with the cognizer). This is not relativism but a position of "the cognitive a priori structure of logic."
+
+7. Can Different Logical Systems Be Translated into One Another?
+
+[Question] Can MISL and classical logic be translated into each other?
+
+[MISL's answer] Translation is one-way: classical logic can be translated into MISL (classical truth values map to A/R statuses, and classical proofs can be replayed in MISL), but MISL cannot be translated losslessly into classical logic (U and K statuses have no counterpart in classical logic unless two external markers are introduced). This asymmetry is formal evidence that MISL has greater expressive power. But it also brings a cost: some inferences of MISL (non-monotonic update) cannot be captured by the monotonic framework of classical logic.
+
+8. Summary
+
+The philosophical problems generated by MISL all point in the same direction: when the basic unit shifts from truth value to state, the nature of logic shifts from "truth about the world" to "structure of information." Whether this shift holds and whether the price is worth paying is the object of the stress test in Chapter 11.
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 11: Theoretical Stress Testing and Critique
+═══════════════════════════════════════════════════════════════════════
+
+This chapter actively seeks out MISL's difficulties, states honestly what can be solved, and clearly acknowledges what cannot.
+
+1. The Problem of Basic States
+
+[Test] If all states depend on other states, where do basic states (atomic states that depend on no state) come from?
+
+[Response] MISL allows atomic states (with an empty dependency set). The acceptance of an atomic state does not depend on any state, only on external support (direct evidence). This corresponds to "empirical foundation"—atomic states are directly supported by "information sources," not by inference. But a deeper problem must be acknowledged: MISL does not answer "where external support comes from"; it takes "having evidence" as given. This is an ontological boundary, and MISL explicitly admits that it does not explain it.
+
+2. The Problem of Circular Dependency
+
+[Test] If dependency relations can be circular, how is the validity of inference determined?
+
+[Response] MISL handles cycles through fixed points (Chapter 7, Section 7): the acceptance condition of a circular dependency structure is the existence of a consistent status assignment. Validity judgment degenerates on circular structures (there may be no unique solution); MISL admits: in structures with circular dependency and no fixed point, the validity of inference may be undefined. This is a real difficulty, and MISL does not avoid it—it means that MISL's completeness is further limited on circular structures.
+
+3. The Hidden Binarization Problem
+
+[Test] Does MISL secretly use bivalence at some level? For example, supp(s) ∈ {0,1} is itself a bivalent judgment!
+
+[Response] This is the sharpest criticism, and this paper must confront it honestly. MISL's supp(s) and opp(s) each take {0,1}; this is indeed bivalent. But the difference is: the location of bivalence is different. Classical logic's bivalence is at the propositional level (P is true or false); MISL's bivalence is at the evidential level (whether support reaches the acceptance threshold, or whether opposition reaches the rejection threshold). Is this merely moving bivalence from one level to another?
+
+This paper's answer has two steps. First, admit: MISL has not thoroughly eliminated bivalence; it has moved bivalence from "propositional truth and falsity" to "whether evidence reaches the threshold." Second, argue that this is not a relabeling: propositional truth and falsity are semantic (about the world), whereas whether evidence reaches the threshold is informational (about the information we possess); the two are incommensurable. The bivalence of "whether evidence reaches the threshold" is the minimal structure that any information-processing system cannot avoid (a piece of evidence either suffices to support acceptance or does not), whereas the bivalence of "propositional truth and falsity" is a relinquishable semantic commitment. Hence MISL is not "renaming truth and falsity" but "replacing the semantic commitment to bivalence with the minimal bivalent structure of information." But this paper also admits: if an opponent insists that "any bivalence is a residue of bivalent logic," MISL cannot refute this—it is a philosophical stance, not a formal issue.
+
+4. The Problem of Formal Consistency
+
+[Test] Are MISL's rules consistent? Is it possible to derive a conflicted status and then use it to derive everything?
+
+[Response] MISL is consistent (Chapter 6, Section 8 provides a model). And because R6 rejects explosion, even if a conflicted status K arises, it does not yield arbitrary conclusions. But the meaning of "consistency" in MISL is weaker than in classical logic (because without explosion, the importance of consistency declines, replaced by "not deriving unsupported conclusions").
+
+5. The Problem of Expressive Power (Both Directions)
+
+[Test 1] If MISL can express everything classical logic can express, is it merely adding complexity?
+
+[Response] MISL can express the propositional fragment of classical logic (connectives defined in Chapter 6, Section 5), but its way of expressing "information absence" and "information conflict" is intrinsic (U, K statuses), whereas classical logic needs external markers to express them. So MISL is not "adding complexity" but "internalizing external structure." The cost of internalization is the loss of classical logic's completeness and some negational properties. Whether this is worthwhile depends on the application: in contexts of informational completeness and no conflict (mathematics), classical logic is better; in contexts of informational incompleteness and conflict (multi-source information, complex systems, AI), MISL is better. The two are a division of labor, not a replacement.
+
+[Test 2] If MISL cannot express some classical content, does it lose necessary expressive power?
+
+[Response] MISL's negation does not satisfy the law of excluded middle (and does not accept explosion), which prevents it from directly expressing classical inferences that depend on excluded middle, such as proof by contradiction in general cases. This is a real loss. This paper admits: MISL is not suitable as the basic logic for classical mathematical proof. MISL's goal is not to replace mathematical logic but to provide another foundation, beyond mathematical logic, for information reasoning.
+
+6. The Problem of Complexity
+
+[Test] Is MISL's computational cost too high?
+
+[Response] The propositional fragment is decidable in polynomial time (Chapter 6, Section 8). But with multiple levels, circular fixed points, and quantification, complexity rises, and fixed-point solving for circular dependencies may be undecidable (depending on structure). MISL's complexity analysis is incomplete; this paper honestly marks it as an open problem.
+
+7. The Problem of Theoretical Originality
+
+[Test] Is MISL truly original, or a combination of existing logics?
+
+[Response] Chapter 9 has answered honestly: the components are not original; the mode of integration constitutes a modest originality (the shift of the basic unit, dependency as a first-order semantic relation, validity as structure preservation). This paper further admits: the value judgment of these three points ultimately depends on "whether the integration produces new properties that the components lack." This paper holds that it does (e.g., the capacity to "continue reliable reasoning by bypassing conflict when conflict exists," Chapter 8, Section 6), but welcomes contrary arguments.
+
+8. If There Is No Unified Truth Value, How Is Mathematical Proof Defined?
+
+[Test] MISL has no unified truth value; then what is "proof"?
+
+[Response] MISL's "proof" is "the transmission of acceptance through the dependency closure": a state is proved iff there exists a support chain from atomic evidential states to it, with no conflict on the chain, and the dependencies of every state on the chain are accepted. This is a constructivist view of proof (close to the intuitionist view of proof). MISL is therefore not suitable as a foundation for classical mathematics (classical mathematics requires excluded middle and non-constructive proof), but it provides an information-theoretic interpretation of constructivist proof.
+
+9. Summary
+
+MISL passes most of the stress tests, but there are three explicitly acknowledged difficulties: (1) the source of "external support" for basic states is unexplained; (2) circular dependency may make validity undefined; (3) whether moving bivalence from the propositional level to the evidential level counts as "eliminating bivalence" is a philosophical question that cannot be finally adjudicated. In addition, MISL's completeness and complexity analyses are incomplete, and it is not suitable as a foundation for classical mathematics. These difficulties are real, and this paper does not avoid them by adding concepts.
+
+═══════════════════════════════════════════════════════════════════════
+Chapter 12: Conclusion
+═══════════════════════════════════════════════════════════════════════
+
+1. Research Results
+
+This paper has completed a limited thought experiment: suspending the hypothesis that "the basic unit of logic is the bivalent truth-value proposition," and starting from the ten cognitive features of E-type intelligence, it has constructed MISL—a logical system whose basic unit is the state, whose basic relations are support/opposition/dependency/conflict, whose semantic core is the four statuses, and whose dynamic mechanism is non-monotonic update. The formal results include: the formal language (Chapter 6, Section 1), the two-dimensional → four-status semantics (Section 2), the dependency and conflict constraints (Section 2), state composition and update (Section 4), nine inference rules (Section 6), the definition of validity (Section 7), and a complete formal derivation example (Section 9).
+
+2. Answers to the Core Questions
+
+"If an intelligence does not take truth and falsity as its most basic unit of judgment, how will it define information, contradiction, certainty, and inference?"
+
+— Information is defined as the state (a ternary structure); contradiction is defined as the structural conflict in which "support and opposition coexist at the same state" (local, non-explosive); certainty is defined as a four-dimensional structure; inference is defined as the preservation and transmission of the status of states.
+
+"Will it form a system different from classical logic?"
+
+— Yes. MISL differs from classical logic at three basic points: the basic unit (state vs. proposition), the view of contradiction (local conflict vs. global explosion), and validity (structure preservation vs. truth preservation).
+
+"Can this logic explain phenomena that classical logic finds hard to express?"
+
+— Yes. The distinction between information absence and information conflict, conditional holding, continued reasoning under local contradiction, and bypassing reasoning under multi-source conflict (Chapter 8, Section 6) are all hard for classical logic to express but natural for MISL.
+
+3. Theoretical Value of the New Logical System
+
+MISL's value lies not in replacing classical logic but in supplementing it: classical logic is suited to domains of informational completeness, no conflict, and the need for truth-preserving proof (mathematics, formal verification); MISL is suited to domains of informational incompleteness, conflict, and the need for dynamic update (multi-source information fusion, complex systems, AI, biological regulation). The two stand in a division of labor. MISL's distinctive contribution is: it unifies four properties scattered across the non-classical logical traditions—paraconsistency, relevance, non-monotonicity, and the two evidential dimensions—into a single semantic framework through "the shift of the basic unit."
+
+4. A Reappraisal of Classical Logic
+
+MISL in turn illuminates classical logic: classical logic can retain the principle of explosion and the law of excluded middle because it presupposes informational completeness and no conflict—where this presupposition holds, classical logic is the optimal tool. The principle of explosion is no longer "a defect of classical logic" but "a reasonable corollary under the assumption of informational completeness." Classical logic is demoted from "the only logic" to "the limit logic under conditions of informational completeness," but as a limit logic it remains irreplaceable.
+
+5. Theoretical Limitations
+
+This paper explicitly acknowledges five limitations: (1) the components are not original; originality lies only in the integration (Chapter 9); (2) the source of external support for basic states is unexplained (Chapter 11, Section 1); (3) the completeness and complexity analyses are incomplete (Chapter 6, Section 8; Chapter 11, Section 6); (4) circular dependency may make validity undefined (Chapter 11, Section 2); (5) MISL is not quantum logic, not a biological simulation, and not a runnable AI system; it is currently a formal system on paper.
+
+6. Directions for Further Research
+
+(1) Complete the canonical-model construction for MISL and study its completeness; (2) study the existence and uniqueness conditions for fixed-point solutions of circular dependency structures; (3) implement MISL as a runnable inference engine and test its actual performance in multi-source information fusion tasks; (4) study the precise relation between MISL and Dempster–Shafer evidence theory; (5) explore quantification and higher-order extensions of MISL.
+
+7. Self-Verification
+
+Finally, return to the starting point of this paper: the logic of E-type intelligence should not be merely a description of true/false logic in different terminology. Has this paper achieved that?—Partly. MISL's basic unit (the state) is indeed not a truth value, and its views of contradiction, certainty, and validity all differ from true/false logic. But this paper also admits honestly (Chapter 11, Section 3): MISL has not thoroughly eliminated bivalence; it has moved bivalence from the propositional level to the evidential level. Thus MISL is an intermediate position between "bivalent truth" and "completely non-bivalent": it relinquishes the semantic commitment to bivalence while retaining the minimal bivalent structure of information. Whether this intermediate position is radical enough, and whether it counts as "truly transcending true/false logic," this paper leaves to the reader's final judgment.
+
+
+═══════════════════════════════════════════════════════════════════════
+References
+═══════════════════════════════════════════════════════════════════════
+
+I. Classical Logic and the Philosophy of Logic
+
+Aristotle. Organon (Categories, On Interpretation, Prior Analytics).
+
+Frege, G. (1879). Begriffsschrift. Halle.
+
+Frege, G. (1892). Über Sinn und Bedeutung. Zeitschrift für Philosophie und philosophische Kritik, 100.
+
+Whitehead, A. N., & Russell, B. (1910–1913). Principia Mathematica. Cambridge University Press.
+
+Gödel, K. (1931). Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme I. Monatshefte für Mathematik und Physik, 38.
+
+Tarski, A. (1936). Der Wahrheitsbegriff in den formalisierten Sprachen. Studia Philosophica, 1.
+
+II. Many-Valued, Fuzzy, and Paraconsistent Logic
+
+Łukasiewicz, J. (1920). O logice trójwartościowej. Ruch Filozoficzny, 5.
+
+Belnap, N. D. (1977). A Useful Four-Valued Logic. In Dunn & Epstein (eds.), Modern Uses of Multiple-Valued Logic. Reidel.
+
+Dunn, J. M. (1976). Intuitive Semantics for First-Degree Entailments and 'Coupled Trees'. Philosophical Studies, 29.
+
+da Costa, N. C. A. (1974). On the Theory of Inconsistent Formal Systems. Notre Dame Journal of Formal Logic, 15.
+
+Priest, G. (1979). The Logic of Paradox. Journal of Philosophical Logic, 8.
+
+Zadeh, L. A. (1965). Fuzzy Sets. Information and Control, 8.
+
+III. Modal, Intuitionistic, and Relevance Logic
+
+Kripke, S. A. (1963). Semantical Considerations on Modal Logic. Acta Philosophica Fennica, 16.
+
+Heyting, A. (1930). Die formalen Regeln der intuitionistischen Logik. Sitzungsberichte der Preußischen Akademie der Wissenschaften.
+
+Anderson, A. R., & Belnap, N. D. (1975). Entailment: The Logic of Relevance and Necessity, Vol. I. Princeton University Press.
+
+IV. Non-Monotonic Logic and Argumentation Theory
+
+Reiter, R. (1980). A Logic for Default Reasoning. Artificial Intelligence, 13.
+
+McCarthy, J. (1980). Circumscription—A Form of Non-Monotonic Reasoning. Artificial Intelligence, 13.
+
+Dung, P. M. (1995). On the Acceptability of Arguments and its Fundamental Role in Nonmonotonic Reasoning, Logic Programming and n-Person Games. Artificial Intelligence, 77.
+
+V. Evidence and Uncertain Inference
+
+Shafer, G. (1976). A Mathematical Theory of Evidence. Princeton University Press.
+
+Dempster, A. P. (1967). Upper and Lower Probabilities Induced by a Multivalued Mapping. Annals of Mathematical Statistics, 38.
+
+VI. Structure and Causality
+
+Pearl, J. (2009). Causality (2nd ed.). Cambridge University Press.
+
+Beall, Jc., & Restall, G. (2006). Logical Pluralism. Oxford University Press.
