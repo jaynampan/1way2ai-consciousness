@@ -1,0 +1,1380 @@
+The Possibility of a Non-Human Perceptual World:
+An Alternative Cognitive Ontology Based on Rates of Change, Energy Flows, and Dynamic Interaction
+— From Differences in Perceptual Structure to the Reconstruction of the World’s Fundamental Concepts
+
+Abstract
+
+This paper begins from a thought experiment: imagine an intelligence, D, that does not preserve a spatial index but takes channel-indexed intensive quantities (flux, gradient, coupling strength, rate of change) as its perceptual primitives. What form would its basic units, criteria of individuation, and concepts of space, time, and causality take? The paper first argues that the initial stipulation “perceives only rates of change” is literally incoherent, since a rate already presupposes a state variable and a time parameter. The difference between humans and D is therefore reformulated as a difference in indexing, not as a difference between “static” and “dynamic.” On this basis, the paper argues that D’s criterion of individuation is not spatial separation but the statistical independence of fluctuations together with active perturbation response; that its basic unit is not the object, process, energy flow, or pattern, but the independent source; and that its ontology is a quotient of the human object ontology, one that forgets the spatial fiber and is therefore not fully intertranslatable. The paper then audits the derivational relations among ten layers of concepts, identifies four non-derivable gaps—order, energy, causal direction, and spatiotemporal geometry—and characterizes the minimal conceptual base as the triad “distinguishability—order—coupling strength.” The conclusion is twofold: the object as a perceptual primitive is specific to the visual transduction channel, whereas the “persistent region” as a theoretical concept may be cross-channel robust; human ontology and D ontology are two coarse-grainings of the same substrate, each with its own blind spots, and neither is more fundamental. The paper does not claim that D really exists, nor that its ontology is truer; D is a reconstruction constructed by the author, and the point of the experiment is to expose the channel contingency of human ontology, not to provide independent evidence.
+
+Keywords: non-human perception; ontology; channel indexing; individuation; coarse-graining; dynamical systems; blind source separation
+
+
+Chapter 1  Introduction
+
+1.1  The Problem
+
+Humans assume by default that the world is composed of objects, and this assumption is so thoroughly entrenched that it rarely appears as a hypothesis. Challenges to it in the history of philosophy—process philosophy, relational ontology, structural realism—have always existed, but they have mostly begun from speculation: first positing process or relation as prior, then arguing for its possibility. This paper takes a different entry point: starting from the physical constraints of perceptual channels, it asks an analyzable question—if an intelligence’s transduction apparatus does not preserve a spatial index at all, what would its basic units be?
+
+The advantage of this entry point is that it transforms “whether ontology is necessary” from an undecidable speculative question into an analyzable question about the preservation and loss of information. The cost is that D-type intelligence is constructed by this paper, so the independence of the conclusions is limited.
+
+The main question is: when the perceptual foundation changes fundamentally, may basic concepts, the partition of what exists, causal structure, and logical structure also change fundamentally? Around this main question, the paper poses six sub-questions and gives a failure condition for each:
+
+  Q1  What is D’s basic unit of the world? (Failure condition: the answer is merely a renaming of “object.”)
+  Q2  How does D individuate? (Failure condition: it ultimately appeals to spatial separation.)
+  Q3  What are D’s space and time? (Failure condition: it directly accepts a geometric container and uniform time.)
+  Q4  What are D’s causality and logic? (Failure condition: they are merely renaming human logic.)
+  Q5  Can D’s ontology and the human ontology be translated into one another? (Failure condition: it claims equivalent rewriting without any analysis of information.)
+  Q6  Can this experiment provide independent evidence? (Failure condition: it treats the author’s reconstruction as D’s self-report.)
+
+The deep motive for raising this question is the drive of skepticism: one wants to know whether one’s own ontology is necessary. If another perceptual structure produces another set of basic concepts and is equally successful, then the human basic concepts are not a mirror of the world but a product of sampling. This motive is legitimate, but it presupposes that “one can stand outside one’s own sampling and compare two samplings”—and this presupposition is itself suspect. We cannot truly stand outside our own transduction apparatus.
+
+The paper therefore rewrites the question from “How would D think?” (an unverifiable exercise in empathy) into: “How do the conserved quantities of a sampling channel determine basic units?” This rewrite makes the question analyzable and formalizable. Human vision preserves a spatial index because photons travel in straight lines and the retina is a spatial array; D’s transduction integrates over space and preserves flux and coupling. The seed of the paper’s core thesis follows: basic units are products of transduction geometry, not products of the world.
+
+This approach has threefold significance. Theoretically, it exposes the channel contingency of human basic concepts: if the object as a basic unit is merely a product of visual transduction, then the self-evidence of substance ontology is situated as a result of sampling rather than simply refuted. Methodologically, it provides a reusable procedure: track the quantities preserved by transduction in order to explain the choice of basic units; this procedure can be applied to any perceptual system, including artificial intelligence. Practically, the “perception” of artificial intelligence is already channel-specific (radar, lidar, chemical sensing, network traffic). This paper does not offer an engineering solution, but it offers a conceptual tool: do not treat object-centrism as the default; instead ask what the system preserves.
+
+The paper strictly distinguishes four levels and marks the level of every key assertion:
+
+  [W] the structure the world actually has (world)
+  [I] the information available to the system (information available to the system)
+  [C] the concepts the system constructs (concepts constructed)
+  [O] the ontology the system endorses (ontology endorsed)
+
+Confusing these four levels is the most common failure in this kind of research. The paper’s discipline is: one may not infer [W] directly from [I], may not infer [W] directly from [C], and may not treat the author’s [O] as D-type intelligence’s [O].
+
+The paper also uses four levels of assertoric marking:
+
+  [Theorem-level]  Provable within a given formal system, or an accepted textual or scientific fact.
+  [Defensible inference]  Obtained from established premises by checkable reasoning; the premises are contestable.
+  [Working hypothesis]  Proposed by this paper, unproven, and serving only an explanatory function.
+  [Unresolved]  A difficulty identified but not solved by this paper.
+
+A preliminary statement about the paper’s positioning is necessary. D-type intelligence is constructed by the author of this paper. It has no self-report, no behavioral data, and no validation independent of this paper. Therefore, every statement in this paper about “how D would think” is a reconstruction made by the author using human concepts; it belongs to the author’s [C] and [O], not to D’s [C] and [O]. The experiment is therefore not independent evidence for any ontology, but a controlled exposure of the contingency of our own ontology. This positioning runs through the whole paper, and Chapters 10 and 11 will repeatedly test its consequences.
+
+1.2  How Human Perceptual Structure Shapes the Partition of the World
+
+Human vision involves three transduction facts, which directly determine the shape of the human partition of the world.
+
+  Fact 1: The retina is a two-dimensional spatial array, and light travels in straight lines in a uniform medium. Hence the spatial index is directly preserved as the topology of a neural array.
+  Fact 2: Objects continuously occupy adjacent positions over time, and their properties change slowly. Hence cross-temporal tracking can be implemented by positional continuity.
+  Fact 3: Shape and color are stable features of reflected light. Hence properties can be indexed to spatially bounded bearers.
+
+The consequence is that the human basic unit is “a spatially bounded, cross-temporally persistent bearer to which properties can be indexed,” that is, the object. This is not read off from the world but from the quantities preserved by transduction. [Defensible inference, a derivation from [I] to [C], not a [W] assertion]
+
+Cognitive science supports this criterion. The location-index model (Pylyshyn 1989), object-file theory (Kahneman, Treisman & Gibbs 1992), and the principles of infant object perception (Spelke 1990) all indicate that spatial location takes priority over property recognition in individuation. The paper uses these studies to explain that the human criterion of individuation is spatial separation; it does not use them to prove that the world is composed of objects.
+
+This entry point tacitly presupposes several premises, which must be separated one by one:
+
+  A1  “Perceptual structure” can be fully specified independently of “world structure.” In fact, perceptual structure is itself part of the world, and specifying it already presupposes some world structure.
+  A2  D is a unified “intelligence.” This presupposes a unified subject, whereas subjectivity may itself be a product of the operation of cutting.
+  A3  Perception is a passive channel. This ignores perception–action coupling; Gibson and enactive cognition have systematically criticized it.
+  A4  “Perceives only rates of change” is a coherent initial condition. This is not coherent; the next section explains why.
+  A5  We can fully derive D’s conceptual system. The observer is still us, and every step of the derivation uses human concepts.
+
+These concepts are not equally constrained by human cognitive structure. Three layers can be distinguished:
+
+  Strong constraints: distinguishability, order, tracking. Any finite information-processing system needs some version of these.
+  Medium constraints: granularity of units, the inside/outside distinction, causal direction. These are transferable but not cancelable.
+  Weak constraints: shape, color, absolute position, and the object as a basic unit. These are channel-specific and replaceable.
+
+The paper’s key judgment is: in human ontology, “the object as a basic unit” falls in the weak-constraint layer and is therefore channel-specific; but “distinguishability” falls in the strong-constraint layer, so D must also have it. This stratification is the skeleton of the whole paper.
+
+1.3  The Setup of D-Type Intelligence: Indexing and Active Intervention
+
+(1) A Logical Difficulty in the Initial Condition
+
+A natural stipulation is that D “perceives only rates of change.” The paper argues that this stipulation is literally incoherent.
+
+A rate of change is dx/dt. It presupposes two things: (i) a state variable x, that is, “what is changing”; and (ii) a time parameter t, that is, “relative to what it is changing.” Therefore, “perceiving only rates of change without perceiving any state” is impossible. A rate is the ratio of a state difference to a time interval, not a third kind of quantity independent of both.
+
+This is not nitpicking. If one asks whether “change itself still presupposes time,” the answer is yes. The paper therefore does not adopt the literal “perceives only rates of change,” but the following setup:
+
+  D’s state variables are not object-indexed extensive quantities (shape, color, position), but channel-indexed intensive quantities (flux, gradient, coupling strength, rate of change). D is not “stateless”; rather, the indexing of its state variables is different.
+
+This setup borrows the standard thermodynamic distinction between extensive and intensive quantities: extensive quantities add with system size (volume, mass, energy), while intensive quantities do not add with system size (temperature, pressure, density). The analogy in this paper is formal: human perception uses objects as indices bearing extensive properties; D uses coupling channels as indices bearing intensive quantities. The thermodynamic distinction between extensive and intensive concerns system size, not indexing; this paper borrows only the “additive versus non-additive” structure as a formal analogy and does not claim that the difference in indexing is the difference between extensive and intensive. The analogy carries no physical weight.
+
+This yields the paper’s first precisification: the difference between humans and D is not the difference between “static” and “dynamic,” but a difference in indexing—object indexing versus channel indexing. This precisification is the key to the whole paper’s avoidance of the trap of “merely changing the language.” [Defensible inference]
+
+(2) What D Can Perceive
+
+  I1  The rate and acceleration of state change (the derivatives of intensive quantities on channels).
+  I2  Proxy quantities for energy input and output (flux, gradient). What D perceives is the transduced proxy of flux, not energy itself.
+  I3  The strength and directionality of interaction between systems.
+  I4  Synchronization relations among multiple processes (phase difference, frequency ratio).
+  I5  Stability and instability (features of response to perturbation).
+  I6  The persistence and termination of dynamic patterns.
+  I7  Feedback relations (the return of output to input).
+  I8  Periodicity and non-periodicity.
+
+(3) What D Cannot Perceive
+
+  N1  Color, shape, contour.
+  N2  Absolute spatial position.
+  N3  Independent objects identified visually.
+  N4  The key absence derived from N2: spatial separation as a criterion of individuation.
+
+N4 is one of the paper’s most important findings. Humans distinguish two objects of the same kind by “being in different positions”; D lacks this criterion and must find another. The criterion proposed here is the statistical independence of fluctuations. This is not rhetoric but the actual principle of blind source separation in signal processing: sources are separated by statistical independence, not by position. [Theorem-level: the mathematical principle of blind source separation; working hypothesis: D adopts this criterion]
+
+It must be emphasized that blind source separation is an engineering method, not a cognitive theory; there is no evidence that biological systems use independent component analysis for source separation. This paper treats independent component analysis as a formal analogy for D’s individuation, not as D’s actual mechanism. D is constructed, and its mechanism is stipulated by this paper; “adopting this criterion” is therefore a stipulation, not a discovery.
+
+(4) D’s Blind Spot
+
+Question: Does perceiving only change make the completely unchanging a blind spot? Answer: three kinds of “unchanging” must be distinguished.
+
+  (a) Absolute unchanging (zero fluctuation): thermodynamically, this does not exist for T > 0. The blind spot is therefore physically empty.
+  (b) Zero net flux (equilibrium): this exists. D cannot perceive net flow, but it can perceive fluctuations.
+  (c) Change below D’s resolution threshold: this exists. This is D’s real blind spot.
+
+Thus D’s blind spot is not “the unchanging” but “what is below its resolution.” This is structurally isomorphic to the human blind spot (too small, too fast, too slow, too dark): both are phenomena of resolution, not of category. The paper rejects the romanticized claim that “D has a metaphysical blind spot that humans lack.” [Defensible inference]
+
+There is, however, one real asymmetry: humans can represent “zero change” as a positive perception (a stationary stone); D can represent “zero flux” only as a limit concept (a region of equilibrium). Hence “object” is a limit concept for D, not a perceptual primitive. This point will reappear in the derivational audit of Chapter 4.
+
+(5) The Second Necessary Stipulation: D Is Not a Passive Receiver
+
+If D were stipulated to be a purely passive receiver, most of the derivations would fail. D must be able to intervene: to actively perturb one channel and observe which other channels respond. This is the actual method of system identification and is also required by Gibson’s perception–action coupling and by active inference.
+
+The active criterion is: if perturbing channel i does not change the statistical structure of channel j, then the sources behind i and j are independent; if it does change, they are coupled. The active criterion can distinguish two “perfectly synchronized but independent” sources, because perturbing one does not affect the other. But the active criterion also has a boundary: if two sources are rigidly coupled (perturbing one necessarily affects the other), D still judges them to be one system; and in that case they really are one dynamical system. D’s judgment here is therefore correct, not defective.
+
+This yields a precise case of divergence: two systems that are spatially separated but dynamically rigidly coupled. Humans judge them as two; D judges them as one. This is a real, testable divergence, not a difference in wording.
+
+(6) Energy Is Not a Perceptual Quantity
+
+A common misunderstanding lists “energy flow” among D’s basic perceptions. The paper argues that energy is a theoretical quantity, not a perceptual quantity, and the same holds for D.
+
+In thermodynamics, energy is defined by work and heat, and its status is established by the conservation law. No sense organ directly transduces “energy”; the senses transduce proxy quantities (light intensity, pressure, temperature gradient, chemical concentration). D perceives flux proxies; energy itself is D’s theoretical construction, used to unify the various proxies. [Theorem-level: the theoretical status of energy; defensible inference: the same holds for D]
+
+The paper therefore strictly distinguishes four levels:
+
+  Physical energy: a theoretical quantity, conserved, with dimensions M L² T⁻².
+  Energy flux: energy transfer per unit time, that to which D’s proxy quantities point.
+  Information flow: the propagation of differences, with dimensions different from energy; Landauer’s principle shows that erasing information has a thermal cost, so the two are related but not identical. Information flow is a theoretical layer, not a perceptual quantity for D; at the [I] level D perceives difference proxies, and information itself must be theoretically constructed.
+  Abstract dynamic pattern: a mathematical structure, dimensionless.
+
+Confusing these four is a scientific misuse that this paper must avoid. Chapter 8 will examine it specifically.
+
+1.4  The Most Basic Concepts and the Derivational Gaps
+
+(1) Examining Candidate Basic Concepts One by One
+
+  Candidate 1: Rate of change. It does not hold as an unconditional foundation. A rate presupposes state and time.
+  Candidate 2: Energy exchange. It does not hold. Energy is a theoretical quantity, not a perceptual primitive.
+  Candidate 3: Dynamic pattern. It does not hold. A pattern presupposes a time window and a criterion of invariance.
+  Candidate 4: Stability. It does not hold. Stability presupposes a family of perturbations and time.
+  Candidate 5: Coupling (strength of interaction). This comes closest to a foundation, but it still presupposes distinguishable channels and order.
+
+(2) The Minimal Base: A Triad
+
+D’s minimal conceptual base is not a single concept but a triad:
+
+  B1  Distinguishability (channels can be distinguished)
+  B2  Order (a comparative structure of before/after and faster/slower in change)
+  B3  Coupling strength (the quantity of mutual dependence among channels)
+
+A rate of change is a modality of B2 and B3 (how coupling varies with order); stability is an invariant of B3; energy is the theoretical quantity that unifies the proxies of B3. The three cannot be derived from one another: distinguishability does not entail order (one can distinguish simultaneously without before/after), order does not entail coupling (one can have order without interaction), and coupling does not entail distinguishability (if channels cannot be distinguished, coupling cannot be measured). The paper does not claim this is a proof; it claims only that no derivational path has been found. [Defensible inference; the independence of the three is marked unresolved]
+
+(3) The Derivational Audit of the Ten-Layer Structure
+
+The common ten-layer arrangement is audited layer by layer, marking which layers really stand in derivational relations and which are merely arranged:
+
+  Layer                    Derivable from previous layers?   Gap
+  L1 Change and difference  Primitive (but difference presupposes B1)  B1 is non-derivable, a residue
+  L2 Rate of change         No                                Requires B2 (order) as an additional primitive
+  L3 Energy flow            No                                Requires the conservation law and extensive quantities; a theoretical construction
+  L4 Dynamic pattern        Yes (invariant of L2 + L3)        —
+  L5 Coupling structure     Yes (mutual dependence of L3)     —
+  L6 Stability              Yes (L4 + L5 under perturbation)  Requires specifying a perturbation family (a conventional element)
+  L7 System and boundary    Yes (closure of L5 + L6)          —
+  L8 Whole, part, individual  Partly                            Numerical identity is non-derivable
+  L9 Causality and law      Partly                            Causal direction requires flux asymmetry; laws are derivable
+  L10 Space-time            No                                Geometry requires a modal layer; global time requires a synchronization convention
+
+Of the ten layers, L2, L3, L9 (direction), and L10 are not derivations but additional primitives or theoretical constructions. Treating the ten-layer arrangement as a logical derivation is an error this paper explicitly rejects. The paper marks these four gaps and deals with them in Chapters 4 and 6.
+
+Two of these gaps are especially important.
+
+Gap 1 (L3): “Energy” cannot be derived from “rate.” Energy requires the conservation law, and the conservation law is a theoretical assumption, not a perceptual given. D must invent the concept of energy, just as humans invented it. Here D converges with humans rather than diverging.
+
+Gap 2 (L10): “Geometric space” cannot be derived from “coupling.” A coupling graph gives only actual interactions; geometric space requires possible interactions—couplings that have not yet occurred but could occur. This requires a modal layer, and perception does not provide modality. Geometry is therefore a theoretical construction for D. Symmetrically, dynamical structure is a theoretical construction for humans. Each side’s “given layer” is exactly the other side’s “theoretical layer.” [Defensible inference, one of the paper’s core theses]
+
+1.5  Core Theses, Research Hypotheses, and Self-Limitation
+
+What the paper ultimately defends is not “we should abandon objects” but the following three theses.
+
+The channel-specificity thesis: the object as a basic unit is specific to the visual transduction channel, not a necessary structure of the world. The D-type channel produces independent sources as basic units. The two are different coarse-grainings of the same substrate.
+
+The double coarse-graining thesis: the human object ontology and D’s dynamic ontology are two different coarse-grainings of the same underlying structure, losing information along different dimensions. Humans preserve the spatial index and coarse-grain micro-dynamics; D preserves dynamical structure and coarse-grains the spatial index. The two are not fully intertranslatable, each has domains of predictive advantage, and neither is more fundamental.
+
+The sampling-conserved-quantity thesis: what a perceptual system treats as “basic” is determined by the quantities preserved by its transduction, not by the structure of the world. Basic units are products of transduction geometry.
+
+The paper also acknowledges the following counter-theses:
+
+  (a) D is not closer to the truth of the world than humans; it simply resolves the world differently.
+  (b) D is constructed by this paper, so the experiment does not constitute independent evidence.
+  (c) The object as a persistent region may be cross-channel robust: D must invent the persistent region at the zero-rate limit as a theoretical concept. Hence the paper does not claim that “the object is merely an illusion,” only that “the object as a perceptual primitive is channel-specific.” The object as a theoretical concept may be unavoidable.
+  (d) Dynamic Flow Ontology has no normative force: it cannot tell us which ontology we “should” adopt.
+
+Five research hypotheses follow:
+
+  H1 (core): Basic units are determined by the quantities preserved by transduction, not by the structure of the world. [Working hypothesis]
+  H2: The human and D ontologies are two coarse-grainings of the same substrate and are not fully intertranslatable. [Defensible inference]
+  H3: D’s criterion of individuation is the statistical independence of fluctuations, not spatial separation. [Working hypothesis, with formal support from blind source separation]
+  H4: Each side’s given layer is exactly the other side’s theoretical layer. [Defensible inference]
+  H5: The experiment does not constitute independent evidence; it is only a controlled exposure of the contingency of our own ontology. [Honest qualification]
+
+It must be admitted that the strength of the paper’s thesis is lower than the title suggests. The title marks the starting point of the thought experiment (the possibility of a non-human perceptual world); what the body ultimately defends is channel specificity and double coarse-graining, not “we should abandon objects.” This gap is marked and not concealed.
+
+1.6  Method, Contributions, and Organization
+
+(1) Method
+
+The paper uses thought experiments as testing devices, not as evidence; it uses conceptual analysis, ontological reconstruction, logical derivation, interdisciplinary comparison, case analysis in science, counterfactual reasoning, theoretical stress-testing, and comparison of competing theories. Mathematical models involve state variables, rates of change, coupling parameters, stability indices, and network structure; each use is accompanied by a statement of “what this model does not prove.” Level discipline requires every key assertion to be marked [W], [I], [C], or [O], with no direct inference across levels.
+
+(2) Acknowledged Increments
+
+The resources this paper inherits include: Gibson’s ecological perception and optic flow; Merleau-Ponty’s analysis of bodily perception; enactive cognition (Varela, Thompson, Rosch); predictive processing and active inference; the process philosophies of Whitehead and Bergson; Leibniz–Mach relational space; structural realism; Prigogine’s dissipative structures; Maturana and Varela’s autopoiesis; the statistical-independence criterion of blind source separation; and the ideas of coarse-graining and the renormalization group.
+
+What is not original to this paper: process ontology, relational space, dissipative structures, autopoiesis, ecological perception, blind source separation, and the ideas of coarse-graining and the renormalization group. All have clear predecessors.
+
+The paper claims only five increments:
+
+  Contribution 1  The diagnosis of the incoherence of the initial condition, and the precisification of “object indexing versus channel indexing” (the extensive/intensive analogy).
+  Contribution 2  The divergence in criteria of individuation: spatial separation versus the statistical independence of fluctuations, and testable cases of divergence.
+  Contribution 3  The argument for non-intertranslatability: D’s ontology is a quotient of the human object ontology (forgetting the spatial fiber), not an equivalent rewriting.
+  Contribution 4  The symmetry of interchange between the given layer and the theoretical layer; geometry requires a modal layer, and global time requires a synchronization convention.
+  Contribution 5  The audit of the ten-layer derivation (four gaps); the minimal base triad.
+
+(3) Limitations
+
+D is constructed; the paper does not exhaust the literature on the philosophy of perception or complex systems; the mathematical models are simplified and not complete formal systems; the physical interpretations are mostly redescriptions rather than new predictions; the survey of Chinese-language literature is limited. Chapters 8 and 11 will focus on these limitations.
+
+(4) Organization
+
+Chapter 2 analyzes human perceptual structure and the traditional partition of the world; Chapter 3 precisifies D’s perceptual structure; Chapter 4 constructs D’s basic conceptual system; Chapter 5 derives the partition of the world and individuation; Chapter 6 reconstructs space, time, and causality; Chapter 7 constructs Dynamic Flow Ontology and tests its consistency; Chapter 8 tests that ontology against physical phenomena; Chapter 9 compares it with traditional philosophical systems; Chapter 10 presents the philosophical problems generated by the new system; Chapter 11 conducts stress tests and replies to objections; Chapter 12 concludes. References are at the end.
+
+(5) Glossary
+
+  D-type intelligence: the intelligence system constructed by this paper, whose perceptual primitives are channel-indexed intensive quantities.
+  Channel indexing / object indexing: two ways of indexing state variables.
+  Extensive quantity / intensive quantity: a standard thermodynamic distinction, used here as a formal analogy.
+  Coarse-graining: a representational transformation that loses information along some dimension while preserving other dimensions.
+  Quotient: a many-to-one representational mapping; used here to characterize D’s relation to the human ontology.
+  Fluctuation independence: D’s criterion of individuation, borrowed from blind source separation.
+  Given layer / theoretical layer: what perception directly provides versus what requires theoretical construction.
+  Flux proxy: the quantity D actually transduces, as distinct from energy itself.
+  Cross-cut invariant: a structure preserved under both the human cut and D’s cut.
+
+
+Chapter 2  Human Perceptual Structure and the Traditional Partition of the World
+
+This chapter does not survey theories of perception. Its task is to derive the contingency of human object-centrism from transduction facts, while fairly acknowledging its real advantages, and to show that D-like channels already exist within humans—a point crucial to the whole paper.
+
+2.1  Transduction Facts of Human Vision
+
+  The Introduction has already stated three transduction facts: the spatial array of the retina preserves a location index; objects continuously occupy adjacent positions over time, so that positional continuity supports tracking; and shape and color are stable features of reflected light, so that properties can be indexed to spatially bounded bearers. Together these determine the object-centered form of the human partition of the world.
+
+  [Defensible inference, from [I] to [C]] The human basic unit = a spatially bounded, cross-temporally persistent bearer to which properties can be indexed. This is read off from the quantities preserved by transduction, not from the world.
+
+  Cognitive-science support: location indexing (Pylyshyn 1989), object files (Kahneman, Treisman & Gibbs 1992), and infant object perception (Spelke 1990) show that spatial location takes priority over properties in individuation. The paper uses them to explain the criterion, not to prove world structure. [Level discipline]
+
+2.2  The Formation of the Object Concept: A Genetic Argument
+
+  Infants can first track spatially bounded wholes and only later identify their properties (Spelke 1990; Leslie et al. 1998). This suggests that the object concept is not induced from bundles of properties but is a product of tracking operations. This is consistent with the claim that “identity is a product of tracking operations.”
+
+  Philosophical counterpart: Strawson (1959) argues that material bodies are “basic particulars” because the identification of other particulars depends on them. This paper’s reinterpretation is that Strawson is actually describing the dependence structure of the human identification procedure, not the dependence structure of the world. He misreads a dependence at the [C] level as a dependence at the [W] level. [Inference of this paper, not Strawson’s claim]
+
+  Burge’s (2010) analysis of perceptual objectivity likewise shows that the objectivity of perception lies in constancy across perspectives, not in the independence of bearers. The paper uses this to show that objectivity can be underwritten by invariance; it does not use it to prove that objects exist.
+
+2.3  The Distinction between Subject and Object: A Product of Cutting
+
+  The subject–object dichotomy is not perceptually given but a product of the operation of cutting; cutting precedes the distinction between subject and object. Vision reinforces this dichotomy because it represents the world as “objects over there” and “a viewpoint here.” But this dichotomy is a consequence of the geometry of visual perspective, not a universal structure of perception.
+
+  Merleau-Ponty’s (1945) analysis of bodily perception shows that the body is neither pure subject nor pure object but the common element of both. The paper borrows the order of “intertwining precedes the dichotomy,” not the element-concept of “flesh” (which carries a risk of reification).
+
+2.4  Humans Are Not Purely Object-Centered: A Key Observation
+
+  This is the chapter’s most important original observation; it prevents romanticizing D as wholly alien.
+
+  Humans possess multiple perceptual channels, and the quantities their transductions preserve differ:
+
+    Vision: preserves spatial index, shape, color. → Object-centered.
+    Hearing: partly preserves the direction of sound sources, but mainly transduces events and changes (sound is process, not object). → Semi-D-like.
+    Smell: transduces concentration gradients and diffusion, with almost no shape and no precise location. → Highly D-like.
+    Interoception: transduces heart rate, blood glucose, hormone concentrations, visceral tension—all intensive quantities and rates of change, with no shape and no position. → Almost purely D-like.
+    Proprioception: transduces tension and angular gradients. → Partly D-like.
+
+  [Defensible inference] Humans already possess D-like channels; they simply do not dominate our ontology. Our ontology is dominated by vision because vision provides the strongest criterion of spatial individuation.
+
+  The consequence of this observation: D is not a “wholly alien intelligence” but a system that amplifies humans’ secondary channels into the primary channel. The difference between D and humans is therefore a difference in dominant channel, not a difference in possession versus absence. This supports the paper’s honest conclusion: the difference is one of degree and structure, not of kind.
+
+2.5  A Deeper Point: The Computational Level of Human Perception Is Already D-Like
+
+  Predictive processing theory (Rao & Ballard 1999; Friston 2010; Clark 2013) holds that perception is not passive reception but the minimization of prediction error. What the cortex primarily encodes is not the stimulus itself but the difference between prediction and input—that is, a rate of change.
+
+  [Defensible inference] If predictive processing is broadly correct, then the computational level of human perception is D-like (encoding error/change), while the phenomenal level is object-like (experiencing stable objects).
+
+  The paper therefore proposes a precise claim: D-type intelligence is a system that raises the computational level of human perception to the phenomenal level. It is not alien; it treats as direct experience the differencing operations we perform unconsciously.
+
+  The explanatory power of this claim: it explains why D’s conceptual system can be derived by us (because we already do the same thing at the computational level), and why D’s phenomenology is strange to us (because our phenomenal level is covered by the object format).
+
+  Honest qualification: predictive processing is a contested theory, not settled. The paper treats it as conditional support: if it holds, the above claim holds; if it does not, the paper’s Contribution 1 (the difference in indexing) still stands independently. The paper does not stake the whole argument on a contested scientific theory. [Honest qualification]
+
+2.6  The Real Advantages of Object-Centrism: They Must Be Acknowledged First
+
+  E1  Spatial separation is an extremely strong criterion of individuation: two objects of the same kind in different positions are two. It is simple, robust, and computationally cheap.
+  E2  Shape is a stable category cue: constant across perspectives and illumination, supporting rapid recognition.
+  E3  The object format supports compositionality and the subject–predicate structure of language, with high cognitive economy.
+  E4  The object format matches the grammar of action: grasping, carrying, and avoiding all take bounded objects as units.
+
+  The paper acknowledges that E1–E4 are real advantages, and that D is weaker on E1, E3, and E4. The paper does not claim that D is superior overall. Chapter 9 will examine whether D has any irreplaceable advantage.
+
+2.7  The Limits of the Human Partition of the World: Not Errors but Sampling Bias
+
+  Limit 1: Structures without spatial boundaries (fields, flows, gradients, networks) are difficult to represent and require theoretical construction.
+  Limit 2: The same pattern across different bearers (the same law in different media) is represented as “similar properties of different objects” rather than as “the same pattern.”
+  Limit 3: Systems that persist through continuous material replacement (vortices, flames, organisms) require additional theory (the Ship of Theseus).
+  Limit 4: “Rest” is treated as positive perception, so equilibrium is misread as “no process.”
+
+  The paper’s judgment: these are not errors of human perception but blind spots of its sampling dimension, just as D has a blind spot for the spatial index. Each side has blind spots, so neither is complete. This is a direct consequence of the double coarse-graining thesis. [Defensible inference]
+
+  Chapter conclusion: human object-centrism is a product of visual transduction, with real advantages and real blind spots; D-like channels already exist within humans, and the computational level may already be D-like. D is therefore not alien but another choice of dominant channel. Chapter 3 precisifies this choice.
+
+
+Chapter 3  The Perceptual Structure of D-Type Intelligence
+
+3.1  Basic Assumptions
+
+  D has m transduction channels. Each channel transduces an intensive quantity s_i and its derivatives. D’s perceptual primitives are:
+
+    (s_i, ṡ_i, s̈_i)   the intensive quantity, rate of change, and acceleration on a channel
+    κ_ij              the coupling strength between channels i and j (measured by cross-response)
+    φ_ij              the phase difference/frequency ratio between channels (synchronization relation)
+    F_i               the net flux proxy on a channel (input minus output)
+
+  D has no position variable, shape variable, or color variable. D’s state variables are indexed by channel, not by object.
+
+  [Formal model caveat] The above is a simplified model, not D’s actual neural implementation (D is constructed). Its role is to make “channel indexing” checkable, not to claim that the world has this structure.
+
+3.2  A Key Precisification: Channels Are Not Systems
+
+  D’s m channels are D’s own sensors, not systems in the world. The world has n sources, and m is unrelated to n. Each channel receives a mixture of multiple sources.
+
+  D’s problem of individuation is therefore formally the problem of blind source separation: recovering n sources from m mixed signals. This is not a metaphor but the same mathematical problem. [Theorem-level: formal equivalence of the problems]
+
+  The standard criterion of blind source separation is statistical independence (independent component analysis, ICA; Comon 1994; Hyvärinen & Oja 2000). Its identifiability has strict conditions: the sources must be statistically independent, and at most one may be Gaussian.
+
+  [Defensible inference] D’s criterion of individuation = the statistical independence of fluctuations. This differs from the human criterion of spatial separation, and the difference can be precisely characterized (Chapter 5).
+  [Formal analogy caveat] ICA is an engineering method, not a cognitive theory; there is no evidence that biological systems use ICA for source separation. This paper treats ICA as a formal analogy for D’s individuation, not as D’s actual mechanism. D is constructed, and its mechanism is stipulated by this paper; “using ICA” is therefore a stipulation, not a discovery. The paper does not claim this is an empirical finding.
+
+3.3  The Limits of the Passive Criterion and the Supplement of the Active Criterion
+
+  The fundamental limit of the passive criterion (independence): if two sources are perfectly correlated (perfectly synchronized, with no independent fluctuations), they cannot be separated. This is a theorem-level limitation of ICA, not a special defect of D.
+
+  If one relies only on the passive criterion, one is tempted to assert that “two perfectly synchronized systems appear as one to D.” This assertion does not hold, because D is not a passive receiver.
+
+  D must be able to intervene: to actively perturb one channel and observe which other channels respond. This is the actual method of system identification, and it is also required by Gibson’s perception–action coupling and by active inference (Friston et al. 2017).
+
+  The active criterion: if perturbing channel i does not change the statistical structure of channel j, then the sources behind i and j are independent; if it does change, they are coupled.
+
+  [Defensible inference] The active criterion can distinguish two “perfectly synchronized but independent” sources (perturbing one does not affect the other), and thus compensates for the limit of the passive criterion.
+
+  But the active criterion also has a boundary: if two sources are rigidly coupled (perturbing one necessarily affects the other), D still judges them to be one system. And in that case they really are one dynamical system. D’s judgment here is therefore correct, not defective.
+
+  A precise case of divergence follows: two systems that are spatially separated but dynamically rigidly coupled. Humans judge them as two; D judges them as one. This is a real, testable divergence, not a difference in wording. (Developed in Chapter 5.)
+
+3.4  The Perception of Rates of Change: Rate Ratios as the Primitive Temporal Structure
+
+  D directly perceives ṡ_i. But D does not need a global time coordinate in order to compare: D perceives the ratio of rates ṡ_i / ṡ_j.
+
+  [Defensible inference] D’s primitive temporal structure is comparative (who is faster or slower, and by how much), not metric (a unified coordinate). Global time is a theoretical construction and requires a synchronization convention (Chapter 6).
+
+  This is compatible with the physical facts that relativity has no global simultaneity and that coupled oscillators each have a natural frequency (Kuramoto 1984). But the paper does not claim that relativity proves the paper’s view; it uses it only to show that “multiple local times” is physically natural. [Formal model caveat]
+
+3.5  The Perception of Energy Flow: A Proxy, Not Energy
+
+  D perceives F_i (the net flux proxy). D does not perceive energy itself. Energy is a theoretical quantity that D invents in order to unify the various proxies, and its status is established by the conservation law (see 1.3).
+
+  The paper strictly distinguishes four layers:
+
+    Physical energy: a theoretical quantity, conserved, with dimensions M L² T⁻².
+    Energy flux: energy transfer per unit time, that to which D’s proxies point.
+    Information flow: the propagation of differences, with dimensions different from energy; Landauer’s principle (1961) shows that erasing information has a thermal cost, so the two are related but not identical. Information flow is a theoretical layer, not a perceptual quantity for D; at the [I] level D perceives difference proxies, and information itself must be theoretically constructed.
+    Abstract dynamic pattern: a mathematical structure, dimensionless.
+
+  [Theorem-level] Confusing energy with information is a known error. Chapter 8 accepts this test.
+
+3.6  The Identification of Stability: Response to Perturbation
+
+  D identifies stability not through “invariance” but through the features of response to perturbation: return after perturbation (stable), divergence (unstable), or approach to a limit cycle (dynamically stable).
+
+  Stability is therefore a ternary relation: it is always relative to a system and a family of perturbations. D’s perturbation family is given by its capacity for active intervention, so D has an operational advantage here: it produces the perturbation itself and therefore knows which T it used.
+
+  [Defensible inference] D’s concept of stability is more operationalized than the human one, because humans usually observe passively and must infer the perturbation family, whereas D actively applies perturbations and therefore knows directly. This is a real advantage of D; Chapter 9 will examine whether it is irreplaceable.
+
+3.7  The Limits and Boundaries of Perception: Symmetrical Blind Spots
+
+  D’s resolution threshold ε: changes below ε cannot be perceived. → Blind spot = what is below the threshold.
+  D’s integration time window τ: changes faster than τ are averaged. → Blind spot = what is too fast (like human flicker fusion).
+  D has no spatial index: → Blind spot = spatial separation itself.
+
+  Human blind spots: too small, too fast, too slow, too dark, and lacking a spatial boundary.
+
+  [Defensible inference] The blind spots of both sides are structurally isomorphic (phenomena of resolution), except that D has one additional categorical blind spot (the spatial index). The difference is therefore one categorical absence plus limits of the same kind, not an overall categorical difference. This precisification prevents romanticizing D.
+
+3.8  D Is Not a Passive Receiver: A Necessary Stipulation
+
+  Stipulating D as a purely passive receiver would lead to this misreading. The paper’s stipulation is: D must be perception–action coupled; otherwise it could not individuate (3.3), could not specify a perturbation family (3.6), and could not establish causality (Chapter 6).
+
+  This is consistent with Gibson’s (1979) ecological perception, enactive cognition (Varela, Thompson & Rosch 1991), and active inference. The paper borrows the order of “perception is action,” not the specific theoretical details.
+
+  [Honest qualification] If D were stipulated to be purely passive, most of the paper’s derivations would fail. The paper therefore lists “the capacity for active intervention” as a necessary stipulation for D, not an optional addition. This is the paper’s second necessary stipulation for D.
+
+3.9  A Concrete Perceptual Scenario: The Interchange of the Given and Theoretical Layers
+
+  Suppose D has four channels, transducing proxies for temperature gradients and flow velocity in a container.
+
+  Scenario A (Bénard convection): the bottom is heated, forming convection cells. D perceives: periodic oscillations of rates, fixed phase differences among channels, net flux from bottom to top, and return after perturbation. D’s individuation: fluctuations of adjacent cells are partly independent → separated into multiple sources; each cell is approximately closed → an individual. D’s “world” = a set of coupled convection sources, directly given.
+
+  Scenario B (a stationary rock): D perceives zero net flux and extremely low fluctuations (below threshold). D represents it as “a region below threshold,” not as a positive object. D must theoretically extrapolate that “there is something here maintaining zero flux.”
+
+  Humans are the reverse: in A, they need theoretical construction to treat a convection cell as “one thing”; in B, they directly see a rock.
+
+  [Defensible inference] In the same scenario, the given layer and the theoretical layer of the two sides are exactly interchanged. This is a concrete illustration of Contribution 4, not an abstract claim.
+
+  [The model does not prove] This example does not prove that the world is composed of convection sources, nor that D’s representation is truer. It only displays how two samplings of the same world allocate “given” and “theory.”
+
+
+Chapter 4  The Basic Conceptual System of D-Type Intelligence
+
+This chapter begins from the minimal base triad (B1 distinguishability, B2 order, B3 coupling strength) and constructs the conceptual system, marking the order of derivation and the points that cannot be derived. The chapter does not list concepts; it presents a structure of dependence.
+
+4.1  The Primitive Layer (Non-Derivable)
+
+  B1  Distinguishability: channels can be distinguished. This is an irreducible primitive, neither substance nor relation.
+  B2  Order: a comparative structure of before/after and faster/slower in change.
+  B3  Coupling strength: the quantity of mutual dependence among channels.
+
+  [Unresolved] Can B1, B2, and B3 be derived from one another? The paper holds that they cannot: distinguishability does not entail order (one can distinguish simultaneously without before/after), order does not entail coupling (one can have order without interaction), and coupling does not entail distinguishability (if channels cannot be distinguished, coupling cannot be measured). The three are therefore independent. The paper does not claim this is a proof; it claims only that no derivational path has been found.
+
+4.2  First-Order Derivation (Obtainable from the Primitive Layer)
+
+  C1  Difference = the realization of B1. If two channels can be distinguished, there is difference.
+  C2  Rate of change = the derivative of B3 with respect to B2. ṡ = ds/d(order).
+  C3  Flux = the directionality of B3. F_ij = the net transfer from i to j.
+  C4  Coupling structure = the network of {κ_ij}.
+  C5  Dynamic pattern = the invariant of the rate structure {ṡ_i(t)} within a time window.
+
+  Derivational check: C2 requires B2 as an additional primitive (see 1.4). C3 requires directionality, and directionality cannot be derived from symmetric κ—it requires flux asymmetry as an additional given. The paper marks this: C3 contains a non-derivable primitive of direction.
+
+4.3  Second-Order Derivation (Obtainable from the First Order)
+
+  C6  Stability = the invariance of C5 under a perturbation family T.
+  C7  Organizational closure = a process network produces the components required to maintain itself. (Maturana & Varela 1980)
+  C8  Dynamic boundary = the transition band where κ crosses a threshold θ.
+  C9  System = ⟨C7, C8⟩, that is, closure plus boundary.
+
+  Derivational check: C6 requires specifying T (a conventional element, but D can operationalize it because it actively applies perturbations). C7 cannot be derived from C5 alone—it requires the additional structure that “components are produced by the process.” The paper marks this: C7 contains a non-derivable primitive of closure. This is an irreducible residue in the conceptual system.
+
+4.4  Third-Order Derivation (Individual, Whole, Law)
+
+  C10  Individual = ⟨C7 closure, C5 pattern, criterion of independence⟩.
+        Criterion of independence = statistical independence of fluctuations + independence of perturbation responses (3.3).
+        [Unresolved] Numerical identity is not derivable. D and humans share this difficulty here.
+  C11  Whole/part = the hierarchy of coupling strength: if κ_internal ≫ κ_external, it is a whole; otherwise it is a part.
+        Whole and part are defined by coupling contrast, not by spatial containment. This is a real divergence between D and humans (Chapter 5).
+  C12  Law = a coupling constraint invariant across systems.
+        Derivation: if multiple systems repeatedly exhibit the same constraint, the constraint is abstracted as a law. This can be derived from C4 + C5.
+
+4.5  The Theoretical Construction Layer (Not Derivable from Perception; Must Be Invented)
+
+  T1  Energy = the theoretical quantity that unifies the various flux proxies, established by the conservation law. Non-derivable (L3 gap; see 1.4).
+  T2  Geometric space = coupling graph + modal layer (possible couplings). Non-derivable (L10 gap).
+  T3  Global time = a synchronization convention for ratios of rates. Non-derivable (L10 gap).
+  T4  Causal direction = flux asymmetry + intervention response. Partly derivable, but the primitive of direction is non-derivable (L9 gap).
+
+  [Defensible inference] T1–T4 are D’s theoretical layer, which is exactly the human given layer (the commonsense counterparts of directly perceived position, object persistence, and energy proxies). Conversely, the human theoretical layer (dynamical structure, coupling, stability) is D’s given layer. The given layer and the theoretical layer are interchanged; this is one of the paper’s core theses (Contribution 4).
+
+4.6  The Structure of Conceptual Dependence
+
+  Starting from the triad, the dependencies can be summarized as follows. C1 (difference) is realized by B1. C2 (rate) is given by B2 and B3. C3 (flux) is the directionality of B3 and requires an additional primitive of direction. C4 (coupling structure) is the networking of B3. C5 (dynamic pattern) is the invariant of the rate structure within a time window. C6 (stability) is obtained from C5 plus a perturbation family T. C7 (organizational closure) is given by the self-maintenance of a process network and requires an additional primitive of closure. C8 (dynamic boundary) is the transition band where coupling crosses a threshold. C9 (system) is composed of C7 and C8. C10 (individual) is composed of C7, C5, and the criterion of independence. C11 (whole/part) is defined by coupling contrast. C12 (law) is abstracted from coupling constraints invariant across systems.
+
+  T1–T4 do not belong to the derivational layer: energy is introduced by the conservation law, geometric space by a modal layer, global time by a synchronization convention, and causal direction by flux asymmetry and intervention response. All four are theoretical constructions, not perceptual primitives.
+
+  This structure marks two classes of non-derivable items: the two additional primitives of direction and closure, and the four theoretical constructions T1–T4. They are not disguised as derivations. These two classes are specified relative to “starting from the triad”; L2 in the ten-layer audit corresponds to B2 within the triad, and so is not counted again as an additional primitive.
+
+4.7  The Derivational Audit of the Ten-Layer Structure
+
+  Comparing the above dependencies with the common ten-layer arrangement: L1–L2 correspond to the primitive layer and C2; L3 corresponds to T1 (theoretical, not derivational); L4–L7 correspond to C5–C9; L8 corresponds to C10–C11; L9 corresponds to C12 and T4; L10 corresponds to T2–T3.
+
+  [Defensible inference] The ten-layer arrangement is broadly correct, but L3 and L10 are not derivations but theoretical constructions, and L2 and L9 contain non-derivable primitives. The paper’s structure of dependence is an audit and reconstruction of this arrangement, not a restatement of it.
+
+4.8  Comparison with Competing Foundational Systems
+
+  Change as foundation: fails. A rate presupposes state and order (see 1.3).
+  Energy exchange as foundation: fails. Energy is a theoretical quantity, not a perceptual primitive.
+  Stable pattern as foundation: fails. Stability presupposes a perturbation family and time.
+  Dynamic relation (coupling) as foundation: the most adequate, but still requires B1 and B2 as independent primitives.
+
+  Conclusion: there is no single basic concept. The minimal base is a triad. The paper chooses the scheme “coupling as core, with distinguishability and order as independent primitives” because it has the fewest gaps. [Defensible inference]
+
+  Chapter conclusion: most of D’s conceptual system can be derived from the triad, but there are two classes of non-derivable items: the two additional primitives of direction and closure, and the four theoretical constructions of energy, geometric space, global time, and causal direction. These are not failures of this paper but the necessary cost of any such system; the paper’s contribution is to mark them rather than conceal them.
+
+
+Chapter 5  From Perception to the Partition of the World
+
+This chapter answers ten questions about D’s partition of the world and derives D’s basic unit of the world. Each key derivation states its premises, steps, leaps, alternative explanations, counterexamples, and theoretical value.
+
+5.1  The Formation of Difference (Derivation 5.1)
+
+  Premises: B1 distinguishability; the intensive quantities of channels are continuously comparable.
+  Steps: the intensive quantities of two channels differ → they can be distinguished → difference. Difference is a difference on a continuous quantity, not a discrete category.
+  Leap: from “distinguishable” to “difference is a basic form of cognition” there is one step—one must assume that difference does not require a more basic identity. The paper borrows Deleuze’s (1968) diagnostic order but acknowledges that this is a choice.
+  Alternative explanation: difference can be read as “different states of the same thing” rather than “different things.” If D adopted this reading, it would return to substantialism. The paper does not claim that D must prioritize difference.
+  Counterexample: two channels have the same intensive quantity but independent fluctuations → there is no difference in intensity, but there is a statistical difference. Difference must therefore include statistical difference, not only intensity difference. The paper accordingly defines difference as “difference in intensity or difference in fluctuation structure.”
+  Value: the continuity and statistical character of difference make D’s categories graded rather than discrete. This is a real divergence from human categorization.
+
+5.2  The Identification of Persistence (Derivation 5.2)
+
+  Premises: C5 pattern; C6 stability; a time window.
+  Steps: a rate structure remains invariant within a time window → the pattern persists → a stable structure.
+  Leap: persistence replaces the static entity as the criterion of existence; one must assume that a “persistent pattern” does not need a bearer. The paper supports this leap by the failability of closure: closure can be interrupted, so “persistence” is not a circular definition.
+  Alternative explanation: persistence can be read as “something persists,” which returns to substance. The paper acknowledges that D could read it this way, but such a reading would lose D’s perceptual advantage (direct perception of closure).
+  Counterexample: the Ship of Theseus—all components are replaced while the pattern persists. D judges it identical (continuity of closure); human intuition hesitates. The paper holds that D is more consistent here, but acknowledges that human intuition has the support of E1.
+  Value: the criterion of persistence is operational: the point where closure is interrupted is the boundary of identity.
+
+5.3  The Formation of Dynamic Systems (Derivation 5.3)
+
+  Premises: C4 coupling; C7 closure.
+  Steps: a group of processes continuously interact → if their processes produce the components required to maintain themselves → closure → system.
+  Leap: the primitive of closure is non-derivable (marked in 4.3).
+  Alternative explanation: a group of coupled processes may lack closure (for example, two oscillators that drive each other but do not maintain themselves); in that case it is a “coupled pair,” not a “system.” D must distinguish the two. The paper uses “whether it is self-maintaining” as the criterion.
+  Counterexample: is a flame closed? A flame requires a continuous supply of fuel to maintain itself, and its “components” (free radicals) are produced by the process. The paper judges it approximately closed, but acknowledges that its degree of self-maintenance is lower than that of a cell. D’s concept of a system is therefore graded, not binary.
+  Value: the beginning of a system = the establishment of closure; its end = the interruption of closure. This is operational.
+
+5.4  Whole and Part (Derivation 5.4)
+
+  Premises: C11 coupling contrast.
+  Steps: κ_internal ≫ κ_external → whole; otherwise part.
+  Leap: the threshold θ is conventional. The paper acknowledges this.
+  Alternative explanation: the whole can be defined by spatial containment (the human way). D has no space and can therefore use only coupling.
+  Counterexample: two spatially overlapping but independent processes (for example, two non-interacting diffusing gases). D judges them as two wholes; human vision may judge them as one mass. This is a real divergence.
+  Value: whole and part are defined by relation, not by containment. This enables D to handle spatially overlapping systems, where human vision has difficulty.
+
+5.5  The Formation of Individuals (Derivation 5.5)—The Core of This Chapter
+
+  Premises: the criterion of independence (independence of fluctuations + independence of perturbation responses); C7 closure; C5 pattern.
+  Steps:
+    1. Separate independent sources from the mixed signal (blind source separation).
+    2. Apply perturbations to candidate sources and confirm their independence.
+    3. If a source maintains itself (closure), it is an individual.
+    4. The type of an individual is given by its pattern; the numerical identity of an individual is given by its independence.
+  Leap: numerical identity is not derivable. D and humans share this difficulty.
+  Alternative explanation: an individual can be read as “an instance of a pattern,” but if two instances are perfectly rigidly coupled, D judges them as one. An individual is therefore not identical with a pattern instance.
+  Counterexample (crucial): two systems that are spatially separated but rigidly coupled (for example, two rigidly connected pendulums). Humans judge them as two objects; D judges them as one individual (perturbing one necessarily affects the other). This is a testable, real divergence.
+  Value: an individual does not need a fixed physical boundary. D’s individuals are defined by independence + closure; boundaries can move and can be multiple.
+
+  Conclusion about the basic unit of the world:
+    Object? No—D has no spatial index.
+    Process? No—too broad, with no criterion of individuation.
+    Energy flow? No—energy is a theoretical quantity.
+    Dynamic pattern? No—a pattern can be multiply instantiated; it is a type, not an individual.
+    Relation of interaction? No—relations presuppose sources.
+    Independent source? Yes—individuated by the criterion of independence and typed by its pattern.
+
+  [Defensible inference] D’s basic unit is the independent source, whose type is the dynamic pattern. The human basic unit is the object, whose type is a shape/property bundle. The type/token structure of the two sides is isomorphic, but the token criterion differs (independence vs. spatial separation).
+
+  This conclusion is not preselected; it is derived from the conditions of perception. It simultaneously rejects “D merely changes the language” (the criteria really differ) and “D is wholly alien” (the type/token structure is isomorphic).
+
+5.6  Answers to the Ten Questions, One by One
+
+  Q1  Without shape, how can stable existence be identified? → By invariance of pattern + closure (5.2, 5.3).
+  Q2  Without position, how can systems be distinguished? → Independence + perturbation response (3.3, 5.5).
+  Q3  Without color, how can states be distinguished? → Differences in intensity and statistical differences of rate/flux/coupling (5.1).
+  Q4  Is stable invariance a blind spot? → Equilibrium is a limit concept; the real blind spot is what is below threshold (3.7).
+  Q5  Does a stable pattern imply an independent unit? → Yes, if it is independent (5.5).
+  Q6  Does high synchronization imply one whole? → Not necessarily. Synchronization ≠ rigid coupling; the perturbation criterion must be used (3.3). The paper’s answer is therefore negative.
+  Q7  How is a boundary drawn under continuous energy exchange? → The threshold band of coupling contrast.
+  Q8  Does retaining features through exchange imply existence? → Yes, closure (5.3).
+  Q9  Do different objects with the same pattern constitute the same kind of existence? → The same type, different individuals (if independent).
+  Q10  Does the same object with different patterns constitute different existences? → The same individual, different types. The individual is guaranteed by independence + closure, not by pattern.
+
+5.7  The Reconstruction of the Basic Unit of the World: An Honest Summary
+
+  D’s world is neither “a collection of objects” nor “a flow of processes,” but a coupling network of independent sources, each with its dynamic type.
+  This reconstruction is not intertranslatable with the human reconstruction: D forgets the spatial fiber, so D’s representation is a quotient of the human representation (a many-to-one mapping). Conversely, the human spatial index cannot be recovered from D’s representation (the information has been lost).
+  [Defensible inference] D is therefore not “describing the same world in a different language” but describing a coarser structure. Coarser is neither false nor truer. This is the core of the double coarse-graining thesis (developed in Chapters 7 and 9).
+
+5.8  Formalized Individuation: Equivalence Relations, Quotient Sets, and Underdetermination of Cardinality
+
+  Let X be the set of world configurations. Individuation is defining an equivalence relation on X and taking the quotient set.
+
+  Human criterion: ~_space (the same object = spatially connected and cross-temporally persistent). Quotient set X/~_space, cardinality n_H.
+  D’s criterion: ~_indep (the same source = perfectly correlated fluctuations and rigid coupling). Quotient set X/~_indep, cardinality n_D.
+
+  In general n_H ≠ n_D.
+  Example: two rigidly coupled pendulums, spatially separated → n_H = 2; perfectly correlated fluctuations → n_D = 1.
+
+  [Theorem-level: construction of quotient sets] Individuation is formally the taking of a quotient. Two criteria yield different quotient sets and therefore different cardinalities.
+  [Defensible inference: underdetermination of cardinality] If no cross-criterion invariant can adjudicate, then “how many individuals there are” has no determinate answer. This is not vagueness in the world but dependence on the criterion.
+
+  Qualification: some counts are invariant across criteria (for example, the number of conserved charges), so the underdetermination is local, not global. The paper does not claim that “the world has no determinate number,” only that “the number of objects is criterion-dependent.”
+
+  [The model does not prove] This model does not prove that the world has no determinate structure; it characterizes only the dependence of individual count on the criterion. Treating the quotient-set construction as the ontological structure of the world is a substitution this paper rejects.
+
+
+Chapter 6  Reinterpreting Space, Time, and Causality
+
+6.1  Space: Four Steps from Coupling Graph to Geometry
+
+  Step 1 (given): D’s “space” is initially a coupling graph—who interacts with whom, and with what strength. This is topological, not metric.
+  Step 2 (derivation): distance can be defined by propagation delay or by the inverse of coupling strength. Both require additional calibration.
+  Step 3 (theory): geometric space requires a modal layer—couplings that have not yet occurred but could occur. Perception does not provide modality, so geometry is a theoretical construction (4.5, T2).
+  Step 4 (convention): the choice of metric (delay or strength) is conventional; different choices yield different geometries.
+
+  Distinguish four layers: physical space [W] / topological relations [I] / metric space [C] / D’s spatial representation [O]. The paper does not claim that D’s representation is identical with physical space.
+
+  A real case of divergence (not from physics): two people strongly coupled by telephone are judged “close” by D; two people in the same room who do not interact are judged “far.” Humans have two kinds of distance (physical and social); D has only one (coupling).
+  Honest qualification: humans also have a concept of social distance, so this is not an entirely new concept. The difference is that D treats coupling distance as the only space, whereas humans distinguish two. This is a difference in the number of categories, not a difference in possession versus absence.
+
+  Counterexample: how does D represent a region that has not yet interacted? Answer: D cannot represent “empty space,” only “no coupling.” D’s space is therefore realist (only actual couplings exist); the “empty region” of geometry is a theoretical fiction for D. The paper acknowledges this as a real limitation of D.
+
+6.2  Time: From Ratios of Rates to a Global Coordinate
+
+  Given: D perceives ratios of rates ṡ_i/ṡ_j, so the primitive temporal structure is a comparative partial order (who is faster or slower).
+  Derivation: persistence, periodicity, acceleration, and deceleration can be distinguished by the structure of rates without a global coordinate.
+  Theory: global time requires a synchronization convention (for example, stipulating some periodic process as a standard clock). This is a theoretical construction (T3).
+  Multiple local times: each subsystem has its own natural rhythm, so D naturally has multiple local time scales. This is compatible with the physics of coupled oscillators (Kuramoto 1984).
+
+  Core question: is time the most basic dimension of perception, or an abstract derivation?
+  Answer: neither. D’s primitive temporal structure is the ratio of rates (comparative); it is neither a uniform coordinate (the human form) nor a pure derivation. Uniform time is a theoretical construction; the ratio of rates is perceptually given. The paper rejects the either/or. [Defensible inference]
+
+  Past and future: D identifies them by order + flux direction. Flux direction provides the arrow of time (the thermodynamic arrow), so D’s time arrow has a direct perceptual basis, whereas humans must infer it. This is a real advantage of D.
+  Honest qualification: flux direction ≠ causal direction (in feedback loops it is bidirectional); at equilibrium there is no net flux, and D then has no time arrow. D’s time arrow therefore fails at equilibrium. This is a precise domain limitation, not a universal advantage.
+
+6.3  Causality: Intervention + Flux Direction
+
+  D’s atomic form of causality is not “object A acts on object B” but “perturbing channel i changes the rate of channel j.”
+  Distinguishing correlation/synchronization/causation: synchronization ≠ causation (common cause). D must use intervention to distinguish them—this is the same as for humans (a shared difficulty, not unique to D). The paper borrows the interventionism of Pearl (2000) and Woodward (2003), but marks it as a human theory; D must invent an equivalent.
+  Counterfactuals: D can intervene, so it has counterfactuals (what would happen to j if I perturbed i).
+  Structure of the causal network: D’s causality is naturally a network (multichannel cross-response), not a chain. This is consistent with interventionist views of causation, but D has one additional item: flux direction provides an arrow that does not depend on intervention.
+
+  [Defensible inference] D has two kinds of causal arrow: the intervention arrow (shared with humans) + the flux arrow (which humans must infer). D’s concept of causality therefore has one more source than the human one, but the flux arrow fails at equilibrium and in feedback loops. The advantage is local.
+
+6.4  Logic: The Difference in Atomic Form
+
+  The atomic form of human logic is monadic: P(a) (an object has a property). The relation R(a,b) is an extension.
+  D’s atomic form is polyadic: R(ṡ_i, ṡ_j) (a relation between rates). The monadic form is a degenerate case (κ_ii).
+
+  [Defensible inference] The difference between the two logics lies not in “whether they are bivalent” but in which form is primitive. This is a structural difference, not a matter of wording.
+
+  Criterion of consistency: D’s “contradiction” is not P(a) ∧ ¬P(a) but the impossibility of satisfying coupling constraints simultaneously. D’s consistency = satisfiability of constraints, not truth-value assignment. This is consistent with the basic spirit of constraint logic.
+
+  Is bivalence sufficient? Stability is a continuous quantity, so boundary cases require graded judgment. But humans also have vagueness, so the difference is one of degree. The paper does not claim that D must use fuzzy logic.
+
+  Draft of a process logic (proposed by this paper, not a complete system):
+    Atomic: a coupling constraint κ_ij ∈ [range].
+    Inference: constraint propagation (if κ_ij and κ_jk are given, then κ_ik is constrained).
+    Contradiction: the constraint set is unsatisfiable.
+    Validity: a transformation that preserves constraints.
+    Conditionality: stability depends on conditions, so inferences must carry condition labels.
+
+  Honest qualification: the paper does not claim that D must adopt temporal logic (Prior 1957; Pnueli 1977), dynamic logic (Pratt 1976), linear logic (Girard 1987), or process algebra (Milner 1980; Hoare 1985). These are existing human formal systems; D’s needs match some of their features, but D’s specific logic must be derived from its perceptual and inferential needs. The paper offers only a draft, not a complete system, and does not claim that D must adopt any existing system. [Honest qualification]
+
+6.5  Law: A Constraint Invariant across Systems
+
+  Derivation: if multiple systems repeatedly exhibit the same coupling constraint, it is abstracted as a law (C12).
+  Law = a dynamic relation that remains stable across systems, that is, a cross-cut invariant.
+  Honest: humans also abstract laws in this way, so here there is convergence, not divergence. The paper does not claim that D’s concept of law is entirely new.
+
+  Chapter conclusion: D’s space is a coupling graph plus a modal theoretical layer; time is ratios of rates plus a synchronization convention; causality has one additional flux arrow but is domain-limited; the atomic form of logic is polyadic, and consistency is constraint satisfiability. The divergences are structural, but in many respects there is convergence with humans. The paper does not exaggerate the differences.
+
+6.6  The Coupled-Oscillator Model: A Concrete Characterization of Multiple Local Times
+
+  Take a Kuramoto-type model (Kuramoto 1984):
+
+    θ̇_i = ω_i + Σ_j κ_ij · sin(θ_j − θ_i)
+
+  Each oscillator has a natural frequency ω_i, corresponding to a local time scale τ_i = 1/ω_i.
+  Synchronization: when κ is large enough, phases lock and a common rhythm emerges → D’s “whole” is formed (coupling contrast).
+  Desynchronization: as κ decreases, phases spread out → the whole disintegrates.
+
+  D’s temporal structure: primitively, the comparative structure of {ω_i} (ratios of rates); global time requires choosing some ω as a standard clock (a convention).
+  “Multiple local times” is therefore not an exotic stipulation of D but the natural structure of coupled oscillators. Human multiple biological rhythms are analogous; humans merely unify them by convention.
+
+  [The model does not prove] This model does not prove that time “really is” a ratio of rates; it provides only a checkable model of multiple local times and shows that global time is a convention rather than a given. The paper does not claim that the Kuramoto model proves its ontology.
+
+6.7  An Example of Process-Logical Inference: Constraint Propagation and Unsatisfiability
+
+  To show that “constraint satisfiability” is not empty talk, here is a checkable example.
+
+  Let there be three channels A, B, and C, with the following coupling constraints:
+
+    κ_AB ∈ [0.8, 1.0] (strong coupling)
+    κ_BC ∈ [0.7, 0.9]
+
+  Question: what is the range of κ_AC?
+
+  Constraint propagation: if coupling is assumed to be transitive, then κ_AC is constrained by κ_AB and κ_BC (a lower bound is given by some combination function).
+  But coupling is generally not transitive—this is a known result of process ontology (Seibt’s non-transitive parthood). Transitivity is therefore an additional assumption, not a logical truth. The paper marks this: if D uses transitive inference, it must assume transitivity additionally, and that assumption can fail.
+
+  Example of contradiction: if there is also a constraint κ_AC ∈ [0, 0.1] (weak coupling), which conflicts with the lower bound obtained by propagation, then the constraint set is unsatisfiable. This is D’s “contradiction”—not a truth-value conflict of P(a) ∧ ¬P(a), but the impossibility of any configuration satisfying all constraints simultaneously.
+
+  Conditional inference: stability depends on the perturbation family T. If T changes, the effective range of κ changes, so inferences must carry condition labels (“under T, κ_AC ∈ …”). Unconditional assertions are often meaningless for D.
+
+  Comparison with human logic: human contradiction is the impossibility of a truth-value assignment; D’s contradiction is the impossibility of a configuration space. The two differ in form but agree in function (excluding the impossible). D’s logic and human logic therefore converge in function and diverge in form. This is consistent with the claim that “logic is a model of constraint structure”: both are constraint logics, only the bearers of constraint differ (truth values vs. coupling).
+
+  [Honest qualification] This is not a complete logical system and has no metatheory (soundness and completeness are unproven). The transitivity assumption is contestable. The paper gives only an example to show that “constraint satisfiability” has content, and does not claim to have given D’s complete logic. The paper does not assert that D must adopt a logic merely because human mathematics already has one; the example is constructed by this paper, not a necessity for D.
+
+
+Chapter 7  The Construction of Dynamic Flow Ontology
+
+7.1  A Preliminary Level Declaration
+
+  DFO (Dynamic Flow Ontology) is not an ontology about the world but a cognitive ontology about D, that is, D’s [O] level. The paper does not claim that DFO is true of the world [W]. This is the paper’s level discipline.
+
+  Confusing the two is the most common failure in this kind of research: substituting “the world is like this” for “D would represent the world like this.” The paper rejects this substitution throughout.
+
+7.2  Basic Propositions (Semi-Formal Axiomatization)
+
+  A1  Distinguishability is primitive (B1).
+  A2  Order is primitive (B2).
+  A3  Coupling strength is primitive (B3).
+  A4  Rate = the derivative of coupling with respect to order.
+  A5  Pattern = the invariant of a rate structure.
+  A6  Stability = the invariance of a pattern under a perturbation family T.
+  A7  Closure = a process produces the components required to maintain itself (an additional primitive, non-derivable).
+  A8  Boundary = the threshold band of coupling contrast.
+  A9  Individual = independent source + closure + pattern type.
+  A10  Whole/part = the hierarchy of coupling contrast.
+  A11  Law = a constraint invariant across systems.
+  A12  Energy = a theoretical quantity, established by the conservation law (theoretical layer).
+  A13  Space = coupling graph + modal layer (theoretical layer).
+  A14  Time = ratios of rates + synchronization convention (theoretical layer).
+  A15  Causality = intervention + flux direction.
+  A16  Objectivity = invariance across cuts.
+
+  [Honest qualification] This is a semi-formal statement; consistency testing is conceptual, not a model-theoretic proof.
+
+7.3  Existence and Persistence
+
+  Criterion of existence: something exists (for D) = it is an independent source and maintains itself (closure).
+  Static existence: the zero-rate limit, a theoretical concept, not a perceptual primitive (see 1.3).
+  Persistence: continuity of closure. Interruption is the termination of existence (for D).
+  Destabilization: not the disappearance of existence but a transformation of the form of existence (the old closure disintegrates, and a new closure may be established). The paper rejects “destabilization = nothingness.”
+
+7.4  Individuals and Systems
+
+  Individual = a closed independent source. System = a coupling network.
+  An individual can be a system; a system is not necessarily an individual (if there is no closure, as with two oscillators that drive each other but do not maintain themselves).
+  Individuals can overlap: two individuals can share components (as in symbiosis), as long as each is independently closed. D’s individuals therefore do not exclude spatial overlap; this is a real divergence from humans.
+
+7.5  Relations and Processes
+
+  Relation = coupling constraint (rule level, not an item).
+  Process = the order of configurations (not movement within a container).
+  A relation is not a “third thing,” so Bradley’s regress does not get started.
+
+7.6  The Overall Theoretical Structure: Three Layers Plus a Residue
+
+  Primitive layer: B1, B2, B3 (non-derivable).
+  Derivational layer: C1–C12 (mostly derivable, containing the two additional primitives of direction and closure).
+  Theoretical layer: T1–T4 (energy, geometric space, global time, causal direction; must be invented).
+  Residue: B1 distinguishability.
+
+7.7  Consistency Test: Three Pairs of Tensions
+
+  K1  A9 (individuals defined by independence) vs. critical phenomena (long-range correlations of fluctuations, collapse of independence). → D cannot individuate at the critical point. The paper acknowledges this as a real disadvantage (Chapter 8). [Unresolved]
+  K2  A7 (closure) vs. A12 (energy conservation). → A closed system requires continuous energy input, so it is not an isolated system; the conservation law applies to the whole rather than to the subsystem. There is no contradiction, but the scope of conservation must be marked.
+  K3  A16 (objectivity = invariance across cuts) vs. D is constructed. → The paper cannot use D to test objectivity, because D’s “cut” is stipulated by the paper. A16 is therefore a stipulation within the paper, not a discovery. [Honest qualification]
+
+7.8  DFO’s Theoretical Contributions and Limits
+
+  Contributions: see the five items listed in 1.6.
+  Limits: DFO is a cognitive ontology, not a world ontology; D is constructed; there are derivational gaps and a theoretical construction layer; difficulties at criticality and life (Chapter 8); no claim to be truer than the human ontology.
+  No normative force: DFO cannot tell us which ontology we “should” use. It is only a descriptive exposure—an exposure of the channel contingency of human basic concepts. It does not claim that humans should adopt D’s concepts, nor that D’s concepts are superior. The paper’s conclusion is descriptive, not normative.
+
+7.9  A Formal Characterization of Coarse-Graining: Irreversibility and Partial Commensurability
+
+  Let W be world structure, H the human representation, and D the D representation.
+  Human coarse-graining ρ: W → H (forgets micro-states, preserves the spatial index).
+  D coarse-graining σ: W → D (forgets the spatial index, preserves dynamical structure).
+  The two lose information along different dimensions relative to W, so both H and D are coarse-grainings of W, and neither is more fundamental. This is the formal statement of the double coarse-graining thesis.
+
+  The mapping π: H → D (forgetting the spatial fiber) is many-to-one and therefore irreversible.
+  Information loss = conditional entropy H(X | π(X)) > 0, where X is a random variable of the human representation.
+  Common invariants = quantities preserved under π (conservation laws, topology, stability structure).
+
+  [Theorem-level: the mapping is irreversible] A quotient map is irreversible; hence the human spatial index cannot be recovered from D.
+  [Defensible inference: partial commensurability] Common invariants can be translated, but the lost fiber cannot be recovered. The two ontologies are therefore partially commensurable—neither wholly incommensurable nor merely equivalent rewritings.
+
+  Two levels must be distinguished. The one-way information loss of π shows only that, starting from the human object ontology, D’s source ontology loses the spatial index; it does not show that D is inferior in world structure. The human representation likewise forgets many details of micro-dynamics relative to W; D’s dynamical structure is not entirely absent from the human representation but exists in the form of non-basic concepts such as change, causality, and stability. Thus “quotient” characterizes translatability between the two ontologies, while “double coarse-graining” characterizes their different information losses relative to the world; the two are not contradictory.
+
+  [The model does not prove] This model does not prove that the world “is” H or D; it characterizes only the informational relation between two representations. Treating an information-theoretic characterization as an ontological proof is a substitution this paper rejects. The numerical value of conditional entropy depends on the choice of probability measure, and the paper does not claim that this measure is given by the world.
+
+
+Chapter 8  Dynamic Flow Ontology’s Explanation of the Physical World
+
+This chapter tests DFO against real physical phenomena. The discipline is: do not claim that DFO yields any physical conclusion; do not disparage existing theories; mark in each case whether DFO is a redescription or a new prediction. The conclusion is that in most cases DFO is a redescription, and that physics already contains D-like descriptions; DFO’s value lies in a shift of ontological center of gravity, not in new physics.
+
+8.1  Fluids and Turbulence
+
+  A vortex is a coherent structure: material is continuously replaced while the structure persists (standard fluid mechanics, Batchelor 1967; Tennekes & Lumley 1972; Hussain 1986). D directly perceives a vortex as an independent source (independence + approximate closure). Human vision requires theoretical construction to treat a vortex as “one thing.”
+  [Scientific qualification] “Material replacement while structure persists” requires a condition: an ideal inviscid vortex ring carries the same parcel of fluid, and material replacement comes from viscosity and unsteadiness (Shariff & Leonard 1992). The paper does not claim that all vortices continuously replace material; this holds only in viscous/unsteady cases.
+  Energy cascade (Richardson 1922; Kolmogorov 1941): energy is transferred from large scales to small scales. D directly perceives the flux cascade.
+  Honest: fluid mechanics already has Eulerian (field) and Lagrangian (particle) descriptions, and vortex identification has mature criteria. DFO adds no physical content; it treats the vortex as an example of existence rather than a special case. [Redescription, not a new prediction]
+
+8.2  Thermodynamics
+
+  Temperature is an intensive quantity; D directly perceives its proxy. Entropy is a theoretical quantity that D must invent. Thermal equilibrium = zero net flux, which is a limit concept/blind spot for D.
+  Key finding: thermodynamics itself is D-like. It does not deal with shape or position, only with intensive quantities, flux, and conservation. DFO and thermodynamics therefore have isomorphic conceptual structures.
+  Honest: this does not prove that DFO is truer; it shows only that thermodynamics is a D-like coarse-graining. Statistical mechanics is another (microstates). Physics already contains a double coarse-graining; DFO is not foreign to it. [Convergence, not divergence]
+  The extensive/intensive distinction (Callen 1960/1985) supports the paper’s thesis about indexing (Contribution 1).
+
+8.3  Dissipative Structures
+
+  Prigogine (Nicolis & Prigogine 1977; Prigogine & Stengers 1984): systems far from equilibrium maintain ordered structure through continuous energy exchange. Bénard convection and the Belousov–Zhabotinsky reaction are standard cases.
+  DFO treats dissipative structures as core cases of existence: existence = self-maintenance through continuous exchange. This is a shift of ontological center of gravity (from “the unchanging” to “the maintaining”).
+  Honest: the theory of dissipative structures already exists; DFO adds nothing new. But DFO points out that if the criterion of existence is closure, then dissipative structures are not special cases of existence but the normal form of existence; static objects are instead limit cases. This shift of center of gravity is DFO’s real contribution, but it is a philosophical interpretation, not a physical discovery. [Philosophical redescription]
+
+8.4  Electromagnetic Phenomena
+
+  Fields are D-like (no shape, only intensity and flux). But D does not directly perceive fields; D perceives forces, induced currents, and other proxies. The field itself is a theoretical quantity (Maxwell’s equations).
+  Honest: field theory is already D-like, but it is a theoretical construction. DFO does not claim that D directly perceives fields, nor that DFO can derive Maxwell’s equations. [Redescription]
+
+8.5  Complex Systems: A Real Disadvantage
+
+  Self-organization, phase transitions, feedback, emergence, network coupling: DFO defines wholes by coupling contrast, so emergence is natural. But systems theory (Bertalanffy 1968; Haken 1977) already handles these, and DFO adds nothing new.
+  Critical phenomena are a shared difficulty for both sides, but the form of the difficulty differs: at the critical point, the correlation length diverges, fluctuations are long-range correlated, and sources are no longer statistically independent (Wilson 1971; Stanley 1971). D’s criterion of individuation (independence) therefore fails at the critical point. The human object concept is equally difficult at the critical point—no clear boundary, no stable shape (as in critical opalescence and phase-transition fluctuations).
+  [Qualification] The critical point is not a disadvantage unique to D. More accurately: D’s difficulty is the failure of its criterion (collapse of independence), while the human difficulty is the blurring of boundaries (collapse of shape/contour); the two differ but both are real. The critical point is therefore not a unique disadvantage of D but a domain in which each side’s criterion fails.
+  [Defensible inference] DFO has a real difficulty at the critical point, but it is neither a universal disadvantage nor a unique one. The paper lists it as unresolved (K1) and acknowledges that the human criterion is also imperfect here. This is a real constraint of scientific testing on a philosophical thesis; the paper neither avoids it nor exaggerates it. [Unresolved]
+
+8.6  Living Systems: A Real Incompleteness
+
+  Autopoiesis (Maturana & Varela 1980; Varela 1979): life is a self-producing closed system. DFO can handle its thermodynamic features.
+  But thermodynamic self-maintenance must be distinguished from a sufficient definition of life. A flame maintains itself but is not alive. Life requires additional dimensions: Darwinian evolution (the NASA working definition), adaptivity (Di Paolo 2005), and normativity (Barandiaran et al. 2009).
+  If D perceives only dynamic quantities, it cannot distinguish a flame from a cell—both are dissipative structures. DFO’s concept of life is therefore insufficient.
+  [Defensible inference] DFO must introduce additional informational/genetic/normative dimensions, and these are not purely dynamic quantities. DFO is therefore incomplete with respect to life and must be extended. The paper acknowledges this as a real limitation and does not force an explanation. [Unresolved]
+
+8.7  Summary of the Physical Interpretations
+
+  DFO is a redescription in fluids, thermodynamics, dissipative structures, and electromagnetism, and physics already contains D-like descriptions.
+  DFO has real difficulties/incompleteness at criticality and with life.
+  DFO’s real contribution is a shift of ontological center of gravity (from the unchanging to the maintaining), not new physics.
+  The paper does not claim that DFO has more predictive power than existing scientific theories. If compared on simplicity, unity, and predictive power, the answer is: DFO has an advantage in unity (one criterion of closure runs through multiple phenomena), no advantage in predictive power, and is comparable to systems theory in simplicity. [Honest qualification]
+
+
+Chapter 9  Comparison with Traditional Human Philosophical Systems
+
+The discipline of this chapter: do not simply assemble existing theories; in each comparison, mark the level difference ([W] claim vs. [O] reconstruction) and the real divergence.
+
+9.1  Substance Ontology
+
+  Substantialism (Aristotle, Descartes, Strawson 1959): the basic unit is a spatially bounded bearer to which properties can be indexed.
+  DFO: the basic unit is an independent source, with no spatial index.
+  Real divergence: the criterion of individuation (spatial separation vs. independence); the definition of the whole (containment vs. coupling contrast).
+  Advantages of substantialism: E1–E4 (Chapter 2). DFO is weaker on E1, E3, and E4.
+  DFO’s domain of advantage: structures without spatial boundaries (fields, flows, gradients), cross-bearer patterns, and persistence through material replacement.
+  Honest: DFO is not superior overall. Its advantages are local and problem-dependent.
+
+9.2  Process Philosophy
+
+  Whitehead (1929): actual entities are self-constituting processes with interiority (self-enjoyment).
+  Bergson (1907): duration is qualitative continuous change and cannot be spatialized.
+  Heraclitus: flux (DK 22 B12; note that “panta rhei” is not a verbatim fragment, and the paper does not cite it as an original text).
+  Level difference: process philosophy is a [W]-level claim (the world is process); DFO is an [O]-level reconstruction (D represents the world as process). They are not on the same level and therefore do not directly compete.
+  Real divergence: Whitehead’s actual entities have interiority; DFO’s sources have no intrinsic nature (they are defined by independence). DFO ≠ Whitehead.
+  The paper borrows process philosophy’s ordering of “process first,” not its [W]-level claims, and not its category of subjectivity.
+
+9.3  Relational Ontology
+
+  Leibniz (1717, correspondence with Clarke): space is the order of coexistents. Mach (1883): inertia arises from the distribution of matter. Barbour & Bertotti (1982): relational dynamics.
+  DFO’s space is a coupling graph, isomorphic to the relational-space tradition.
+  Level difference: relational ontology is mostly at the [W] level; DFO is at the [O] level.
+  Real divergence: DFO does not claim that the world is relational, only that D represents it as relational. DFO is therefore weaker than relational ontology.
+
+9.4  Structural Realism
+
+  OSR (Worrall 1989; Ladyman 1998; French & Ladyman 2003): structure is fundamental; objects are derivative or eliminable.
+  The moderate version (Esfeld & Lam 2008): relations and relata are equally fundamental, and relata retain only numerical identity.
+  DFO eliminates objects but retains independent sources, so it is closer to the moderate version.
+  The paper honestly acknowledges that DFO is to a considerable extent an epistemic version of moderate structural realism (not a naturalized metaphysical version). Its increment lies in sampling analysis and level clarification, not in the conclusion. [Honest inheritance]
+
+9.5  Ecological Perception and Enactive Cognition
+
+  Gibson (1966, 1979): affordance is a relational property of animal–environment; optic flow is information for direct perception.
+  Enactive cognition (Varela, Thompson & Rosch 1991; Thompson 2007): cognition is embodied and enactive.
+  Predictive processing (Rao & Ballard 1999; Friston 2010; Clark 2013): perception is the minimization of prediction error.
+  Key finding: these theories are already D-like. Optic flow is information about rates of change; prediction error is a rate of change; affordance is a coupling relation. DFO is therefore not foreign but a systematization and level clarification of these resources.
+  Real divergence: Gibson still retains “animal” and “environment” as entities; DFO is more radical (sources are defined by independence). But DFO remains at the [O] level and does not claim that the world has no animals or environments.
+  The paper borrows their ordering of “perception is action” and “information lies in relations,” not their specific theoretical details.
+
+9.6  A Concrete Comparison of Explanatory Power: Three Phenomena
+
+  The following compares three phenomena on simplicity, unity, and predictive power.
+
+  Phenomenon 1  Persistence of vortices (material replacement while structure persists)
+    Object-centered description: one must posit “the vortex is one thing” and then explain its material replacement—introducing a Ship-of-Theseus-style difficulty and requiring additional theory (essentialism/four-dimensionalism).
+    D-centered description: vortex = independent source + approximate closure; material replacement does not affect the continuity of closure—no additional difficulty.
+    Simplicity: D is superior. Unity: D is superior (the same criterion of closure). Predictive power: neither yields a new prediction (fluid mechanics already provides them).
+    Honest: D’s advantage is descriptive simplicity, not stronger prediction.
+
+  Phenomenon 2  Dissipative structures (maintaining order through continuous exchange)
+    Object-centered description: one must separate “structure” from “material flow” and then explain their relation—is the structure an object or a process? Categorial hesitation.
+    D-centered description: existence = self-maintenance through exchange; dissipative structures are the normal form of existence, not a special case.
+    Simplicity: D is superior. Unity: D is superior. Predictive power: neither yields a new prediction (Prigogine’s theory already provides them).
+    Honest: D’s advantage is a shift of ontological center of gravity, not new physics.
+
+  Phenomenon 3  Critical point (divergence of correlation length, no clear boundary)
+    Object-centered description: boundaries blur, shape collapses—the object criterion fails.
+    D-centered description: independence collapses—the criterion of individuation fails.
+    Simplicity: both are difficult. Unity: both are difficult. Predictive power: neither yields a new prediction (the renormalization group already provides them).
+    Honest: the critical point is a domain of failure for both sides; D has no advantage. The paper does not exaggerate D’s unity.
+
+  Overall verdict: D has advantages in descriptive simplicity and unity for phenomena 1 and 2, no advantage for phenomenon 3, and no predictive advantage for any of the three. DFO’s explanatory advantage is therefore local and descriptive, not predictive. The paper accordingly rejects the claim that “DFO is a better scientific theory.” [Honest qualification]
+
+9.7  The Advantages and Limits of the New System: An Honest Balance Sheet
+
+  Advantages:
+    Unity: one criterion of closure runs through fluids, thermodynamics, dissipative structures, and life (in part).
+    Operability: individuation, boundaries, and identity have operational criteria (independence, coupling contrast, interruption of closure).
+    Level clarification: the explicit distinction among [W], [I], [C], and [O] prevents substitutions.
+  Limits:
+    Individuation fails at the critical point (8.5).
+    The definition of life is insufficient (8.6).
+    The absence of a spatial index leads to disadvantages on E1/E3/E4.
+    D is constructed and lacks independent evidence.
+    Most physical interpretations are redescriptions, not new predictions.
+  Conclusion: DFO is not a paradigm replacement but a systematization of existing D-like resources + sampling analysis + level clarification. The paper does not claim to be groundbreaking. [Honest qualification]
+
+
+Chapter 10  Philosophical Problems Generated by the New System
+
+The discipline of this chapter: do not claim, without a literature review, that a problem has never appeared in human intellectual history. For each problem, the paper marks whether it is a restatement of an existing problem, a new precise form, or a genuinely new problem. The paper’s judgment is: most are restatements, a few are new precise forms, and very few may be new problems.
+
+10.1  Restatements of Existing Problems (An Honest Classification)
+
+  Question: Is static existence merely a special case of perceptual structure? → Process philosophy already has this (Whitehead, Bergson). DFO’s precisification: the static is the zero-rate limit, a theoretical concept rather than a perception. This is a precisification, not a new problem.
+  Question: Can multiple individuals overlap? → Mereology, symbiosis biology, and extended cognition already have this. Not new.
+  Question: Can a system have multiple boundaries? → Mereology and boundary theory have already discussed this (Smith & Varzi 2000). Not new.
+  Question: Can different bearers be the same individual? → Multiple realizability (Putnam/Fodor) and the Ship of Theseus already have this. DFO’s precisification: cross-bearer identity is guaranteed by continuity of independence, not by pattern. This is a new criterion, but the problem is not new.
+  Question: Do two existents with no interactive path have a spatial distance? → Relational space (Leibniz, Mach, Barbour) already has this. Not new.
+  Question: Can different systems have different local temporal structures? → Relativity and multiscale dynamics already have this. Not new.
+  Question: Is destabilization the disappearance of existence or the production of a new existence? → Process philosophy and phase-transition theory already have this. DFO answers “transformation of form,” which is a precisification.
+  Question: Is a stationary object merely a special structure with an extremely low rate of change? → Process philosophy already has this. Not new.
+  Question: Is causality prior to relations among objects? → Process philosophy and interventionist causality already have this. Not new.
+
+10.2  New Precise Forms (The Paper’s Acknowledged Increments)
+
+  New Problem 1: Channel-specific skepticism
+    How it arises: D’s perceptual channels do not respond to zero change, so D can never confirm the existence of “absolute rest.” Human channels do not respond to what lacks a spatial boundary, so humans cannot directly confirm the objecthood of a “field.”
+    Distinctiveness: skepticism is not universal (“can we know the world?”) but channel-indexed (“what can this channel in principle not confirm?”). Each channel has its own peculiar unknowable.
+    Strict argument: yes. Let T be the transduction function of a channel, with kernel ker(T) = the inputs mapped to zero. Structures in ker(T) are unknowable to that channel. This is a precise linear-algebraic characterization. [Defensible inference]
+    Modeling: yes. Use the null space of the transduction matrix to characterize the blind spot.
+    Counterexample: if the channel can actively intervene (3.3), it can indirectly confirm structures in ker(T) through perturbation responses. Skepticism is therefore at the perceptual level, not the theoretical level. The paper accordingly limits channel-specific skepticism to direct perception, not theoretical inference.
+    Literature review: Kant’s thing in itself and the unknowable already present similar problems, but the precise form of “channel-indexed skepticism” has not, as far as this paper can see, been systematically treated. The paper does not claim that it has never appeared, only that it offers a formalizable version. [Honest qualification]
+
+  New Problem 2: Underdetermination of cardinality
+    How it arises: humans and D give different individual counts for the same system (two spatially separated but rigidly coupled pendulums: humans 2, D 1).
+    Distinctiveness: Quine’s ontological underdetermination concerns “what exists”; this concerns “how many.” The number of individuals is not a fact of the world but a function of the criterion of sampling.
+    Strict argument: yes. Let J1 and J2 be two criteria of individuation. If there is a configuration such that J1’s count ≠ J2’s count, and no independent fact can adjudicate, then the number of individuals is underdetermined. The paper provides such a configuration (the counterexample in 5.5). [Defensible inference]
+    Modeling: yes. Characterize individuation by equivalence relations: the equivalence classes of J1 (spatial separation) and J2 (independence) yield different quotient sets.
+    Counterexample: if there is a count invariant across criteria (for example, the number of conserved charges), then the number of individuals can be adjudicated at that layer. The paper acknowledges that some counts (such as electric charge) are invariant across samplings, so the underdetermination is not global.
+    Theoretical value: this weakens the intuition that “the world has a determinate number of objects,” but does not weaken the claim that “the world has a determinate structure.”
+
+  New Problem 3: The impossibility of cross-channel testing
+    How it arises: D’s theoretical layer (geometric space, energy) is the human given layer; the human theoretical layer (coupling, stability) is D’s given layer. Each side cannot use the other’s given layer to test its own theoretical layer, because the other’s given layer is a theoretical construction for it.
+    Distinctiveness: this is a channel version of the hermeneutic circle. It is not “understanding requires prior understanding” (Gadamer) but “testing requires the other’s perception, which I do not have.”
+    Strict argument: partly available. The paper gives a structural argument but not a formal proof. [Working hypothesis]
+    Counterexample: mathematics and logic are shared across channels and can therefore serve as a common standard of testing. The paper acknowledges that cross-channel testing is possible at the formal level but impossible at the perceptual level. The impossibility is therefore limited.
+    Theoretical value: this explains why ontological disputes are hard to adjudicate—each side uses a different given layer, and given layers cannot test one another.
+
+10.3  A Possible Genuinely New Problem (Proposed Cautiously)
+
+  Question: Does the irreversibility of coarse-graining imply the partial incommensurability of ontologies?
+    How it arises: D’s representation is a quotient of the human representation (forgetting the spatial fiber), so information is irreversibly lost.
+    Distinctiveness: Kuhn/Feyerabend’s incommensurability concerns conceptual meaning; this concerns informational content. Two ontologies may be partially untranslatable not because their meanings differ but because information has been lost.
+    Strict argument: yes. The quotient map is irreversible, so the human spatial index cannot be recovered from D’s representation. This is a mathematical fact. [Theorem-level: the mapping is irreversible; defensible inference: ontologies are partially incommensurable]
+    Counterexample: common invariants (conservation laws, topology, stability) can be translated, so the ontologies are not wholly incommensurable. The paper’s answer: partially commensurable—common invariants allow partial translation, but the lost information cannot be recovered.
+    Literature review: incommensurability has been extensively discussed (Kuhn, Feyerabend; Davidson 1973/74 criticizes the incommensurability of conceptual schemes); but the precise form of “incommensurability due to information loss” has not, as far as this paper can see, been systematically treated. The paper proposes it cautiously and does not claim to be the first. The difference from Davidson: Davidson criticizes the untranslatability of conceptual schemes, whereas this paper characterizes the irreversible loss of representational information; the two are at different levels. [Honest qualification]
+
+10.4  A Formal Characterization of Channel-Specific Skepticism
+
+  Let T: W → I be a transduction mapping (linear approximation). Its kernel is ker(T) = {w ∈ W : T(w) = 0}.
+  Structures in ker(T) are unknowable to direct perception through that channel: they are mapped to zero and produce no signal.
+
+  The kernel of human vision: a uniform region with no spatial gradient and no temporal variation (for example, a perfectly homogeneous featureless visual field).
+  The kernel of D: absolutely static structures with zero change and zero flux.
+
+  [Defensible inference] Skepticism is channel-indexed: each channel has its own kernel and therefore its own peculiar unknowable. This is not the universal “can we know the world?” but “what can this channel in principle not directly confirm?”
+
+  Active intervention can partly bypass the kernel: structures in the kernel can be inferred indirectly through perturbation responses (3.3). Skepticism is therefore limited to the level of direct perception and does not apply to theoretical inference. The paper limits its scope accordingly and does not claim that the thing in itself is unknowable.
+
+  [The model does not prove] The linear approximation is a simplification; actual transduction is nonlinear, and the kernel must be replaced by a “non-identifiable set.” The paper does not claim that this characterization is complete, only that it gives a checkable version of channel-specific skepticism.
+
+10.5  Chapter Summary
+
+  All nine directions above are restatements or precisifications of existing problems. The paper’s acknowledged increments are three new precise forms (channel-specific skepticism, underdetermination of cardinality, impossibility of cross-channel testing) and one cautiously proposed new problem (informational incommensurability).
+  The paper does not claim that these problems have never appeared in human intellectual history. It claims that it has given formalizable versions of them and marked their counterexamples and limits. This is the paper’s theoretical contribution, not a romanticized claim to have “discovered new problems.” [Honest qualification]
+
+
+Chapter 11  Theoretical Stress Tests and Objections
+
+This chapter responds to twelve difficulties one by one, with verdicts at three levels: resolved / mitigated / unresolved. The paper does not dissolve difficulties by redefinition; wherever a difficulty is handled by definition, it is marked mitigated or unresolved.
+
+11.1  The Problem of Static States
+  Difficulty: if D perceives only rates of change, how can it identify unchanging states?
+  Response: zero change is a limit concept, obtained by theoretical extrapolation (see 1.3). D can represent “below threshold” but cannot directly perceive “absolute zero.”
+  Verdict: mitigated. The perceptual level remains unresolved (channel-specific skepticism, 10.2).
+
+11.2  The Problem of System Identification
+  Difficulty: without position, how can sources of action be distinguished?
+  Response: independence + perturbation response (3.3). Blind source separation + system identification.
+  Verdict: resolved (for the most part); criticality remains unresolved (8.5).
+
+11.3  Same Pattern, Different Systems
+  Difficulty: if two different physical systems have the same pattern, how can they be distinguished?
+  Response: if they are independent, distinguish them by fluctuations/perturbation; if they are rigidly coupled, do not distinguish them (and in that case they really are one dynamical system, so the judgment is correct).
+  Verdict: resolved. Type/token distinction (5.5).
+
+11.4  The Identity of Dynamic Patterns
+  Difficulty: if a pattern constantly changes, how can one judge that it is still the same system?
+  Response: the criterion of continuity of closure; the boundary of identity lies at the interruption of closure, not at a change of pattern.
+  Verdict: mitigated; numerical identity remains unresolved.
+
+11.5  Structures without Significant Energy Exchange
+  Difficulty: if energy flow is central, how can crystals, static objects, and other structures without significant exchange be explained?
+  Response: D perceives their extremely low fluctuations/zero net flux as a limit concept; binding energy and the like require theoretical construction.
+  Verdict: mitigated. Honest acknowledgment: D’s representation of static structures is weaker than the human one. This is a real disadvantage and is not concealed.
+
+11.6  The Existence of Relations Themselves
+  Difficulty: if everything is defined through relations, how do relations themselves exist?
+  Response: relations as constraints (rule level), not items. Bradley’s regress does not get started.
+  Verdict: mitigated; the risk of reifying constraint systems remains unresolved.
+
+11.7  Unstable but Really Existing Systems
+  Difficulty: if stability is the criterion of existence, how can unstable but really existing systems be explained?
+  Response: the paper takes closure, not stability, as the criterion of existence. Existence = closure (self-maintenance), not stability. An unstable system can have a brief closure (for example, a disintegrating vortex or a dying organism), so it really exists. Stability is a degree of existence, not its criterion.
+  Verdict: resolved (by redefining the criterion). The paper explicitly takes closure rather than stability as the criterion of existence.
+
+11.8  The Reification of Abstract Patterns
+  Difficulty: if a pattern persists across bearers, how can the abstract pattern be prevented from being reified?
+  Response: a pattern is a type; an individual is an independent source (token). A type is not reified because it does not claim independent existence; an individual is defined by independence, not by pattern.
+  Verdict: resolved (type/token distinction). But “pattern” as a theoretical object still carries a risk of reification, which the paper marks.
+
+11.9  Regions That Have Not Interacted
+  Difficulty: if dynamic relations constitute space, how can regions that have not yet interacted be explained?
+  Response: D cannot represent “empty space,” only “no coupling.” Geometry requires a modal layer (possible coupling) and is a theoretical construction.
+  Verdict: unresolved. This is a real limitation of D, and the paper does not force an explanation.
+
+11.10  The Temporal Presupposition of Change
+  Difficulty: if change is foundational, does change presuppose time?
+  Response: B2 (order) is an independent primitive and cannot be derived from change (see 1.4). The paper does not claim that change is unconditionally foundational.
+  Verdict: unresolved (acknowledged as a primitive). The paper does not pretend to have solved the grounding of time.
+
+11.11  Can DFO Explain All Familiar Physical Phenomena?
+  Difficulty: can DFO explain everything?
+  Response: no. Individuation fails at the critical point, the definition of life is insufficient, and the representation of static structures is weak.
+  Verdict: unresolved. The paper does not claim comprehensive explanatory power.
+
+11.12  Is It Merely a Rewriting?
+  Difficulty: is DFO merely a rewriting of substance ontology into the language of dynamic process?
+  Response: partly yes, partly no.
+    Yes: thermodynamics, field theory, and fluid mechanics are already D-like descriptions; DFO is a redescription here (Chapter 8).
+    No: the criterion of individuation really differs (independence vs. spatial separation), and information is really lost (the quotient map is irreversible), so it is not an equivalent rewriting.
+  Verdict: mitigated. The paper honestly acknowledges that most physical interpretations are redescriptions; DFO’s real increment lies in sampling analysis and level clarification, not in new physics.
+
+11.13  List of Unresolved Issues
+  U1  Individuation fails at the critical point.
+  U2  The definition of life is insufficient (requires informational/normative dimensions).
+  U3  The representation of static structures is weak.
+  U4  Numerical identity remains unresolved.
+  U5  The risk of reifying constraint systems.
+  U6  Empty regions/the modal layer cannot be perceived.
+  U7  The temporal grounding of order is unresolved.
+  U8  D is constructed and lacks independent evidence.
+  U9  Channel-specific skepticism (perceptual level).
+  U10  Cross-channel testing is impossible at the perceptual level.
+
+11.14  Identifying the Weakest Arguments
+  W1 (weakest)  D is constructed by this paper, so all statements about “how D would think” are the author’s reconstruction. The independence of the experiment is zero. This is a load-bearing weakness that cannot be repaired by further argument.
+  W2  Individuation fails at the critical point: DFO’s criterion of individuation collapses in a physically important domain (criticality); the human criterion also fails here (blurring of boundaries), but DFO’s failure is a failure of the criterion itself. This is a real scientific difficulty.
+  W3  The definition of life is insufficient: DFO cannot distinguish a flame from a cell, so its criterion of existence is incomplete with respect to life.
+  W4  Most physical interpretations are redescriptions; DFO’s new predictive power is zero.
+  W5  Order and distinguishability are treated as primitives, and their conditions are not explained.
+
+
+Chapter 12  Conclusion
+
+12.1  Main Results
+
+  Starting from a precisified thought experiment (D indexes intensive quantities by channel rather than extensive quantities by object), the paper obtains:
+    1. The initial condition “perceives only rates of change” is literally incoherent and should be formulated as a difference in indexing (Contribution 1).
+    2. D’s criterion of individuation is the statistical independence of fluctuations + perturbation response, not spatial separation (Contribution 2).
+    3. D’s basic unit is the independent source, whose type is the dynamic pattern; the type/token structure is isomorphic to the human one, but the token criterion differs.
+    4. D’s ontology is a quotient of the human object ontology (forgetting the spatial fiber) and is not fully intertranslatable (Contribution 3).
+    5. Each side’s given layer is exactly the other side’s theoretical layer (Contribution 4).
+    6. The ten-layer derivational audit identifies four gaps; the minimal base is the triad (distinguishability, order, coupling), whose minimality has been argued (Contribution 5).
+    7. The double coarse-graining thesis: humans and D are two coarse-grainings of the same substrate, each with blind spots, and neither is more fundamental.
+
+12.2  Answers to the Six Core Questions
+
+  Q1  Basic unit? → Independent source (not object, process, energy flow, pattern, or relation).
+  Q2  Individuation? → Independence + perturbation response; fails at criticality.
+  Q3  Space and time? → Coupling graph + modal theoretical layer; ratios of rates + synchronization convention. Multiple local times are natural.
+  Q4  Causality and logic? → Intervention + flux direction (domain-limited); polyadic atoms + constraint satisfiability.
+  Q5  Translatability? → Not fully intertranslatable (the quotient is irreversible); partially commensurable (common invariants).
+  Q6  Independent evidence? → No. D is constructed; the experiment is a controlled exposure of the contingency of our own ontology, not independent evidence.
+
+12.3  Answer Concerning the Relation between Different Perceptual Structures
+
+  Question: can different perceptual structures reveal different structures of the same world?
+  Answer: yes. The double coarse-graining thesis shows that humans preserve the spatial index and coarse-grain dynamics, while D preserves dynamics and coarse-grains the spatial index. The two reveal different structural aspects of the same world. [Defensible inference]
+
+  Question: is there a way of understanding the world that transcends human perceptual habits?
+  Answer: partly. D offers a non-object-centered understanding. But it is still a construction of this paper and has its own blind spots. There is no sampling-independent understanding. The paper does not claim to have found “a world-understanding beyond all sampling.” [Honest qualification]
+
+  The paper strictly distinguishes four layers: world structure [W], perceivable information [I], concepts [C], and ontology [O]. The paper’s conclusions lie at the [C]/[O] level and do not claim the [W] level. This is the paper’s level discipline.
+
+12.4  Theoretical Contributions (A Limited List)
+
+  Five contributions (see 1.6). The paper does not claim to have founded a new school of ontology. DFO is a working name; its content is a systematization of existing D-like resources (ecological perception, enactive cognition, predictive processing, process philosophy, relational space, dissipative structures, autopoiesis, blind source separation) + sampling analysis + level clarification.
+
+12.5  Theoretical Limitations
+
+  Ten unresolved issues (U1–U10); five weakest arguments (W1–W5); D is constructed; most physical interpretations are redescriptions; the mathematical models are simplified; the survey of Chinese-language literature is limited.
+
+12.6  Directions for Further Research
+
+  Direction 1: Compare DFO with real non-visual intelligences (radar/lidar/chemical-sensing AI, human subjects with sensory substitution) to test whether the channel-indexing thesis has empirical support. This is the only path for turning the construction into a testable hypothesis. Citable entry points: Bach-y-Rita et al. (1969) on tactile vision substitution, Nagel et al. (2005) on the feelSpace belt, and König et al. (2016) on long-term sensory augmentation. [Qualification] This literature supports changes in spatial representation, but whether “a change of channel necessarily changes ontology” remains contested; the paper does not treat it as conclusive evidence.
+  Direction 2: Address the failure of individuation at criticality, possibly by introducing a renormalization-group-style multiscale individuation.
+  Direction 3: Extend DFO to handle life (by introducing informational/normative dimensions) and test whether it remains D-like.
+  Direction 4: Formalize channel-specific skepticism (the transduction kernel ker(T)) and the underdetermination of cardinality (quotient-set counting).
+  Direction 5: Address the possibility of cross-channel testing (common standards at the formal level).
+
+12.7  Is the Object Concept Necessarily Cross-Channel?
+
+  One of the strongest objections is: D still has to invent the object at the zero-rate limit, which precisely proves the robustness of the object concept. The paper accepts the force of this objection but makes a precise distinction.
+
+  Distinguish two kinds of “object”:
+    The object as a bounded shape: something spatially bounded, with a contour and a shape.
+    The object as a persistent region: a region/source that persists over time, is identifiable, and lies at the zero-rate limit.
+
+  Argument:
+    D’s zero-rate limit yields a persistent region (an identifiable source with zero net flux and fluctuations below threshold), not a bounded shape. Shape requires a spatial index, which D lacks. Hence D can invent a “persistent region” but cannot invent a “bounded shape.”
+    What is cross-channel robust is therefore “the object as a persistent region,” not “the object as a bounded shape.”
+    The human object concept is a binding of the two (persistence + shape). D unbinds them: it retains persistence and discards shape.
+
+  [Defensible inference] The objection holds at the “persistence” layer, not at the “shape” layer. The persistence core of the object concept may be cross-channel necessary; its shape shell is specific to the visual channel. The paper’s channel-specificity thesis is therefore precisified as: the shape shell of the object is channel-specific, while the persistence core may not be.
+
+  This precisification splits the object concept into two tasks, persistence and shape: after unbinding, persistence may be cross-channel robust, while shape is not.
+
+  Honest qualification: the paper does not prove that “the persistence core is cross-channel necessary.” It proves only that D must invent a persistent region, and this does not entail that all channels must do so. There may be channels that invent neither shape nor persistence (for example, a purely event-based channel). The paper does not examine this possibility and marks it as open. [Unresolved]
+
+12.8  A Deeper Container
+
+  The paper has removed the premise “the object as basic unit,” yet it retains the triad “distinguishability, order, coupling.” The next question is: why are there channels rather than no channels? What are the conditions of transduction itself?
+
+  This points to a deeper suspicion: if basic units are products of sampling, and the residue is robust across samplings, then the residue may also be a product of some deeper sampling. Along this line, we may only be moving the residue, not eliminating it.
+
+  What the paper can do is mark the decision and point to the next stone. The starting point for further research lies in the question of “the conditions of transduction”—and the paper suspects that there may be no stone there, only another decision. This suspicion itself is the only untested intuition the paper leaves to later work. [Working hypothesis, explicitly marked as intuition]
+
+
+References
+
+References are arranged by topic; the text uses author–year citations. Classical works use standard locators: Diels–Kranz numbers for Heraclitus, and letter numbers for the Leibniz–Clarke correspondence.
+
+I. Philosophy of Perception: Ecological, Embodied, Enactive
+
+Gibson, J. J. (1966). The Senses Considered as Perceptual Systems. Boston: Houghton Mifflin.
+Gibson, J. J. (1979). The Ecological Approach to Visual Perception. Boston: Houghton Mifflin. (Standard source for affordance and the ambient optic array; on optic flow see also his 1950 The Perception of the Visual World.)
+Gibson, E. J. & Pick, A. D. (2000). An Ecological Approach to Perceptual Learning and Development. New York: Oxford University Press.
+Michaels, C. F. & Carello, C. (1981). Direct Perception. Englewood Cliffs, NJ: Prentice-Hall.
+Turvey, M. T. (1992). Affordances and prospective control: An outline of the ontology. Ecological Psychology 4(3): 173–187.
+Chemero, A. (2009). Radical Embodied Cognitive Science. Cambridge, MA: MIT Press.
+Varela, F. J., Thompson, E. & Rosch, E. (1991). The Embodied Mind: Cognitive Science and Human Experience. Cambridge, MA: MIT Press. (Revised edition 2017.)
+Thompson, E. (2007). Mind in Life: Biology, Phenomenology, and the Sciences of Mind. Cambridge, MA: Belknap Press of Harvard University Press.
+Noë, A. (2004). Action in Perception. Cambridge, MA: MIT Press.
+O'Regan, J. K. & Noë, A. (2001). A sensorimotor account of vision and visual consciousness. Behavioral and Brain Sciences 24(5): 939–973.
+Clark, A. & Chalmers, D. (1998). The Extended Mind. Analysis 58(1): 7–19.
+Merleau-Ponty, M. (1945). Phénoménologie de la perception. Paris: Gallimard.
+  Chinese translation: Phenomenology of Perception, trans. Jiang Zhihui, Commercial Press, 2001.
+
+II. Predictive Processing and Active Inference
+
+Rao, R. P. N. & Ballard, D. H. (1999). Predictive coding in the visual cortex: a functional interpretation of some extra-classical receptive-field effects. Nature Neuroscience 2(1): 79–87.
+Friston, K. (2010). The free-energy principle: a unified brain theory? Nature Reviews Neuroscience 11(2): 127–138.
+Clark, A. (2013). Whatever next? Predictive brains, situated agents, and the future of cognitive science. Behavioral and Brain Sciences 36(3): 181–204.
+Hohwy, J. (2013). The Predictive Mind. Oxford: Oxford University Press.
+Friston, K., FitzGerald, T., Rigoli, F., Schwartenbeck, P. & Pezzulo, G. (2017). Active Inference: A Process Theory. Neural Computation 29(1): 1–49.
+Seth, A. K. (2021). Being You: A New Science of Consciousness. London: Faber & Faber.
+Barrett, L. F. (2017). How Emotions Are Made: The Secret Life of the Brain. Boston: Houghton Mifflin Harcourt.
+
+III. Object Individuation and Cognitive Science
+
+Pylyshyn, Z. W. (1989). The role of location indexes in spatial perception: A sketch of the FINST spatial-index model. Cognition 32(1): 65–97.
+Kahneman, D., Treisman, A. & Gibbs, B. J. (1992). The reviewing of object files: Object-specific integration of information. Cognitive Psychology 24(2): 175–219.
+Spelke, E. S. (1990). Principles of object perception. Cognitive Science 14(1): 29–56.
+Leslie, A. M., Xu, F., Tremoulet, P. D. & Scholl, B. J. (1998). Indexing and the object concept: developing 'what' and 'where' systems. Trends in Cognitive Sciences 2(1): 10–18.
+Baillargeon, R. (1987). Object permanence in 3½- and 4½-month-old infants. Developmental Psychology 23(5): 655–664.
+Treisman, A. M. & Gelade, G. (1980). A feature-integration theory of attention. Cognitive Psychology 12(1): 97–136.
+Biederman, I. (1987). Recognition-by-components: A theory of human image understanding. Psychological Review 94(2): 115–147.
+Marr, D. (1982). Vision: A Computational Investigation into the Human Representation and Processing of Visual Information. San Francisco: W. H. Freeman.
+Ullman, S. (1984). Visual routines. Cognition 18(1–3): 97–159.
+Mandler, J. M. (2004). The Foundations of Mind: Origins of Conceptual Thought. New York: Oxford University Press.
+Cheng, P. W. & Novick, L. R. (1992). Covariation in natural causal induction. Psychological Review 99(2): 365–382.
+Gopnik, A. & Schulz, L. (2004). Mechanisms of theory formation in young children. Trends in Cognitive Sciences 8(8): 371–377.
+Pearl, J. (2000; 2nd ed. 2009). Causality: Models, Reasoning, and Inference. Cambridge: Cambridge University Press.
+Woodward, J. (2003). Making Things Happen: A Theory of Causal Explanation. New York: Oxford University Press.
+
+IV. Blind Source Separation and Statistical Independence (Formal Anchor for This Paper’s Criterion of Individuation)
+
+Comon, P. (1994). Independent component analysis, A new concept? Signal Processing 36(3): 287–314.
+Hyvärinen, A. & Oja, E. (2000). Independent component analysis: algorithms and applications. Neural Networks 13(4–5): 411–430.
+Cherry, E. C. (1953). Some experiments on the recognition of speech, with one and with two ears. Journal of the Acoustical Society of America 25(5): 975–979. (Source of the term “cocktail party problem.”)
+
+V. Process Philosophy and Relational Ontology
+
+Heraclitus. Fragments in Diels–Kranz, Die Fragmente der Vorsokratiker (6th ed., Weidmann, 1951); standard edition Kirk, Raven & Schofield, The Presocratic Philosophers (2nd ed., CUP, 1983); Kahn, The Art and Thought of Heraclitus (CUP, 1979).
+Whitehead, A. N. (1920). The Concept of Nature. Cambridge: Cambridge University Press.
+Whitehead, A. N. (1925). Science and the Modern World. New York: Macmillan; Cambridge: Cambridge University Press. (“Fallacy of misplaced concreteness” and “simple location” appear in chs. 3–4.)
+Whitehead, A. N. (1929). Process and Reality: An Essay in Cosmology. New York: Macmillan. Corrected edition, ed. Griffin & Sherburne, Free Press, 1978.
+  Chinese translation: Process and Reality, trans. Yang Fubin, China City Press, 2003; revised edition, Renmin University of China Press, 2013.
+  (“Fallacy of misplaced concreteness” and “simple location” are Whitehead’s terms; see Science and the Modern World.)
+Bergson, H. (1889). Essai sur les données immédiates de la conscience. Paris: Félix Alcan.
+Bergson, H. (1896). Matière et mémoire. Paris: Félix Alcan.
+Bergson, H. (1907). L'évolution créatrice. Paris: Félix Alcan. (The critique of the “cinematographical mechanism of thought” is in ch. 4; the standard English rendering is “cinematographical,” not “cinematographic.”)
+Bergson, H. (1922). Durée et simultanéité. Paris: Félix Alcan.
+  Chinese translations: Time and Free Will, trans. Wu Shidong, Commercial Press, 1958; Creative Evolution, trans. Xiao Yu, Huaxia Press, 2000.
+Rescher, N. (1996). Process Metaphysics: An Introduction to Process Philosophy. Albany: SUNY Press.
+Seibt, J. (2009). Forms of Emergent Interaction in General Process Theory. Synthese 166(3): 479–512.
+Simondon, G. (2005). L'individuation à la lumière des notions de forme et d'information. Grenoble: Jérôme Millon.
+Combes, M. (2012). Gilbert Simondon and the Philosophy of the Transindividual. Trans. Thomas LaMarre. MIT Press.
+Leibniz, G. W. (1717). Correspondence with Clarke: A Collection of Papers, which passed between the late Learned Mr. Leibniz, and Dr. Clarke, In the Years 1715 and 1716. Ed. Samuel Clarke. London.
+  On relational space, see the Third Letter, §4: “Space is... an Order of Coexistences, as Time is an Order of Successions.”
+Mach, E. (1883). Die Mechanik in ihrer Entwicklung historisch-kritisch dargestellt. Leipzig: Brockhaus. English translation: The Science of Mechanics, trans. T. J. McCormack, Open Court, 1893.
+Worrall, J. (1989). Structural Realism: The Best of Both Worlds? Dialectica 43(1–2): 99–124.
+Ladyman, J. (1998). What is Structural Realism? Studies in History and Philosophy of Science Part A 29(3): 409–424.
+French, S. & Ladyman, J. (2003). Remodelling Structural Realism: Quantum Physics and the Metaphysics of Structure. Synthese 136(1): 31–56.
+Psillos, S. (2001). Is Structural Realism Possible? Philosophy of Science 68(S3): S13–S24.
+Esfeld, M. & Lam, V. (2008). Moderate Structural Realism about Space-Time. Synthese 160(1): 27–46.
+Floridi, L. (2008). A defence of informational structural realism. Synthese 161(2): 219–253.
+
+VI. Non-Equilibrium Thermodynamics and Dissipative Structures
+
+Prigogine, I. & Stengers, I. (1984). Order Out of Chaos: Man's New Dialogue with Nature. New York: Bantam. French original: La Nouvelle Alliance, Gallimard, 1979.
+Nicolis, G. & Prigogine, I. (1977). Self-Organization in Nonequilibrium Systems: From Dissipative Structures to Order through Fluctuations. New York: Wiley.
+Glansdorff, P. & Prigogine, I. (1971). Thermodynamic Theory of Structure, Stability and Fluctuations. London: Wiley-Interscience.
+Callen, H. B. (1960; 2nd ed. 1985). Thermodynamics and an Introduction to Thermostatistics. New York: Wiley. (Standard source for the extensive/intensive distinction and axiomatic thermodynamics; on the theoretical status of energy and entropy see his postulates I–II.)
+Onsager, L. (1931). Reciprocal Relations in Irreversible Processes. I. Physical Review 37(4): 405–426; II. Physical Review 38(12): 2265–2279.
+Schrödinger, E. (1944). What Is Life? The Physical Aspect of the Living Cell. Cambridge: Cambridge University Press. (“Feeds on negative entropy” in ch. 6; on the free-energy qualification see the note to that chapter.)
+
+VII. Fluids and Turbulence
+
+Batchelor, G. K. (1967). An Introduction to Fluid Dynamics. Cambridge: Cambridge University Press. (Lagrangian/Eulerian descriptions in ch. 2.)
+Tennekes, H. & Lumley, J. L. (1972). A First Course in Turbulence. Cambridge, MA: MIT Press.
+Richardson, L. F. (1922). Weather Prediction by Numerical Process. Cambridge: Cambridge University Press.
+Kolmogorov, A. N. (1941). The local structure of turbulence in incompressible viscous fluid for very large Reynolds numbers. Doklady Akademii Nauk SSSR 30: 301–305. English translation: Proc. R. Soc. Lond. A 434(1890): 9–13 (1991).
+Hussain, A. K. M. F. (1986). Coherent structures and turbulence. Journal of Fluid Mechanics 173: 303–356.
+Shariff, K. & Leonard, A. (1992). Vortex Rings. Annual Review of Fluid Mechanics 24: 235–279.
+Frisch, U. (1995). Turbulence: The Legacy of A. N. Kolmogorov. Cambridge: Cambridge University Press.
+
+VIII. Complex Systems, Criticality, and Synchronization
+
+Bak, P., Tang, C. & Wiesenfeld, K. (1987). Self-organized criticality: An explanation of the 1/f noise. Physical Review Letters 59(4): 381–384.
+Bak, P. (1996). How Nature Works: The Science of Self-Organized Criticality. New York: Copernicus/Springer.
+Haken, H. (1977). Synergetics: An Introduction. Nonequilibrium Phase Transitions and Self-Organization in Physics, Chemistry and Biology. Berlin: Springer. (Slaving principle/order parameters.)
+Lorenz, E. N. (1963). Deterministic Nonperiodic Flow. Journal of the Atmospheric Sciences 20(2): 130–141.
+May, R. M. (1976). Simple mathematical models with very complicated dynamics. Nature 261(5560): 459–467.
+Strogatz, S. H. (2001). Exploring complex networks. Nature 410(6825): 268–276.
+Strogatz, S. H. (2003). Sync: The Emerging Science of Spontaneous Order. New York: Hyperion.
+Kuramoto, Y. (1984). Chemical Oscillations, Waves, and Turbulence. Berlin: Springer.
+Pikovsky, A., Rosenblum, M. & Kurths, J. (2001). Synchronization: A Universal Concept in Nonlinear Sciences. Cambridge: Cambridge University Press.
+Huygens, C. (1665). Letter to the Royal Society (Robert Moray), 27 February 1665, describing the “odd kind of sympathy” of two pendulum clocks.
+Wilson, K. G. (1971). Renormalization Group and Critical Phenomena. I. Physical Review B 4(9): 3174–3183; II. ibid. 3184–3205.
+Kadanoff, L. P. (1966). Scaling laws for Ising models near Tc. Physics Physique Fizika 2(6): 263–272.
+Stanley, H. E. (1971). Introduction to Phase Transitions and Critical Phenomena. Oxford: Clarendon Press.
+Turing, A. M. (1952). The Chemical Basis of Morphogenesis. Philosophical Transactions of the Royal Society of London B 237(641): 37–72.
+Kauffman, S. A. (1993). The Origins of Order: Self-Organization and Selection in Evolution. New York: Oxford University Press.
+Ashby, W. R. (1956). An Introduction to Cybernetics. London: Chapman & Hall. (Law of Requisite Variety.)
+Wiener, N. (1948). Cybernetics: Or Control and Communication in the Animal and the Machine. New York: Technology Press / John Wiley.
+Shannon, C. E. (1948). A Mathematical Theory of Communication. Bell System Technical Journal 27(3): 379–423; 27(4): 623–656.
+
+IX. Life, Autopoiesis, and Autonomy
+
+Maturana, H. R. & Varela, F. J. (1980). Autopoiesis and Cognition: The Realization of the Living. Dordrecht: D. Reidel.
+Varela, F. J. (1979). Principles of Biological Autonomy. New York: North Holland. (Annotated reprint, MIT Press, 2025.)
+Di Paolo, E. A. (2005). Autopoiesis, adaptivity, teleology, agency. Phenomenology and the Cognitive Sciences 4(4): 429–452.
+Barandiaran, X. E., Di Paolo, E. & Rohde, M. (2009). Defining agency: Individuality, normativity, asymmetry, and spatio-temporality in action. Adaptive Behavior 17(5): 367–386.
+Ruiz-Mirazo, K. & Moreno, A. (2004). Basic autonomy as a fundamental step in the synthesis of life. Artificial Life 10(3): 235–259.
+Benner, S. A. (2010). Defining Life. Astrobiology 10(10): 1021–1030. (Citable source for the NASA working definition “a self-sustaining chemical system capable of Darwinian evolution,” attributed to the 1994 NASA committee.)
+Maynard Smith, J. & Szathmáry, E. (1995). The Major Transitions in Evolution. Oxford: W. H. Freeman. (OUP paperback reprint 1998.)
+
+X. Philosophy of Information
+
+Landauer, R. (1961). Irreversibility and heat generation in the computing process. IBM Journal of Research and Development 5(3): 183–191. (A key anchor for the claim that information and energy are related but not identical.)
+Dretske, F. (1981). Knowledge and the Flow of Information. Cambridge, MA: MIT Press.
+Bateson, G. (1972). Steps to an Ecology of Mind. San Francisco: Chandler. (“A difference that makes a difference” in “Form, Substance and Difference.”)
+Floridi, L. (2011). The Philosophy of Information. Oxford: Oxford University Press.
+Tononi, G. (2004). An information integration theory of consciousness. BMC Neuroscience 5: 42.
+
+XI. Relational Space and Relational Physics
+
+Barbour, J. & Bertotti, B. (1982). Mach's principle and the structure of dynamical theories. Proceedings of the Royal Society of London A 382(1783): 295–306.
+Barbour, J. (1999). The End of Time: The Next Revolution in Our Understanding of the Universe. London: Weidenfeld & Nicolson. (OUP USA edition 2000, subtitle The Next Revolution in Physics.)
+Rovelli, C. (1996). Relational Quantum Mechanics. International Journal of Theoretical Physics 35(8): 1637–1678.
+
+XII. Logic and Non-Human Minds
+
+Prior, A. N. (1957). Time and Modality. Oxford: Oxford University Press.
+Pnueli, A. (1977). The temporal logic of programs. Proceedings of FOCS 1977.
+Pratt, V. (1976). Semantical considerations on Floyd-Hoare logic. Proceedings of FOCS 1976.
+Harel, D., Kozen, D. & Tiuryn, J. (2000). Dynamic Logic. Cambridge, MA: MIT Press.
+Milner, R. (1980). A Calculus of Communicating Systems. Berlin: Springer (LNCS 92).
+Hoare, C. A. R. (1985). Communicating Sequential Processes. Englewood Cliffs, NJ: Prentice-Hall.
+Girard, J.-Y. (1987). Linear logic. Theoretical Computer Science 50(1): 1–102.
+Zadeh, L. A. (1965). Fuzzy sets. Information and Control 8(3): 338–353.
+Priest, G. (1979). The logic of paradox. Journal of Philosophical Logic 8(1): 219–241.
+Anderson, A. R. & Belnap, N. D. (1975). Entailment: The Logic of Relevance and Necessity, Vol. 1. Princeton: Princeton University Press.
+Barwise, J. & Perry, J. (1983). Situations and Attitudes. Cambridge, MA: MIT Press.
+Nagel, T. (1974). What Is It Like to Be a Bat? The Philosophical Review 83(4): 435–450.
+Uexküll, J. von (1909). Umwelt und Innenwelt der Tiere. Berlin: Julius Springer. (2nd ed. 1921.)
+Uexküll, J. von & Kriszat, G. (1934). Streifzüge durch die Umwelten von Tieren und Menschen: Ein Bilderbuch unsichtbarer Welten. Berlin: Julius Springer. English translation: A Foray into the Worlds of Animals and Humans, trans. J. D. O'Neil, University of Minnesota Press, 2010.
+Davidson, D. (1973/74). On the Very Idea of a Conceptual Scheme. Proceedings and Addresses of the American Philosophical Association 47: 5–20.
+Bach-y-Rita, P., Collins, C. C., Saunders, F. A., White, B. & Scadden, L. (1969). Vision Substitution by Tactile Image Projection. Nature 221(5184): 963–964.
+Nagel, S. K., Carl, C., Kringe, T., Märtin, R. & König, P. (2005). Beyond sensory substitution—learning the sixth sense. Journal of Neural Engineering 2(4): R13–R26. (The feelSpace north-sensing belt.)
+König, P. et al. (2016). Effects of Long-Term Use of Sensory Augmentation on the Brain and Body. PLOS ONE 11(12): e0166647.
+
+XIII. Philosophy of Perception (Analytic Tradition), Relational Ontology, and Constraint Logic
+
+Strawson, P. F. (1959). Individuals: An Essay in Descriptive Metaphysics. London: Methuen. (Material bodies as basic particulars, see Part I, chs. 1–2.)
+Burge, T. (2010). Origins of Objectivity. Oxford: Clarendon Press.
+Siegel, S. (2010). The Contents of Visual Experience. Oxford: Oxford University Press.
+Evans, G. (1982). The Varieties of Reference. Oxford: Clarendon Press. (Ed. and intro. John McDowell.)
+Campbell, J. (2002). Reference and Consciousness. Oxford: Clarendon Press.
+Helmholtz, H. von (1867). Handbuch der physiologischen Optik. Leipzig: Leopold Voss. (“Unbewusster Schluss,” unconscious inference; English translation: Treatise on Physiological Optics, trans. Southall, Optical Society of America, 1924–25.)
+Gregory, R. L. (1970). The Intelligent Eye. London: Weidenfeld & Nicolson.
+Benjamin, A. (2015). Towards a Relational Ontology: Philosophy's Other Possibility. Albany: SUNY Press. (A citable source for “relational ontology” as a recognized label.)
+Esfeld, M. (2003). Do Relations Require Underlying Intrinsic Properties? A Physical Argument for a Metaphysics of Relations. Metaphysica 4(1): 5–25.
+Tsang, E. P. K. (1993). Foundations of Constraint Satisfaction. London: Academic Press.
+Apt, K. R. (2003). Principles of Constraint Programming. Cambridge: Cambridge University Press.
+Leibniz, G. W. & Clarke, S. (1956). The Leibniz-Clarke Correspondence. Ed. H. G. Alexander. Manchester: Manchester University Press. (First published in 1717 by James Knapton; on relational space see Leibniz’s Third Letter, §4.)
+
+XIV. Encyclopedia Entries (Stanford Encyclopedia of Philosophy, plato.stanford.edu)
+
+“Embodied Cognition” (first version by Robert A. Wilson & Lucia Foglia, 2011; rewritten by Lawrence Shapiro & Shannon Spaulding, 2021+).
+“The Problem of Perception” (Tim Crane & Craig French).
+“The Contents of Perception” (Susanna Siegel).
+“Mental Representation” (David Pitt).
+“Process Philosophy” (Johanna Seibt).
+“Structural Realism” (James Ladyman).
+“Ernst Cassirer” (Michael Friedman); “Alfred North Whitehead” (Ronald Desmet & Andrew David Irvine); “Gilles Deleuze”; “Merleau-Ponty.”
+
+XV. Other References
+
+Deleuze, G. (1968). Différence et répétition. Paris: Presses Universitaires de France.
+Feyerabend, P. (1975). Against Method: Outline of an Anarchistic Theory of Knowledge. London: New Left Books.
+Fodor, J. A. (1974). Special sciences (or: The disunity of science as a working hypothesis). Synthese 28(2): 97–115.
+Gadamer, H.-G. (1960). Wahrheit und Methode: Grundzüge einer philosophischen Hermeneutik. Tübingen: J. C. B. Mohr.
+Kant, I. (1781/1787). Kritik der reinen Vernunft. Riga: Hartknoch.
+Kuhn, T. S. (1962). The Structure of Scientific Revolutions. Chicago: University of Chicago Press.
+Putnam, H. (1967). Psychological predicates. In W. H. Capitan & D. D. Merrill (eds.), Art, Mind, and Religion. Pittsburgh: University of Pittsburgh Press, 37–48.
+Quine, W. V. O. (1969). Ontological Relativity and Other Essays. New York: Columbia University Press.
+Smith, B. & Varzi, A. C. (2000). Fiat and bona fide boundaries. Philosophy and Phenomenological Research 60(2): 401–420.
