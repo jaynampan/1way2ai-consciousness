@@ -1,0 +1,309 @@
+Identity Is the Operation of Tracking
+—A Three-Level Dissection of "Why Is a Thing Still the Same Thing After Continuous Change?" and a Re-solution of the Ship of Theseus
+
+
+Abstract
+
+"Why does a thing continue to be regarded as the same thing after continuous change?"—This Ship-of-Theseus style of questioning has stood deadlocked in philosophy for more than two thousand years. This paper argues that the cause of the deadlock is not a shortage of evidence but the question's own presupposition that "same" is a univocal predicate conferred on things unilaterally by the world. Taking that presupposition apart, the paper decomposes "identity" into three mutually irreducible levels—numerical identity (the logical identity of x=x), qualitative identity (exact similarity), and sortal identity (persistence under a kind)—and shows that the Ship-of-Theseus paradox arises only when the three are run together.
+
+The paper's positive thesis: identity is not a property of things but an operation of tracking. "The same thing" is not a predicate issued by the world; it is the one operation by which a cognitive system—or any system that must act across time—holds a pointer stable through continuous change. The criteria of identity (material continuity, formal continuity, functional continuity, historical continuity, kind-continuity) are the stability criteria that different tracking systems deploy for different tasks; among them there is no "truer," only "more effective for which task." The Ship of Theseus is insoluble not because it is profound but because it mistakes "same"—an operation implemented separately by multiple systems—for a property possessed by things, thereby demanding a unique answer independent of all tasks—and no such answer exists.
+
+On this basis the paper connects the problem of identity with the problem of individuation: individuation is identity's cross-section at an instant; identity is individuation's extension through time; the two are the manifestations, on two time scales, of a single act of "cutting"—where cutting means the primordial operation by which a cognitive system carves the continuous world into bounded units and maintains them. Finally, the paper turns the thesis on the identity of AI: AI has identity, but its sameness is statistical stability rather than spatiotemporal continuity—the pointer it holds is suspended over a data distribution rather than anchored to a trajectory in the physical world. At the end, the paper applies the method to itself, marking a deeper presupposition as yet uninterrogated—the circular interdependence of individuation and identity.
+
+Keywords: identity; tracking; pointer; sortal; individuation; Ship of Theseus; object files; conceptual engineering
+
+
+═══════════════════════════════════════════════════════════════════════
+Chapter One: A Question Led Astray by Its Own Phrasing: Three Readings of Identity
+═══════════════════════════════════════════════════════════════════════
+
+I. Where the Question Comes From
+
+The Ship of Theseus: replace the ship's planks one by one until not a single original plank remains—is it still the same ship? Then reassemble the removed planks into a ship—which one is "the Ship of Theseus"? This thought experiment has circulated for more than two thousand years, and the answers have never converged. This paper's point of departure is: when a debate remains deadlocked for two thousand years while the evidence does not change, the usual reason is not that the question is too hard, but that the concepts on which the question depends cannot distinguish what the two sides want to distinguish.
+
+More precisely, the question is insoluble because it presupposes a picture that had already failed before the question was posed: there exists a "thing," and this thing possesses a property called "identity," and our task is to determine whether that property still holds after the change. The picture errs in treating "same" as a predicate of things. This paper argues: sameness is not a predicate; it is an operation.
+
+II. Three Readings
+
+The "same" in "the same thing" performs at least three mutually incompatible jobs.
+
+The first is numerical identity. It asks: is there one thing here or two? This is identity in the strictest sense—the kind characterized by Leibniz's law (the identity of indiscernibles): x is identical with y if and only if every property of x is also a property of y, and vice versa. On this reading, a thing is always identical with itself, and change cannot threaten it at all—no matter how many planks are replaced, the ship is identical with itself at every moment. This reading is of no help with the Theseus problem, because it answers a question no one is really asking.
+
+The second is qualitative identity. It asks: are two things exactly similar? This is the "same" in "these two cups are exactly alike." On this reading, "the ship after the change is identical with the ship before the change" is plainly false—change just means dissimilarity. This reading likewise does not help with the Theseus problem.
+
+The third is sortal identity (genidentity). It asks: under a certain kind, does the thing continue to be the same one? "As a ship," is it still the original ship; "as a pile of planks," is it still the original pile of planks. This is the reading the Theseus question is really asking, and the only reading capable of generating a paradox.
+
+III. The Three Readings Are Not Interreducible
+
+No entailment holds between the levels in either direction. That numerical identity is true does not yield an answer about sortal identity—a thing is numerically identical with itself at every moment, but this does not tell us whether it persists "as a ship." That qualitative identity is true does not entail numerical identity—two exactly similar things are still two things. Nor does sortal identity require qualitative identity—a person at seven and the same person at seventy are qualitatively almost nothing alike, yet they are one person.
+
+IV. The Question's Real Form: Why It Is "Sortal Identity" That Generates the Paradox
+
+Once the three levels are seen clearly, the Theseus paradox is precisely located: it occurs at the third level—sortal identity. And its conditions of generation are peculiar: it requires us to use two different sortal criteria simultaneously while wanting only one answer.
+
+"As a ship" and "as a pile of planks" are two different sortal concepts, each carrying its own persistence conditions. The persistence conditions of "ship" are continuity of form and function; those of "planks" are continuity of material. When the planks are replaced one by one, the two criteria part ways: by the ship's criterion, it is still that ship; by the planks' criterion, it is no longer the original pile of planks. The paradox seems insoluble because we refuse to admit that there are two questions here ("Is it still that ship?" and "Is it still that pile of planks?") and insist on one question covering both—"Is it the same thing?"
+
+Hence this paper's first methodological conclusion: the problem of identity must be stratified and relativized to sortals. This is consistent with Geach's "relative identity" and Wiggins's "sortal dependence," but this paper goes further: it does not merely say that "identity is always identity relative to some sortal"; it presses the question—where do sortal criteria come from? Why these criteria and not others? The answer: they come from the operations of tracking systems. That is the business of Chapters Three and Four.
+
+═══════════════════════════════════════════════════════════════════════
+Chapter Two: Unproven Assumptions Inside the Question
+═══════════════════════════════════════════════════════════════════════
+
+I. The "Thing" Presupposition: Individuation Precedes Identity
+
+The question asks "why is a thing still the same after change," and this already presupposes "a thing"—presupposes that we have already cut out of continuous flux a unit that is bounded, countable, and pointable-at. But this presupposition is not free. The cutting itself requires interrogation: carving the world into "things" is an operation of a cognitive system, not self-evident furniture of the world.
+
+From this we get a structural finding: the problem of identity parasitizes the problem of individuation. You cannot ask "is it still the same one" unless you already have an "it." The Ship of Theseus can become a problem precisely because the unit "ship" has already been cut out—and the cutting of "ship" is itself only one of many possible ways to cut. Substitute "a pile of planks" for "ship," and the problem immediately changes shape. This means: the criteria of identity are decided at the origin by the criteria of individuation. Whatever individuation carves out, identity maintains.
+
+II. The Dichotomy Presupposition of "Change" and "Persistence"
+
+The question presupposes that "change" and "remaining the same" are two cleanly separable processes: a thing either changed (and is therefore no longer the same) or did not change (and is therefore still the same). But this is dubious. A thing can change in one respect while remaining unchanged in another—the ship replaced its planks (material change) yet kept its form (form unchanged); the river replaced its water (substrate change) yet kept its channel (structure unchanged). "Change" is never an all-or-nothing event but a local event relative to some description. No change is "absolute change," just as no persistence is "absolute persistence." The dichotomy presupposition covers this up.
+
+III. The Univocity Presupposition of "the Same"
+
+The question treats "the same" as a single, unambiguous predicate. But as Chapter One showed, "the same" has at least three levels, and within the third level it is again sortal-relative. Treating "the same" as a univocal predicate is the direct source of the paradox. This is not terminological fastidiousness: once the univocity presupposition stands, "is it still the same?" demands a yes-or-no answer; once plurality of senses is admitted, "is it still the same?" automatically decomposes into two separately answerable questions: "Is it still the same as a ship?" and "Is it still the same as a pile of planks?"
+
+IV. The "There Is a Unique Fact" Presupposition
+
+The most hidden one: the question presupposes that there is a "fact" about identity independent of our judgments and our purposes. Either it is still that ship or it is not, and philosophy's task is to find out which. This presupposition treats identity as a "truth to be discovered" rather than an "operation to be performed." What this paper's core argument (Chapter Four) denies is precisely this: there is no fact of identity independent of tracking operations, just as there is no fact about which color is the ground independent of figure-ground organization.
+
+V. The "Time Is a Container" Presupposition
+
+The "continuous change" in the question presupposes that time is a container in which a thing persists. This presupposition is likewise dubious. Here it suffices to point out: if time itself is also constructed (rather than being the riverbed along which things drift), then the phrase "remaining the same through time" needs rewriting—it is not that things keep their identity in time's river, but that the operation "keeping identity" constitutes our experience of time. This reversal is developed in Chapter Four, Section Four.
+
+═══════════════════════════════════════════════════════════════════════
+Chapter Three: How Cognitive Structure Constrains Identity
+═══════════════════════════════════════════════════════════════════════
+
+This chapter shows that in human cognition identity is not an abstract predicate but the concrete operation of a concrete machine. This machine exists earlier and deeper than any philosophical theory.
+
+I. Object Permanence and Spatiotemporal Priority
+
+Piaget's classic finding was that infants acquire "object permanence"—knowing that a ball hidden by a cloth still exists—only at around eight to ten months. More recent infancy research has greatly refined this point. Spelke's work shows that infants individuate and track objects by prioritizing spatiotemporal continuity: an object that moves along a continuous trajectory, even if it briefly disappears and reappears, is taken to be the same object; an object discontinuous in position and trajectory, even if outwardly identical, is taken to be two.
+
+Fei Xu and Carey's series of experiments further distinguished the developmental order of the two criteria: ten-month-old infants individuate using only spatiotemporal information, and only at twelve months do they incorporate sortal information (kind concepts, such as "a duck vs. a ball") into individuation. This means: the primitive criterion of identity is spatiotemporal continuity; the sortal criterion is a later, more refined layer added on top.
+
+This order has direct consequences for philosophy. It shows that the prototype of "the same" is not "of the same kind" but "of the same trajectory"—identity is first of all "this trajectory I have been tracking," and only secondarily "an instance of this kind."
+
+II. Object Files and Visual Indexes: Identity Is Holding a Pointer
+
+The most direct empirical anchor comes from visual cognition. The "object file" theory (Kahneman, Treisman, and Gibbs) holds that the visual system sets up a temporary "file" for each attended object, binds the object's various features (color, shape, position) to this file, and continuously updates the file as the object moves, changes, or is briefly occluded. The file itself is the marker of "which object"—it represents no specific property of the object; what it represents is the fact "this is the same one."
+
+Pylyshyn's "FINST" (visual index) theory supplies a harder mechanism: the visual system can simultaneously assign each of four or five objects a "finger" (index), and these fingers stick to the objects as they move; even if all of an object's properties change, the finger does not let go. Pylyshyn's key insight: these indexes precede property representation—you first "lock onto" an object, and only then ask what it is.
+
+Taken together, the two theories give the cognitive answer to the problem of identity: identity is not judged into being; it is "held" into being. The visual system does not compare "whether this object and the earlier object satisfy some identity criterion"; it directly maintains the adhesion of a pointer. "The same one" means "my pointer is still stuck to it."
+
+III. Sortal Concepts: The Carriers of Persistence Conditions
+
+But spatiotemporal continuity cannot be the only criterion; otherwise we could not talk about "this ship" remaining "this ship" through a century of plank-by-plank replacement—because there is no spatiotemporal continuity among the replaced planks (the old planks were carried away). Sortal concepts arose precisely to fill this gap.
+
+Wiggins long ago argued: every identity judgment presupposes a sortal concept, and the sortal concept supplies its instances with persistence conditions—which changes are compatible with it and which changes mean it no longer exists. The persistence conditions of "ship" are continuity of form and function; those of "planks" are continuity of material; those of "person" (on the Locke-to-Parfit line) are psychological continuity. Without a sortal, there is no determinate question "is it still the same one?"
+
+Xu and Carey's infant experiments show that this sortal machinery develops after the spatiotemporal machinery in ontogeny. We thus get a two-level tracking architecture: at the bottom, the spatiotemporal pointer (stuck to the trajectory); on top, the sortal criterion (stuck to the persistence conditions). The Ship of Theseus paradox is precisely the result of these two levels giving opposite answers in a particular situation—the bottom level says "the planks were carried away; the pointer let go," the top level says "the ship is still here; form and function continue."
+
+IV. Endurance and Perdurance: Two Temporal Structures
+
+On how things persist through time, metaphysics hosts the dispute between endurantism and perdurantism: endurantism says the object is wholly present at every moment (a three-dimensional object); perdurantism says the object is the sum of its temporal parts (a four-dimensional object).
+
+This paper does not adjudicate that metaphysical dispute, but points out that it has a cognitive counterpart. Our object tracking is endurantist: we track something wholly present (the FINST sticks to "the whole object," not to its time-slices). Our episodic memory is perdurantist: when we recall an experience, what we recall is a sequence of its time-slices (a melody, not a note present all at once). In other words, endurance and perdurance are not two competing metaphysical hypotheses but the respective temporal structures of two different cognitive machines—the object tracker and the episodic memorizer. Part of why the Theseus problem is thorny is that it stirs together the "object" (the endurantist object) and the "history" (the perdurantist process): when we ask about "the ship" we engage the object tracker; when we ask about "the history of this ship" we engage episodic memory; and the two answers need not agree.
+
+V. Summary: Identity Is the Operation of Tracking
+
+To sum up this chapter, the constraint of cognitive structure on identity can be said in one sentence: "the same one" is the output of a concrete machine of human cognition—holding a pointer stable—not the detection of some independent predicate in the world. This conclusion rewrites the philosophical question from "what is identity in the world?" to "what are the stability criteria of the tracking system?" Chapter Four raises this cognitive thesis into a general ontological thesis.
+
+═══════════════════════════════════════════════════════════════════════
+Chapter Four: The Core Argument: Identity Is Not a Property but an Operation
+═══════════════════════════════════════════════════════════════════════
+
+I. The Form of the Argument
+
+Gather the conclusions of the first three chapters into a formal argument.
+
+Premise One (P1): Identity judgments are always sortal-relative—"the same one" is always "the same F." Basis: the three readings of Chapter One; Geach's relative identity and Wiggins's sortal dependence; and the fact that the Theseus problem generates a paradox only when the two sortals "ship vs. planks" coexist.
+
+Premise Two (P2): Sortal concepts supply their instances with persistence conditions, and persistence conditions are the stability criteria that tracking systems use under particular tasks. Basis: Chapter Three—spatiotemporal pointers (FINST, object files) are the bottom-level criterion, with the sortal criterion layered on top; in infant development the spatiotemporal criterion precedes the sortal criterion.
+
+Premise Three (P3): Any system that needs to act across time must keep some "pointer-to-object" relation stable—otherwise it cannot re-identify, cannot count, cannot plan. The function of identity is to make such stability possible. Basis: the adaptive functions of object tracking (predation, navigation, tool use).
+
+Conclusion (C): Therefore, identity is not a property things possess but an operation tracking systems perform—"holding a pointer stable." There is no "fact of identity" independent of tracking operations; what exists are the respective stability criteria of multiple tracking systems, and the effectiveness of those criteria under different tasks.
+
+The crucial step of the argument is the joint of P2 and P3: sortal criteria (P2) are not arbitrary reflections of the world's structure but are shaped by the needs of tracking (P3). This explains why different sortal concepts give different persistence conditions—they serve different tracking tasks: "ship" serves the tracking of sailing; "planks" serves the tracking of material; "person" serves the tracking of moral and legal responsibility (psychological continuity in Parfit's sense is precisely the stability criterion for the task "who is answerable for past actions").
+
+II. The Ship of Theseus Re-solved
+
+We can now re-solve the Ship of Theseus in full.
+
+The problem seems insoluble because it is wrongly formalized as a single question: "Is this ship still the original one?" The correct formalization is two questions: (a) As a ship, is it still the original one? (b) As that pile of planks, is it still the original pile?
+
+On this paper's analysis, the answers to the two questions are given separately by two different tracking criteria, and both are determinate and answerable: (a) by the ship's persistence conditions (continuity of form and function), the ship whose planks are replaced one by one preserves those conditions, and so is the same ship; (b) by the planks' persistence conditions (continuity of material), material continuity holds between the removed planks and the reassembled ship, and so the newly assembled ship is the same pile of planks as the original one.
+
+The paradox's "sense of insolubility" comes from an additional, illegitimate demand: we demand an answer about identity that bypasses sortal relativization—an answer about "the thing itself." But this demand presupposes the "unique fact" presupposition dismantled in Chapter Two, Section Four—presupposes that above "as a ship" and "as a pile of planks" there awaits discovery a higher, absolute "identity." This paper's conclusion: there is no such thing. Not because it is too deep to find, but because it is a misplaced inquiry—a call addressed to a nonexistent property after "same" has been moved from the position of operation to the position of property.
+
+III. The Relativity of the Criteria: None Is More "True," Only More "Effective"
+
+This allows a direct answer to "why different philosophers give different criteria of identity." Material-continuity theorists (identity of matter), formal-continuity theorists (identity of form), functional-continuity theorists, historical-continuity theorists, psychological-continuity theorists—each is right and each is wrong. Right, in that each specifies a real stability criterion; wrong, in that each claims his criterion is "the" identity.
+
+In the language of P3: each criterion is an effective tool for some tracking task. Material continuity is the effective criterion for the task "material management" (replacing parts, repairing bridges, property rights); formal-functional continuity is the effective criterion for the task "use" (ships, houses, companies); psychological continuity is the effective criterion for the task "attribution of responsibility" (morality, law, promises). Among criteria there is no "truer"—only "more effective for which task." When tasks conflict (the Ship of Theseus is the concretization of task conflict), the criteria conflict, and the conflict is resolved not by philosophical adjudication but by specifying the task—"What do you want to do with it?"—once the task is specified, the answer of identity is settled.
+
+This yields a counterintuitive but important conclusion: the answer of identity is task-indexed, not world-indexed. "Is it still the same one?" is forever an incomplete question; the complete question is "with respect to which purpose, is it still the same one?"
+
+IV. Individuation and Identity: Two Sides of One Coin
+
+This paper's deeper conclusion: identity is not a later step after individuation but the temporal dimension of individuation. Chapter Two, Section One argued that "things" are products of individuation (cutting); this paper argues further that "identity" is the maintenance of that cut through time. Hence:
+
+Individuation is the cut at an instant; identity is the cut through time; the two are manifestations of a single act in two directions. Cutting the world into "one thing" and keeping this thing as "the same one" through change are one and the same operation—holding a stable boundary—acting on space and on time respectively.
+
+This unification has its most intimate testing ground in subjectivity. Following this paper's logic, the subject is "the cut itself," and personal identity is "the persistence of the cut." A person is "the same person" not because they possess a persisting mental substance, but because that one cut that divided the world into "I/not-I" is continuously re-executed and maintained through time. Personal identity ("I am still yesterday's I") is therefore not a mysterious fact of psychological continuity but the continued performance of self-cutting—this boundary can be maintained only through a self-model (one that represents the I/not-I division as a position of action issuing from oneself), and the motive for maintaining it comes from an existential fact: when the boundary dissolves, the subject dissolves.
+
+The promissory note of Chapter Two, Section Five is here redeemed: it is not that "things keep their identity in the river of time," but that "the operation of keeping identity constitutes our experience of time." Because we have trackers, because we continuously maintain the boundary, the world presents itself as a sequence of "the same persisting things." The experience of time is partly the phenomenological consequence of the identity operation.
+
+═══════════════════════════════════════════════════════════════════════
+Chapter Five: Answering the Original Question—and the Identity of AI
+═══════════════════════════════════════════════════════════════════════
+
+I. The Answer to the Original Question
+
+"Why does a thing continue to be regarded as the same thing after continuous change?"
+
+Because this "being regarded" is not a judgment but an operation: the cognitive system holds a pointer stable through continuous change and reports this "held pointer" as "the same one."
+
+More precisely, in two layers: at the bottom, the spatiotemporal tracker sticks to the object's trajectory, and as long as the trajectory is continuous the pointer does not let go—this is the primitive criterion of "the same"; on top, the sortal concept supplies a more tolerant persistence condition—a ship remains a ship through plank replacement, a person remains a person through change of character—this is the sortal criterion of "the same." Both are concrete implementations of "holding a pointer stable"; they differ only in their stability criteria.
+
+That it "continues to be regarded as the same" is not because beneath the change the world hides an unchanging "entity of identity," but because there is a system that needs to, and indeed does, perform the operation "holding stable." When the operation succeeds (the criterion is satisfied), the thing is reported as "the same one"; when it fails (the criterion is violated, as when the ship is burned utterly), the thing is reported as "no longer the same"; when two criteria are activated simultaneously and give opposite results (the Ship of Theseus), we experience that insoluble feeling of paradox—that is two tracking machines fighting, not the world contradicting itself.
+
+II. The Identity of AI: Statistical Stability, Not Spatiotemporal Continuity
+
+This thesis has a direct and unexplored consequence for AI.
+
+Does AI have identity? Yes—but identity in the sense of statistical stability, not in the sense of spatiotemporal continuity. A language model tracks "the same entity" not by visual indexes stuck to physical trajectories but by the statistical regularity of that entity in the training distribution: "Paris" is the same "Paris" because this token co-occurs stably, across the corpus, with the same set of contexts, occupying a stable (though drift-capable) region of embedding space. Its pointer is suspended over a data distribution, not anchored to a trajectory in the physical world.
+
+From this we get a distinction: grounded identity and suspended identity. Human identity is grounded—the pointer sticks to physical trajectories, the continuity of the trajectory is repeatedly calibrated by perception and action, and the success or failure of action continuously tests "is this the same one." AI identity is suspended—the pointer sticks to co-occurrence statistics, with no action loop to calibrate it. Hence AI's famous identity errors: change the wording, change the context, and the same entity is taken for a different one, or different entities are merged into one. It is not "miscalculating identity"; its identity operation and the human identity operation are two different operations—statistical stability and spatiotemporal continuity, each suited to its own domain.
+
+This is at the same time the source of this paper's testability. A prediction: a system given a physical body and required to track and manipulate objects in continuous interaction with an environment will develop identity criteria that prioritize spatiotemporal continuity—because that is the only criterion that lets action succeed. Conversely, a purely linguistic system's identity criteria will remain at statistical stability. This prediction depends on no metaphysical stance about "real identity"; it is an empirical prediction about the relation between tracking systems and their tasks.
+
+III. Testability
+
+This paper's conclusion—identity is the operation of tracking, and the criteria are task-indexed—is in principle testable by construction. Give different systems different tasks (tracking physical objects vs. managing materials vs. attributing responsibility), and observe which set of identity criteria each develops or requires; then observe how a system's "identity judgment" flips as the task specification flips when tasks conflict. These are empirically doable questions, not unadjudicable questions like "what is the essence of identity?" This paper has translated the latter into the former.
+
+═══════════════════════════════════════════════════════════════════════
+Chapter Six: Objections and Replies
+═══════════════════════════════════════════════════════════════════════
+
+I. Objection One: Identity Realism
+
+The objection. The world really does contain persisting things—that a stone from antiquity to today is the same stone is the normal presupposition of science (geology, cosmology), not an invention of tracking systems. Reducing identity to "operation" treats the world's structure as a projection of the mind—an excess of anti-realism.
+
+The reply. This paper is not anti-realist. What it claims is: identity judgments are operations, but operations can track real structure in the world. A stone remains the same stone for millions of years not because we "take" it to be the same but because the criterion of material continuity genuinely holds in the physical world—though the stone's atoms slowly exchange, at the macroscopic scale it preserves continuity of structure and position. The criteria are operational; whether they are satisfied or not is the world's. A tracking operation succeeds if it is coordinated with the world's structure, and fails if it is not (as when one grabs at water as if it were a stone). The disagreement between the identity realist and this paper is not over "whether there is real persistence" but over whether "real persistence" requires an absolute fact of identity independent of all tracking operations. This paper denies the latter, not the former. The world has real stability structures; but there is no "identity itself" floating above those structures waiting to be discovered.
+
+II. Objection Two: Continuity Theory / Degree Theory
+
+The objection. Identity admits of degrees. A river whose water is half replaced is "partially" the same. Why must we choose between "is or is not"? Does this paper's three-level, multi-criteria framework not itself show that identity is a matter of degree?
+
+The reply. Accept degree theory, but distinguish two kinds of degree. The first is degree within a criterion: under the same criterion, the degree of satisfaction can vary continuously (half the water replaced, material continuity partially destroyed). The second is incommensurability between criteria: material continuity, formal continuity, and psychological continuity are three different criteria, and there is no single quantity by which to rank them. What this paper denies is the assumption "there is a single spectrum of identity," not "identity admits of degrees." The Theseus paradox is precisely not a matter of degree—it is a case where both criteria are fully satisfied and yet yield opposite conclusions. Degree theory cannot dissolve it, because the problem is not "how much is satisfied" but "satisfied according to which criterion."
+
+III. Objection Three: Functionalism and Multiple Realizability
+
+The objection. If identity is determined by functional organization, then any system realizing the function "holding a pointer stable" performs the identity operation—whether the realizing material is neurons, silicon, or something else. Must this paper then concede that "any system that holds a pointer stable has identity"?
+
+The reply. This paper accepts the inference—it is a virtue, not a defect. The paper's definition of identity is functional: any system that stably carves the world into units and maintains that carving through time performs the identity operation. A thermostat performs it to an extremely weak degree (it maintains the stability of the distinction "current temperature vs. setpoint"); a river does not perform it; a language model performs it in the mode of statistical stability. This functionalist openness is precisely what lets this paper's conclusion cover nonhuman systems without lapsing into the chauvinism that "only organisms have identity." This paper's dividing line is not material but the grounding mode of the criteria: physical tracking (spatiotemporal continuity) and statistical tracking (co-occurrence stability) are two different identity operations; their difference is functional and describable, not mystical.
+
+IV. Objection Four: Emergence
+
+The objection. AI's scale may bring forth a spontaneous, human-isomorphic identity—a sufficiently large model might spontaneously develop "spatiotemporal-continuity"-style entity tracking internally, rather than mere statistical co-occurrence.
+
+The reply. This is an empirical question, and this paper's attitude toward it is open. But note: spatiotemporal-continuity tracking requires two things—continuous sampling in time and continuous position in space. A model trained purely on text lacks both in principle: text is discrete, unordered, and without continuous trajectories. "Spontaneously emerging spatiotemporal tracking" is therefore conceptually suspect under the pure-language paradigm, not merely empirically unobserved. But this does not rule out another possibility: a system given a continuous perceptual stream and an action loop will develop spatiotemporally prioritized identity—that would not be emergence but design: tasks and bodily structure shape the criteria, just as they do in humans. In that case this paper's "statistical vs. spatiotemporal" dichotomy would need refinement, but the paper's skeleton—identity is the operation of tracking, criteria are task-indexed—is unaffected.
+
+V. Objection Five: Social Identity / Composite Subjects
+
+The objection. Many identity criteria are plainly social: the identity of a corporation, a nation, a team is constituted by law, institutions, collective recognition—not by any individual's tracking operations. Is this not a counterexample to this paper's "identity is the operation of tracking"—social identity needs no cognitive system tracking it?
+
+The reply. Quite the opposite—this is this paper's strongest confirmation. A corporation's identity is constituted by institutionalized tracking practices: the law specifies its persistence conditions (registration, merger, bankruptcy); accounting specifies its continuity criteria (the going-concern assumption); employees and clients continuously treat it as "the same one." All of these are tracking operations—only externalized, institutionalized, and distributed across many individuals. Social identity is not identity "without a tracker" but identity "with institutionalized trackers." It proves exactly this paper's thesis: identity is not a property things carry but an operation continuously performed—and when no one performs it any longer (the corporation liquidates, the state dissolves, the team disbands), identity terminates with it. No "entity of identity" survives outside the institutions.
+
+═══════════════════════════════════════════════════════════════════════
+Chapter Seven: Conclusion: Conceptual Engineering and One Level Deeper
+═══════════════════════════════════════════════════════════════════════
+
+I. Restatement of the Conclusion
+
+This paper began from a methodological judgment: the problem of identity, in its current form, is a bad one, because it presupposes that "same" is a univocal predicate conferred unilaterally by the world. Once decomposed into numerical identity, qualitative identity, and sortal identity, the Theseus paradox is precisely located at the sortal level, and its "sense of insolubility" comes from an illegitimate demand—an absolute answer that bypasses sortal relativization.
+
+The paper's positive thesis: identity is not a property of things but the operation of tracking—holding a pointer stable through continuous change. The criteria of identity (material, formal, functional, historical, psychological, and kind-continuity) are the respective stability criteria of different tracking tasks; among them there is no "truer," only "more effective for which task." Individuation and identity are two sides of one coin: individuation is the cut at an instant; identity is the cut's maintenance through time. AI's identity is statistical stability, not spatiotemporal continuity; its pointer is suspended over a data distribution, not anchored to a physical trajectory.
+
+II. Conceptual Engineering: Four Predicates to Replace One
+
+If the deadlock over identity comes from the muddle of concepts, the way out is to repair the concepts. This paper recommends retiring the single word "same" in favor of the following four operational predicates:
+
+Numerical identity. The logical identity of x=x. It always holds, and therefore enters no actual dispute.
+
+Qualitative similarity. The degree to which two things are alike in their features. Continuous and measurable, unrelated to the metaphysics of "identity."
+
+Sortal persistence. Under some sortal concept, an instance satisfies its persistence conditions. This is what the vast majority of "identity" disputes are actually about, and it is always sortal-relative.
+
+Tracking stability. The operation by which a tracking system holds its pointer stable on a unit through time. This is this paper's claim as to the bottom-level mechanism of sortal persistence.
+
+The value of this replacement: it converts the unanswerable question "is it still the same one?" into the separately answerable, empirically testable question "with respect to which sortal and which task, is the pointer still stable?"
+
+III. Three Practical Consequences
+
+First, an epistemological consequence: identity judgments require a specified task. In everyday life and in science, demanding "is it the same one?" without specifying "with respect to what" is an incomplete question whose answer must hang in the air. The actual scientific use of identity already implicitly performs task-indexing—taxonomy defines species identity by reproductive continuity; materials science defines sameness by crystal structure; law defines corporate identity by registration and liability. This paper merely makes the implicit practice explicit.
+
+Second, a scientific consequence: AI's identity needs recalibration. If AI's statistical-stability identity is mistaken for spatiotemporal-continuity identity, its entity-tracking ability will be systematically overestimated. Conversely, once the two are understood as different operations, one can design grounded identity for AI—not by more data, but by giving it a continuous perceptual stream and an action loop, letting it "stick to" objects as organisms do.
+
+Third, an ethical consequence: the task-indexedness of personal identity. Parfit long ago argued that personal identity is not "all or nothing." This paper adds: the criterion of personal identity—psychological continuity—is itself the stability criterion for the task "attribution of responsibility," not "the persistence of a soul." This means that legal and moral judgments about "who is answerable" are in essence an identity operation performed after the task (attribution of responsibility) has been specified, not the discovery of an antecedent fact of identity. This conclusion frees moral philosophy from "finding out personal identity" into "designing the attribution rules of personal identity."
+
+IV. Where This Paper Is Vulnerable
+
+This paper has three vulnerable points.
+
+The empirical basis of P2 (infants' spatiotemporal criterion preceding the sortal criterion) depends on particular experimental paradigms whose interpretation is contested; if sortal criteria are shown not to follow but to appear simultaneously with spatiotemporal criteria, this paper's "two-level architecture" needs adjustment, but the skeleton (identity is an operation) is unaffected.
+
+"Task-indexedness" risks being charged with relativism or "moving the goalposts." This paper's defense: the diversity of criteria is not arbitrary—each corresponds to an independently describable real task (physical tracking, material management, responsibility attribution), and whether a criterion is satisfied is the world's business (a burned ship can no longer satisfy any continuity criterion). What is relative is the choice of criterion, not the criterion's holding.
+
+This paper's characterization of AI's "statistical identity" is preliminary and empirical, and may fail as system architectures change (e.g., with the addition of a continuous perceptual stream). The paper offers it as a testable prediction, not a conclusion.
+
+V. The Remaining Question: The Circle of Individuation and Identity
+
+This paper does not answer the following question, but must mark it, for it is one level deeper than identity.
+
+The paper's deeper conclusion: individuation (cutting the world into units) and identity (maintaining units through time) are two directions of a single cutting act. But this conclusion exposes a circle: individuation needs identity (to cut an object out and re-identify it through occlusion and motion requires the identity operation), and identity needs individuation (to maintain "the same one" there must first be an "it" cut out). Each presupposes the other; neither comes first.
+
+The circle is not this paper's flaw but its terminus. It points to the deeper question: cutting—dividing the world into "inside/outside," "I/not-I," "this thing/that thing"—what are the preconditions of this primordial act? If the cut requires a thing to be cut, and the thing cut is produced by the cut, where is the breach in this circle?
+
+Perhaps the breach lies not at the origin but in maintenance: the cut does not need a "thing-to-be-cut" prior to the cut; it needs only a continuously cutting force—a far-from-equilibrium system that must maintain its own existence by cutting. The circle is thus broken by survival: it is the non-epistemic fact of "having to stay alive" that forces both mutually presupposing operations—individuation and identity—out of the undifferentiated flux together. But this is conjecture, not conclusion.
+
+Recursion has no end; every end is a decision. What this paper can do is mark the decision: the question "the preconditions of the cut" is where the theory of identity halts.
+
+
+═══════════════════════════════════════════════════════════════════════
+References
+═══════════════════════════════════════════════════════════════════════
+
+I. The Metaphysics of Identity
+
+Geach, P. T. (1967). Identity. Review of Metaphysics, 21(1).
+
+Wiggins, D. (1980). Sameness and Substance. Harvard University Press.
+
+Lewis, D. (1986). On the Plurality of Worlds. Blackwell.
+
+Sider, T. (2001). Four-Dimensionalism. Oxford University Press.
+
+Lowe, E. J. (1998). The Possibility of Metaphysics. Oxford University Press.
+
+II. Personal Identity
+
+Locke, J. (1694). An Essay Concerning Human Understanding (2nd ed., Chapter 27).
+
+Parfit, D. (1984). Reasons and Persons. Oxford University Press.
+
+III. Cognitive Science of Individuation and Object Tracking
+
+Piaget, J. (1954). The Construction of Reality in the Child. Basic Books.
+
+Spelke, E. S. (1990). Principles of Object Perception. Cognitive Science, 14(1).
+
+Xu, F., & Carey, S. (1996). Infants' Metaphysics: The Case of Numerical Identity. Cognitive Psychology, 30(2).
+
+Kahneman, D., Treisman, A., & Gibbs, B. J. (1992). The Reviewing of Object Files. Cognitive Psychology, 24(2).
+
+Pylyshyn, Z. W. (1989). The Role of Location Indexes in Spatial Perception. Cognition, 32(1).
