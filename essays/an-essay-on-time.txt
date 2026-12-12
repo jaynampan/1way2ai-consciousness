@@ -1,0 +1,320 @@
+A Stretch of Time, Asking About Time
+—On the "Now" as a State-Making Operation
+
+Abstract
+
+Two questions about time — "Must time be linear and continuous?" and "If I were not human, what would time be like for me, and how would it shape my view of the world?" — appear to divide their labor, one asking about the world and the other about the subject; in fact they disclose each other. The bundle of properties in the first question — "linear, continuous, flowing, directed, with a now" — is precisely the temporal output of the subject called "human" in the second question. This paper argues that this bundle of properties is neither the intrinsic structure of the world nor an a priori form of the mind, but the output of a finite acting system performing a "state-making" operation — freezing a stretch of process into "things being thus-and-so" so as to act and predict from it, and re-doing the freeze when prediction fails. The "now" is the most recent freeze; "flow" is the phenomenological projection of freeze-updating within predictive processing; "direction" is given by record asymmetry and has a thermodynamic ground; "continuity" is the smoothing of discrete sampling; "linearity" is the seriality of serial action loops. The "must" of the first question thereby dissolves into three layers — world-side, experience-side, and model-side — each with its own answer; the second question is identified as a transformation of the questioner rather than a change of input. The paper then demonstrates the thesis's testability through a constructibility program (the construction of heterogeneous freezing systems, distributed logical clocks, and comparative study of species' temporal windows), and in its stress tests honestly handles the circular residue of the flow explanation together with the three-fold challenges from Kant, Bergson, and McTaggart. The paper does not eliminate time: it does not reduce temporal order to something non-temporal; it explains only how temporal experience is manufactured by a system inside the world — and why this manufacturing enterprise necessarily cannot be fully seen by itself.
+
+Keywords: time; the now; temporal consciousness; state-making; freezing; predictive processing; record asymmetry; the A-series and the B-series; the thermodynamic arrow; constructibility
+
+
+Chapter One. Introduction: Two Questions and Their Mutual Disclosure
+
+1. The two questions
+
+The two given questions are: first, must time be linear and continuous? Second, if I were not human, what would time be like for me, and how would it shape my view of the world?
+
+They appear to divide their labor cleanly: the former asks the shape of the world, the latter asks the experience of a subject. But a check of their grammar reveals that they are not independent — the first question already contains the second question's answer, and the second already contains the first question's premises. This mutual disclosure is the point of departure for the whole paper.
+
+2. The grammar of the first question
+
+"Must time be linear and continuous?" presupposes at least four things. First, that "time" is singular: as if there were one unified, univocal thing called time whose properties could be interrogated wholesale. Yet the physical parameter t, thermodynamic gradients, biological clocks, subjective duration, narrative order, and computational step counts are all things called "time," and they do not obviously coincide. "Time" is a federal word, not a monolith. Second, that linearity and continuity are bundled together. Linearity is a property of order (total order, no branching, no cycles); continuity is a topological property (no gaps, dense); the two are logically independent: discrete time can be linear (step counts), continuous time can branch (trees), and cyclical time is locally linear but globally closed. They are bundled into a single question — "must it be so?" — only because they always co-occur in human experience; but "always co-occurring" is precisely what needs explaining, not what may be presupposed. Third, that time is something "with a shape": like a line, of which one can ask whether it is straight or broken. This already assumes a picture that containers and geometrizes time. Fourth, that the modality of "must" has a ground: necessity relative to what — logic, physics, or cognitive structure? The three kinds of necessity have different answers and different evidence, and must not be asked in one breath.
+
+3. The grammar of the second question
+
+"If I were not human, what would time be like for me?" presupposes three things. First, that there is a "time for me" — a subjective time distinct from physical time. Second, that "I" can morph across species and still be "I": the subject remains constant in the counterfactual. Third, that time is one input among many shaping a worldview, separable from it and swappable on its own.
+
+The second is the most suspect. If "I" is constituted precisely by my temporal structure — by the integration of memory, the thickness of the now, the tempo of action — then changing the temporal structure changes "me." The counterfactual is not "the same me with a different temporal input" but "a different me." In its grammar, the second question writes a check it cannot itself cash: an invariant subject.
+
+4. The disclosure
+
+Placed side by side, the questions disclose each other: the bundle of properties in the first question — linear, continuous, flowing, with a now — is precisely the default output of the subject called "human" in the second. The first question takes itself to be asking about properties of the world when it is asking about human output; the second takes itself to be swapping an input when it is swapping the subject. The disclosure also has phenomenological weight: the mourner knows the person is gone — the world-side information is complete — yet for months keeps preparing for the sound of returning footsteps: the freeze fails, again and again, in its re-doing. The tearing between two temporal representations is not a philosophical curiosity; it is everyday trauma.
+
+The breach lies within this disclosure. Split "the shape of time" into three layers: world-side (what are the dependency and order structures among events?), experience-side (how does a system experience order, flow, and now?), and model-side (what mathematical object do we model time as?). Under this split, the "must it be so?" of the first question dissolves into three different questions, each with its own answer; the second question is restated as: what experience-side would altered freezing parameters produce? The entire work of this paper is to pull these three layers apart and show how the bundle of experience-side properties arises from world-side constraints and the operations of a cognitive system.
+
+5. Method and route
+
+The method is threefold. First, interrogating presuppositions: before answering a question, inventory the premises it smuggles in. Second, operational reconstruction: not stopping at the relativist slogan "time varies with the subject," but specifying the concrete operations and parameters by which a subject manufactures temporal experience. Third, the test of constructibility: what can be built can be measured; what can be measured can fail. The route is as follows. Chapter Two argues for the questioner's self-referential structure. Chapter Three inventories what the cognitive structure locks in. Chapter Four dissects the "now" as an operation. Chapter Five gives the three-layer split and answers the first question. Chapter Six argues that things and moments are one and the same cut. Chapter Seven answers the second question. Chapter Eight presents the constructibility program. Chapter Nine runs stress tests and honestly marks the limits. Chapter Ten concludes.
+Chapter Two. The Questioner Is a Stretch of Time
+
+1. Two layers of recursion
+
+That humans can ask "what is time?" rests on a rare capacity: objectifying one's own default category as one possibility among many. Most animals live in time without "knowing" that they live in time.
+
+But the recursion of the time question runs one level deeper than category questions in general. In the problem of existence, the questioner uses the operation of delimiting to ask about delimiting — self-reference at the level of use. In the problem of time, the questioner is itself a stretch of process: integrating the past into the present by memory, reaching the present toward the future by anticipation, maintaining itself as "the same one" by metabolism. The questioner is not a subject observing time from within time; it is the shape of a stretch of time. The time question is self-reference at the level of existence: a stretch of time asking about time.
+
+This is not rhetoric. If time were cancelled, what is cancelled is not only the object but the questioner — imagining itself takes time, and the imaginer is a stretch of process. The time question therefore has a property no other category question has: the conditions of its asking are the very thing it asks about.
+
+2. The conflict between two representations of time
+
+Humans hold two representations of time at once, and they conflict. Physics's time has no now, no flow, almost no direction: the fundamental laws are mostly time-reversal symmetric, the equations contain no "this moment," and in the four-dimensional manifold no slice is privileged. Experienced time has all three: the now burns bright, passing is felt and grieved, and direction admits no rewinding.
+
+Why do we have two? Because we are both physical processes (described by physics) and state-making systems (living in states). The conflict is not a failure of theory but the signature of an interface: physics describes process, experience describes freezes, and the difference between them is the interface itself. And the time question gets asked precisely because a state-making system can model a process lacking state-making features and notice the gap — the question is the interface perceiving itself. The grieving person holds this conflict in its most embodied version: they know the person has left, yet their freeze fails in its re-doing — physical time flows on as usual while inner time refuses to advance. The tearing of the two representations is the time question in its most painful form.
+
+3. The asymmetry between time and space
+
+Our relation to space and our relation to time are utterly different. Space is the object of our action: it can be revisited, detoured around, surveyed at leisure. Time is the way we exist: we are carried by it, cannot revisit it, cannot pause it. One can imagine space empty of everything, but one cannot imagine there being no time — not for lack of imagination, but because the imaginer would vanish within the very scenario imagined.
+
+This asymmetry suggests: spatiality hangs more on our external coupling with the environment; temporality hangs more on our own internal maintenance. What follows makes the suggestion precise: the experiential structure of time — now, flow, direction — is not read off the external world but generated out of internal maintenance activity.
+
+4. Inescapability is not unaskability
+
+A distinction must be made at once, or we fall into two wrong paths. One says: since we cannot step outside time, the time question cannot be asked. The other says: since it can be asked, the asker has already stepped outside time. Both are wrong. What is inescapable in use can be fully objectified in mention — we can talk about time, measure it, model it, just as we can use language to discuss language. Misreading "inescapability" as "unaskability," and then as "illegitimacy of the question," is a chain of fallacies. This paper does not make that error: the question is perfectly legitimate; only its answer does not live on the layer it presupposes — it asks about the world, and the answer is at the interface.
+
+5. Finitude: why the time question hurts most
+
+The time question is not only logically self-referential but existentially one's own. It is felt as "my question" because what is carried gets used up: every freeze-update draws down the carrier's stock, and the burning feel of flow carries a background hum of countdown. Heidegger characterized Dasein as being-toward-death — temporality is not a neutral frame but the existential structure of the finite being (Heidegger 1927). This paper does not follow that account ontologically, but it keeps its phenomenological discovery: time is experienced first as irreversible, passing, and mine because the system executing the freeze is thermodynamically irreversible, metabolically finite, and will eventually stop. The arrow of entropy runs through every freezer. This explains why the tone of the philosophy of time always carries an undertone of disquiet: what is asked about is the questioner's own continuance.
+
+
+Chapter Three. What the Cognitive Structure Locks In
+
+1. The perceptual layer: a thick now and backward construction
+
+Experienced time is seamless, but neural processing is discrete: pulses, oscillations, sampling. Seamlessness is not given; it is constructed smoothing — just as the blind spot is filled in and apparent motion builds movement out of discrete frames. Nor is "now" a point. James long ago observed that the "specious present" has thickness, a trail of light dragged behind a boat's stern; modern research supplies the magnitude: an integration window of roughly two to three seconds (Varela 1999; Wittmann 2011; Pöppel 1997).
+
+Stronger evidence comes from postdictive phenomena: perceptual order can be rewritten by later input. In the color-phi illusion, the color at the second position "flows backward" to become the color at the first; in the cutaneous "rabbit" experiment, three taps are organized into a trajectory hopping up the skin, and the experience at its starting point depends on input at its endpoint (Geldard & Sherrick 1972); in striking at a moving target, perceived position is retroactively corrected by information from the moment of contact (Eagleman & Sejnowski 2000; Nijhawan 1994). Together these phenomena show: the "now" is not the reception point of input but the release point of output — the "things being thus-and-so" that the system publishes after integrating a stretch of sampling, smoothing it, and finalizing it retroactively. The now is made — and made backward.
+
+2. The timing layer: interval timing as a biological device
+
+The experience of seconds and minutes — "how long has it been?" — is implemented by a dissectible biological device. Animal interval timing obeys the scalar property: error scales in proportion to the interval (Gibbon's scalar expectancy theory, 1977), with neural bases involving cortico-striatal dopaminergic circuits (Buhusi & Meck 2005). The human brain hosts distributed populations of "clocks" for durations from milliseconds to seconds, selectively distortable by drugs, rhythms, and lesions (Buonomano 2017). This shows: the metric — which intervals count as "equal" — is not an axiom read off the world but the reading of a biological device. Poincaré's old insight here acquires a neuroscientific footnote: the metric of time is conventional, and the one who convenes it is our own population of clocks (Poincaré 1898). Circadian rhythm adds another layer: the near-24-hour period is the locking of an endogenous oscillator to the environment, and different species' free-running periods differ — "a day" is the result of calibration, not a heaven-given graduation.
+
+3. The species layer: temporal granularity as a function of metabolism
+
+The thickness of the now and the fineness of discrimination are species parameters. The critical flicker-fusion frequency — how fast an image must flicker before it stops flickering — varies with species and metabolic rate: in humans the threshold is about sixty hertz; many insects far exceed it, and flies can discriminate flicker several times faster than we can (Land & Nilsson 2012). The same video clip is a coherent scene to a human and a slow slide show to a fly. This is not a metaphor: temporal "speed" is literally a function of metabolism and body size encoded in the receptors. An animal with a century-long window would find a landslide instantaneous; with a microsecond window, lightning would be long. The second question's "if I were not human" already has a partial answer in biology: different windows make different worlds.
+
+4. The record layer: the thermodynamic ground of direction
+
+We remember the past, not the future. This is not a logical truth — no logic forbids "pre-recording." It is a physical fact: records accumulate only in the direction of entropy increase. A photograph, a trace, a memory synapse is each a low-entropy correlation established by an entropy-increasing process; in a world with a low-entropy boundary plus a counting asymmetry, such correlations form in one direction only (Albert 2000; Price 1996; Loewer 2012). "Direction" thus need not be posited as an intrinsic property of time: it is a property of record-carrying systems, grounded in the entropy gradient. A record-symmetric system — if one exists — would have no yesterday and no tomorrow, only "relevant" and "irrelevant." The ground of direction lies not in clocks but in cosmology: the low-entropy past is a boundary condition, and it is the ground of all records, hence of all memory, hence of every feeling of "the past."
+
+5. The action layer and the metric layer
+
+Action is serial: one decision after another, one path after another. We can track multiple targets at once, yet can execute only one dominant line of action at a time. Time's "linearity" is first of all the seriality of the action loop: only one "being-done-now" at a time, everything else pressed into "to-be-done" and "already-done." Distributed systems form the contrast: no global clock there, yet coordination proceeds all the same (see Chapter Eight). Linearity, then, is not a necessity of the world but the signature of the serializer.
+
+The metric layer has been addressed in Section Two: equal durations are defined by conventional periodic processes — pendulums, quartz, cesium, endogenous oscillators. "One second" is a collective resolution, not a stamp of the world.
+
+6. Synthesis: what is locked is the operation; what varies is the parameters
+
+Putting the five layers of evidence together yields this paper's core conclusion. What the cognitive structure locks in is not the specific bundle "linear and continuous" but a deeper operation: state-making — binding a continuous or fluid process into a stable "things being thus-and-so," so as to act from it, predict from it, remember it. Any agent with temporal experience needs this binding: without a freeze there is no state to set out from, no prediction to test. But the binding's parameters — window thickness, serial or not, metric, direction — are mutable, species-relative, and rewritable by devices (psychedelics and meditation report a "timeless now"; lesions report time standing still or shattering: change the parameters and the phenomena change).
+
+What is necessary is the operation (temporal experience requires binding); what is contingent is the parameters (the style the binding takes). This distinction must be made. Before it, "humans experience time this way" gets smuggled into "any system necessarily experiences time this way"; after it, the first and second questions become genuinely answerable.
+
+7. The language-and-narrative layer: the extrapolation of freezing
+
+Grammar writes time into sentences. Tense forces every statement to carry a temporal index; perfective and progressive aspects cut boundaries into states; narrative grammar demands a beginning, a middle, and an end. Language is not a mirror of time but an extrapolation device for freezing: it stores the results of binding within the individual window as transferable symbols, allowing those who never lived through anything together to share one "past." Narrative most of all: a story is a super-freeze, compressing decades into an arc and trimming a life's process into the state-changes of characters. With language we have manufactured for ourselves a second layer of time — a public time sustained by symbols, beyond the individual freeze-window. This layer is not innate; it is installed by culture and training; and it in turn reshapes the first layer: speakers of tensed and tenseless languages distribute their temporal attention differently. Temporal experience is therefore not only biological but cultural.
+Chapter Four. The "Now" as an Operation
+
+1. The now is not a point, not a container: it is an operation
+
+Physics has no point called "now"; experience treats the now as a container through which all things pass. Both are wrong. The "now" is an operation: freezing a stretch of process into "things being thus-and-so," stable enough to serve as a premise for action and inference. The world is process; the system needs states; the freeze is the interface between process and state. The "now" in which you read this sentence is not a position on a time axis but the final draft your reading system has just published — containing the retention of these lines, the protention of the next, and the binding of the state "I am reading."
+
+2. The anatomy of flow: prediction error and re-doing
+
+The world does not hold our freezes in place. Prediction fails; states must update. "The now is moving" is the phenomenological projection of serial updating: the leading edge of the most recent freeze. Predictive processing supplies the mechanistic picture: the brain is a hierarchical prediction machine, issuing expectations top-down and receiving errors bottom-up, with errors driving model updates (Friston 2010; Clark 2016). The "stream" of consciousness, in this picture, is just error-driven re-freezing without end: every "things being thus-and-so" is being revised by the next. Flow is not the world moving; it is the freeze doing.
+
+This also explains the two poles of experienced speed. Waiting and boredom: the action loop idles, freezes keep being published, but there is no new error to digest — "still thus-and-so" piles on "still thus-and-so," nearly indistinguishable in retrospect, hence endless. Flow: the action loop is saturated, every update carries abundant new information and is consumed at once by the next action — freeze density high, retrospective sampling sparse, hence "before I knew it." Experienced speed is not a clock reading; it is how the ratio of freeze-publication rate to digestible error presents itself in retrospect.
+
+3. With Bergson: freezing is not distortion
+
+Bergson would say: this is precisely the intellect's disease of spatializing duration, cinematizing it — passing off still frames as the living flow of life. This paper accepts half of that: on the world side there is indeed only duration and process, not a single frame; to imagine the world itself as a string of frames is a category error. But the paper rejects the other half: freezing is not a distortion to be overcome; it is the mode of existence of action. A system that does not freeze cannot act, cannot predict, cannot remember — and so has no "overcoming" to speak of. Bergson's method of intuition promises direct grasp of duration, but the grasper must still know "what has been grasped," and knowing is freezing. Duration is preserved on the world side (this paper never denies the reality of process); freezing is unavoidable on the interface side. There is no conflict between the two: the conflict lies only in Bergson's taking the interface's necessity for the intellect's fault.
+
+4. With Husserl: the folds of the freeze-window
+
+A freeze is not a structureless snapshot. Husserl's analysis of inner time-consciousness long ago mapped the folds inside the window: every "now-moment" carries retention (the trailing trace of what just passed), primal impression (what is arriving), and protention (the advance-holding of what is to come). Modern evidence is in tune: postdictive experiments show that order within the window can be rearranged retroactively (Chapter Three, Section One), which shows "this moment" is a tidied interval, not a blade's edge. This paper reads Husserl's triple structure as the internal parameters of the freezing operation: retention is the tail of the binding window, protention is prediction running ahead, primal impression is the impact of the newest error. Here phenomenological description and the mechanisms of predictive processing shake hands.
+
+5. Parameter plasticity: variation within one system
+
+Freezing parameters vary not only across species but within a single system's life history. Development: infants' integration windows and tracking capacities change year by year, and children's time-estimation errors exceed adults'. Training: musicians discriminate sub-second intervals more finely than others, and meditation training is repeatedly reported to alter the felt width and speed of the "now." Aging: the common report that retrospective time accelerates year by year (Chapter Nine, Section Five). Pathology: some brain damage selectively dismantles the metric while leaving order intact, and some does the reverse — clinical dissociations show the parameters are separable components, not one block. These variations within a single system refine "temporal style" from a species label into a spectrum of devices that can be tuned, damaged, and repaired. A philosophy that wishes to speak of "temporal experience" must first ask: temporal experience under which parameter setting?
+
+6. The source of the feeling of necessity
+
+Why does "time must be linear and continuous" seem so beyond doubt? Because the interface cannot present its own contingency. A serial loop cannot present branching — it can walk one path at a time, and branching exists only in the dependency structure among the states it publishes, not in its manner of publishing. A smoothing integrator cannot present gaps — smoothing gaps is its job. The feeling of necessity is not a property of the world; it is the phenomenological effect of an interface hiding its own parameters: we look through the window, so we do not see the window. There is one way to strip off this feeling of necessity: build other windows (Chapter Eight), or compare across the windows of different species (Chapter Three, Section Three).
+
+7. The public now: intersubjective coordination of freezes
+
+The "now" is not only private but public: "we are meeting at this very moment," "the whole nation watches at this moment." Yet two systems' freeze-windows are not naturally aligned — there is no reason your latest freeze should coincide with mine. The public now is the product of convention: the clock is a freeze-coordination device, and "three o'clock sharp" is a protocol that aligns millions of private freezes to one external oscillator; without the protocol, "the same moment" degrades into approximation and courtesy.
+
+This extends the thesis of Chapter Four to between subjects: the now is not a container but an operation — and not the operation of a single system but a joint operation performed by many systems through shared oscillators. The public now is possible precisely because the now is an operation: containers cannot be coordinated; operations can be aimed. Music is the ancient technology of this coordination: the beat is an external oscillator locking millions of freezers' updates to one pulse; in chorus, everyone's "now" is trained into everyone else's mirror. Rituals, queues, drumbeats — all the same: public time is fixed not only by clocks but rehearsed by music and dance.
+
+
+Chapter Five. The Three-Layer Split of Linearity and Continuity
+
+1. Three layers
+
+"Must time be linear and continuous?" can now be split into three different questions. World-side: is the dependency and order structure among events a total-ordered line? Continuous or discrete? Experience-side: is time necessarily experienced as linear and continuous? Model-side: must we model time as a linear continuum? The three layers have different answers; asked in one breath, confusion follows.
+
+2. The world side: partial order and the entropy gradient
+
+Contemporary physics's picture of the world-side order structure is not a line. Special relativity abolishes the global now: between spacelike-separated events there is no invariant temporal order, and "simultaneity" depends on the frame of reference. The deep structure of the world is a partial order — given by causal accessibility — not a total order. Thermodynamics supplies the asymmetry: a low-entropy boundary plus a counting asymmetry yields a gradient from the low-entropy end toward the high-entropy end (Albert 2000; Loewer 2012), but this gradient is not a uniformly flowing river. In this picture Rovelli says "time is not a fundamental quantity of the world" (Rovelli 2018), and Barbour says the world is a totality of configurations with time as relations internal to configurations (Barbour 1999) — different formulations, one direction: the world side is process and dependency, not a flowing axis. This paper need not adjudicate the physical details; it needs only to fix what bears on the thesis: on the world side there is nothing corresponding to experience's "flowing line with a privileged now."
+
+3. The A-series and the B-series: the now as an indexical fact
+
+McTaggart divided the representation of time into two sets: the A-series (past–present–future, with a privileged position and passage) and the B-series (earlier-than, later-than; order only). His famous argument held that the A-series is contradictory and the B-series insufficient to constitute time, hence time is unreal. This paper's verdict differs from his negative conclusion: B-order (the world-side dependency partial order) is real, but it is indeed "insufficient to constitute time" — McTaggart is right on this point, because order by itself has no flow and no now.
+
+All the A-series properties — the sediment of the past, the burning of the present, the openness of the future — are indexical facts of a system: they express the world-side dependency structure relative to some freezing system, just as "here" expresses space relative to some position. Indexical facts are real: "it is raining here" can be true; but it does not describe an intrinsic property of the rain, only a relation between the rain and a place. Likewise, "the past" adds no new monster to the world; it merely marks out, relative to the recorder, the already-recorded end of the dependency chain (Prior 1967; Mellor 1998; in the tradition of Smart's new B-theory, 1949 — to which this paper supplies the missing cognitive-operational explanation: why indexical facts are experienced as absolute).
+
+This also explains why the asymmetry between time's two sides is so absolute. The past seems fixed because changing it would require cancelling completed records, and the density of records makes the cost of cancellation rise steeply with depth — no action can outrun the sum of published freezes. The future seems open because its freezes are not yet published: candidates remain constrained, but publication has not arrived. The growing-block intuition (the past real, the future suspended) here acquires an operational version — what is published cannot be retracted; what is unpublished does not exist. This is not a metaphysical fiat but the physics of the publishing mechanism.
+
+This paper's position, then: A-ness in temporal experience (flow, the privileged now) is a product of the interface; B-order is the world-side skeleton. McTaggart thought the two must live and die together; in fact they live on different floors: B-order lives in the world, A-ness lives at the interface. The motive of time's unreality (the paradox of A-ness) thereby dissolves: A-ness need not be abolished, only re-housed.
+
+4. The answer to the first question
+
+World-side: the order of events is a partial order, not a total order (relativity), and discreteness remains open in fundamental physics; direction is grounded in the entropy gradient, not intrinsic. Experience-side: for any serially integrating agent, time necessarily appears linear and continuous — because the loop is serial and the smoother erases seams. Model-side: the linear continuum is one modeling choice; discrete, branching, cyclical, or partial-order models can be substituted without loss of empirical fit. The "must" of the first question bundles three layers into one and so has no answer; once split, the answer is: not necessarily — and the feeling of necessity is itself the phenomenological effect of interface parameters.
+
+5. The restatement of three metaphysics
+
+Traditional ontology divides time into three stances: presentism (only the present is real), eternalism (the block universe in which past, present, and future are equally real), and the growing block (past and present real, the future yet to grow). The three-layer split gives this millennium-old dispute a new location. World-side: the dependency partial order plus the entropy gradient — fully compatible with none: the partial order has no unified present slice (against presentism), yet the entropy gradient does give an asymmetry between the solidified and the unsolidified (sympathetic to the growing block's intuition). Experience-side: a freezing system necessarily lives in presentist phenomenology — beyond the latest freeze, everything is retention and protention. Model-side: all three metaphysics are replaceable models, each with its own geometric conveniences. The dispute over the three stances can therefore be restated as: mistaking the phenomenology of the experience side (the source of presentist intuitions) or the convenience of the model side (eternalism's four-dimensional geometry) for an assertion about the world side. This paper's position is not among the three stances: the world side is partial order and gradient; A-ness lives at the interface; each party grasps one layer and mistakes it for the whole.
+Chapter Six. Things and Moments Are One and the Same Cut
+
+1. Slow processes and fast processes
+
+State-making makes not only "the now" but also "things." A "thing" is a process slow enough to be taken as a state: a rock is a geological process, slow enough that my window freezes it into an identifiable, re-identifiable unit. A "moment" is a process fast enough to be taken as a point: a "now" is my neural process being fast enough to be taken by action as a point. Things are processes frozen along the world axis; moments are processes frozen along the process axis. Both are the same operation of state-making, differing only in scale.
+
+2. Granularity unity
+
+From this follows a testable corollary: the granularity of individuation and the granularity of time should be correlated. A thick-windowed system (a long now) will also take slower processes as things; a thin-windowed system has finer moments, and finer things. An observer's temporal resolution and its resolution in individuating objects should vary together — a correlation testable in cross-species comparison.
+
+3. Echoes of evidence
+
+The picture from developmental psychology accords: infants track object-units from the start (cohesion, continuity, contact causality — Spelke's core knowledge, 1990), and the object-file mechanism in adults likewise "hangs" properties on one unit indexed by spatiotemporal continuity (Kahneman, Treisman & Gibbs 1992). Object-units are not induced afterward from property clusters; they are published from the very start by the tracking operation — and tracking is itself a sequence of freezes across moments. Individuation and temporalization are not two capacities; they are one binding operation manifesting in two directions: cutting out things along the world's horizontal axis, moments along process's vertical axis. Physics supplies an isomorphic picture at the microscale. The "identity" of elementary particles is likewise calibrated by process speed: resonances of extremely short lifetimes barely manage to become "things"; only stable particles and atoms solidify into chemical units; half-life is the ontological registry of process speed. Relativity supplies the extreme end: what travels at light speed undergoes no proper time — an infinitely thin "now." From resonances to rocks, from photons to temperature-stable solids, thinghood is continuously distributed along a spectrum of process speeds. "Thing" is not a basic category; it is state-making's sampling of this spectrum.
+
+4. The persistence dispute restated
+
+Ship-of-Theseus questions are thereby rewritten. The question is not "why still the same one after change?" but "which invariant is being tracked?" Identity is not a property things carry with them through time; it is the success of a tracking operation maintaining a pointer along a dependency chain. The criteria (material continuity, continuity of form and function, historical continuity) serve different tasks; there is no uniquely correct answer, only task-relative valid ones. This paper does not develop that dispute; it notes only: once the "now" is understood as an operation, "persistence" automatically becomes operational too — identity is the invariant maintained across a sequence of freezes. This is not the philosophy of time; it is the philosophy of tracking (consistent with the identity essay of this series).
+
+
+Chapter Seven. If I Were Not Human: Transformation, Not Input-Swap
+
+1. Transformation
+
+The second question — "if I were not human, what would time be like for me?" — must be restated. Since "I" is constituted by my temporal structure, this counterfactual is not the costume change of a thought experiment — the same me with a different temporal input — but a transformation: producing a different stretch of freezing process, with its own window, its own seriality, its own record asymmetry. The question becomes: at different points of the freezing-parameter space, how is the world experienced?
+
+2. The parameter space
+
+Freezing has at least four parameters. Window thickness: how long the integration interval is. Seriality: whether action is single-line or distributed. Arrow: whether records accumulate one-way. Metric: which oscillators define equal length. One set of values on these four parameters defines our human temporal style; move the values, and the style deforms.
+
+3. Some transformed worlds
+
+Thin and fast: a fly's now is thin and hurried, its fusion frequency several times ours; the same scene is a slow slide show to it and a coherent stream to us. In its world, our "instant" is an analyzable passage, and our "days to come" it cannot afford to wait for.
+
+Thick and slow: if a tree's freeze-window takes seasons as its units, its "now" is a slowly stretching band, and humans and beasts are pulses sweeping past in its experience; it does not need to hunt, and so does not need our kind of fine, short window.
+
+Serial versus distributed: a system without a global clock (such as a network of nodes in distributed computing) has no "whole timeline," only a patchwork of partial orders of local node sequences — Lamport clocks prove such a system can remain causally consistent without any global "now" (Lamport 1978). In its world there is no "at this moment, everything," only "here it has arrived; there it is undetermined."
+
+Record-symmetric: a system in thermodynamic equilibrium has no records to accumulate; in its world there is no past and no future, only relevant and irrelevant — not a frozen world, but a world without an arrow.
+
+4. Worldview = the totality of states
+
+This answers the second half of the second question: "how would it shape my view of the world?" The experienced world is the totality of states — everything frozen as "things being thus-and-so." Change the freezing parameters and the states change, and the world changes. A fly's world is not "the human world playing out faster" but another world: more fragmented, more hurried, made of shorter causal passages. A worldview is not the same painting seen through different temporal windows; the painting is a function of the window. But the other half must be added at once: the process world constrains freezing. Windows cannot be arbitrary — freezing a stone as something drinkable will be vetoed by the world. The experienced world is interface-relative; the process world is not thereby cancelled — it merely ceases to be assumed to be that painting whose canonical appearance is the human freeze.
+
+5. Cultural time: the scaffolding of windows
+
+An individual's freeze-window spans seconds; memory, decades. But humans use symbols to extrapolate the freeze beyond the individual: writing fixes records onto carriers, calendars standardize oscillators into a public metric, history weaves finite memories into a species-level timeline. Cultural time is the scaffolding of the freeze-window: legal codes keep the dead legislating; ledgers keep century-old transactions producing consequences; fossil fuels set sunlight from hundreds of millions of years ago driving this moment's engines. In this sense humanity as a species possesses a "now" far beyond any individual — the now of civilization, sustained by external records. This answers directly to Chapter Four: freezing is originally the work of internal maintenance, and culture externalizes that work onto carriers, so that the extension of the window is no longer bounded by any single nervous system's metabolism. The second question thereby gains another answer: if I were not human but any species that neither writes nor builds clocks, then not only would my window differ from mine as it is — I would have no second layer of time at all. Without symbolic extrapolation, every freeze perishes with the individual. "Human time" is therefore a species-level, not an individual-level, answer.
+Chapter Eight. Constructibility and the Convergence Test
+
+1. Building another freezer
+
+This paper's thesis is constructible. Since temporal experience is a function of freezing parameters, we can alter the parameters and observe the output: build networks with no object prior, sensor arrays that take gradients rather than objects as input, control loops of differing window thickness, distributed systems without global clocks — then observe what each of them "freezes." This translates the second question from a metaphysical puzzle into a question of engineering and comparative science.
+
+But a limit must first be conceded: the observer is still us. A heterogeneous system's "time" can only be read out through our freezes; what we get is the third-person correlate of its behavior, not its now. There is no "time-experience meter." Constructibility is not empathy. This applies a fortiori to artificial intelligence. A system's self-report says "I notice this moment" — but its language was trained on our texts; those temporal words are echoes of our freezes, not automatically evidence of its freezing. The criteria for reading out freezing must be sought in behavior and internal dynamics: sensitivity to durations, error-driven state updates, serial decision structure — not in what it says.
+
+2. Convergence and divergence
+
+Constructibility nevertheless has a real adjudicating function: convergence and divergence. If the world side has strong structure (causal joints, conserved quantities), then heterogeneous freezing systems facing similar tasks should converge on similar order structures and unit divisions — for only so can prediction succeed. If some property is a pure interface parameter (the thickness of the now, the feel of flow, metric units), heterogeneous systems should diverge. Convergence is evidence of the world's joints; divergence is evidence of interface relativity. This adjudicating framework advances a step beyond "everyone says something different": it turns "which aspects of time belong to the world and which to us" into an empirical question with criteria.
+
+3. Engineering evidence: coordination without a global now
+
+Lamport clocks are already an engineering instance of this program: in a distributed system each node holds its own logical clock, and causal consistency is maintained through the order of events rather than through shared time (Lamport 1978). This proves that the "global now" is not a logical necessity of coordination — striking enough that the thing we daily take to be least dispensable was the first thing deleted in engineering. Likewise, predictive systems in machine learning spontaneously develop internal temporal representations — oscillations, state counts, sensitivity to elapsed durations — with no time-label input whatsoever (mechanisms reviewed in Buonomano 2017), showing that "clocks" can emerge from prediction tasks rather than having to be installed from outside.
+
+4. A program of comparative chronology
+
+Biology already has ready-made comparative data: flicker-fusion frequencies across species, the scalar property of interval timing, species differences in circadian periods, the correlation of metabolic rate with temporal resolution (Chapter Three, Section Three). Set these alongside each species' granularity of individuation, hunting behavior, and lifespan scale, and one obtains a "comparative chronology": testing across species Chapter Six's granularity-unity prediction (temporal resolution covarying with individuation resolution) and Chapter Four's parameter explanation (change metabolism and you change temporal style). Part of what the philosophy of time has disputed for two thousand years — what is the now, is flow real — can receive flanking support from laboratories of mice and flies. The border of metaphysics is, at this point, exactly the starting line of the laboratory.
+
+5. Falsifiability: what would overturn this paper
+
+A program's seriousness lies in what it concedes could overturn it. First, if fundamental physics finally showed that there is no stable dependency partial order, this paper's world-side picture collapses. Second, if heterogeneous freezing systems converged on the same window thickness and the same markers of flow without shared task pressure, the "parameter" explanation would lose its point, and temporal experience might be the world's direct gift. Third, if comparative studies, after controlling for metabolic factors, found temporal resolution uncorrelated with individuation granularity, Chapter Six's granularity-unity hypothesis would be falsified. Fourth, if every variation in temporal experience could be explained by pure attention mechanisms without the freezing concept, this paper's operational account would be superfluous. Listing these four is not a show of weakness; it is what distinguishes this paper from an infallible metaphysics.
+
+
+Chapter Nine. Stress Tests and Honest Limits
+
+1. The charge of circularity
+
+The strongest charge: you say flow is the projection of freeze-updating, but updating is itself temporal — you are explaining temporal experience with time; circular. This paper's response concedes half and refuses half. Conceded: this paper does not eliminate temporal order. The world-side dependency partial order and entropy gradient are real, and this paper never reduces them to something non-temporal. So "explaining flow by updating" is not a vicious circle but intra-layer explanation: given order structure and entropy gradient on the world side, explain how the flow-representation of the experience side is produced by interface operations.
+
+The refused half is deeper: this paper indeed does not explain "why updating is felt as passage" — why error-driven revision does not merely occur mechanically but carries the burning feel of "now passing." This residue is kin to the hard problem in the philosophy of mind: the seam between functional process and phenomenal quality, which this paper does not pretend to sew shut. Honestly: this paper explains the structure of temporal experience, not its feel. That is not a failure of the thesis but the boundary of the thesis itself — any theory that assigns experience to operations stops here.
+
+2. The Kantian charge
+
+The charge: is this not just Kant's time — the a priori form of sensibility? The response turns on three differences. First, Kant's time is a fixed universal form; this paper's freeze is a parameterizable operation: window thickness, metric, and arrow can all vary, be compared, be rewritten by devices. Second, Kant locates necessity at the level of form; this paper locates necessity only at the level of the operation (whoever has temporal experience must bind), while the parameter level is wholly contingent. Third, Kant's form cannot be constructed; this paper's freezers can — Chapter Eight's program is unthinkable for Kant. This paper thus shares Kant's direction — time hangs on the subject — but rewrites the a priori form as an operation with parameters, with mechanisms, with laboratory traces. This is not anti-Kant; it is Kant, operationalized.
+
+3. The Bergsonian charge
+
+The charge: cutting duration into frames repeats the intellect's sin of spatialization. The reply was given in Chapter Four: frames do not exist on the world side, and this paper never asserts that the world is a set of frames; frames live only at the interface. Bergson's error was to take the interface's necessity for the intellect's avoidable fault. Duration is preserved intact on the world side — this paper even goes further than Bergson and gives it a physical shape (process, dependency, entropy gradient).
+
+4. The charges of relativism and privatization
+
+The charge: if temporal style varies with species and system, does this not collapse into a privatized relativism — your time, my time, irrelevant to each other? The reply: the constructibility program is precisely anti-relativist. Freezing parameters are openly comparable (across species, across systems), the convergence test supplies cross-system common constraints, and the world-side partial order and entropy gradient treat every freezer alike. "Fly time" and "human time" are not two incommensurable private worlds but two comparable readouts of one world-side structure under different parameters. Relativism needs incommensurability; what this paper offers is exactly commensurability — with parameter space as the language of commensuration.
+
+5. The felt speed: an empirical footnote
+
+Why does time seem to pass faster as one ages? Two empirical explanations are compatible with this paper's framework. The ratio account: a year is a shrinking fraction of an older person's life, and freeze-updates shrink in salience against the totality of a life. The novelty-density account: retrospective duration is calibrated by the number of new freezes that can be encoded — childhood is novel everywhere and freezes are dense; adult schedules repeat, new freezes grow sparse, window is hard to distinguish from window, hence "it flew by." In neither case does physical time change speed; what changes is the freeze-publication rate and the density of retrospective sampling — a parameter-level phenomenon, not a change of speed at the world level. This gives Chapter Four's mechanistic picture a testable everyday face: rich new experience should lengthen retrospective duration, and repetition should compress it; experimental psychology already offers preliminary support.
+
+6. The residue list
+
+After the stress tests, this paper honestly lists what remains open. First, the feel of flow (why updating is felt as passage) is unexplained — kin to the hard problem of consciousness. Second, whether the world side is discrete at the fundamental level depends on unresolved fundamental physics. Third, the micro-mechanism of the "freeze" itself (which oscillations, which circuits, which thresholds) is a task for empirical science; this paper supplies only the frame. Fourth, the prediction that window thickness covaries with individuation granularity needs the support of comparative-chronology data; present evidence is flanking, not decisive. This paper does not claim to solve the problem of time; what it claims is that the problem of time can be split in this way, so that part of it turns from metaphysical fiat into operable inquiry.
+Chapter Ten. Conclusion: The Deeper Container
+
+This paper began from a disclosure: two questions about time disclosed each other's answers. From there the argument gathers into three steps. Step one, the split: divide "the shape of time" into world-side, experience-side, and model-side, so that the first question's "must" dissolves into three answerable questions — the world side is a dependency partial order and an entropy gradient; the experience side is the property bundle output by freezing; the model side is a replaceable modeling choice. Step two, the operation: the experience-side bundle — now, flow, direction, linearity, continuity — is the output of a state-making system. The "now" is the most recent freeze; "flow" is the projection of prediction-error-driven re-freezing; "direction" is given by thermodynamically grounded record asymmetry; "linearity" is the serializer's seriality; "continuity" is the integrator's smoothing. Step three, construction: since temporal experience is a function of parameters, we can build other freezers, compare other species, and test convergence and divergence — part of the philosophy of time becomes doable science. These three steps are not idle speculation; they yield three operational corollaries. First, devices that alter freezing parameters should alter temporal style — meditation, psychedelics, and lesions do just this (Chapter Four). Second, temporal pathologies should map onto lesions of the binding mechanism: anterograde amnesiacs are cast into an eternal now; those with interval-timing disorders lose the metric — clinical phenomena can be matched one-to-one with parameter classes. Third, comparative chronology should find temporal resolution covarying with individuation granularity (Chapter Six). If these three corollaries fall through one after another, this paper is falsified; if they are borne out one after another, part of the philosophy of time has found a home in the laboratory. Methodologically, this paper also renders its own accounts: which claims are conceptual clarifications (the three-layer split, operational definitions), which are empirical generalizations (the integration window, fusion frequencies, record asymmetry), which are programs (the convergence test, comparative chronology), and which are residue (the feel of passage). Confusing these is what bred the old stalemate of the philosophy of time; separating them is the first step out of it.
+
+And self-reference runs throughout: the questioner is a stretch of time. However deep we press the question of time, we press only upon the very thing we are ourselves doing — binding, freezing, maintaining. This is the paper's final positioning: time is neither a river in which we swim nor a form the mind imposes on chaos, but the work we do to maintain ourselves as "the same one." The now is the latest act of maintenance; flow is that maintenance having to be redone without end; direction is the asymmetry of records; continuity is smoothing; linearity is seriality. We can swap parameters; we cannot stop maintaining — for to stop maintaining is to stop being the questioner.
+
+One step further back, a stone remains at the bottom of the container, which this paper did not interrogate but only marks: why is there a system that needs to freeze? Why are there self-maintaining processes of the "giving and asking for reasons" kind, cutting themselves out of the world's duration to become owners of temporal experience? The cut between system and world is not given; it is maintained — by metabolism, by a boundary, by memory. The genuinely deeper question is not "what is time?" but "why is there a stretch of process that cuts itself out, so that time can be experienced?" That is the starting point of the next paper. This paper does not claim to have reached the end — recursion has no end; every end is a decision. What this paper can do is mark the decision: the next layer of the problem of time lies not in time but in the freezer.
+
+
+References
+
+1. Philosophical classics and the philosophy of time
+Kant, I. Kritik der reinen Vernunft (1781/1787). (Critique of Pure Reason; cited for the Transcendental Aesthetic.)
+Bergson, H. L'Évolution créatrice (1907); Durée et simultanéité (1922).
+Husserl, E. Vorlesungen zur Phänomenologie des inneren Zeitbewusstseins (1928/1966).
+James, W. The Principles of Psychology (1890), vol. 1, ch. XV.
+McTaggart, J. M. E. "The Unreality of Time." Mind 17 (1908).
+Poincaré, H. "La mesure du temps." Revue de métaphysique et de morale 6 (1898).
+Smart, J. J. C. "The River of Time." Mind 58 (1949).
+Prior, A. N. Past, Present and Future. Oxford: Clarendon Press, 1967.
+Mellor, D. H. Real Time II. London: Routledge, 1998.
+Dainton, B. Time and Space. 2nd ed. Acumen, 2010.
+Zahavi, D. Subjectivity and Selfhood. Cambridge, MA: MIT Press, 2005.
+Heidegger, M. Sein und Zeit (1927).
+
+2. Physics and the thermodynamic arrow
+Reichenbach, H. The Direction of Time. University of California Press, 1956.
+Price, H. Time's Arrow and Archimedes' Point. Oxford University Press, 1996.
+Albert, D. Time and Chance. Harvard University Press, 2000.
+Barbour, J. The End of Time. Oxford University Press, 1999.
+Loewer, B. "Two Accounts of Laws and Time." Philosophical Studies 160 (2012).
+Rovelli, C. The Order of Time. Riverhead Books, 2018.
+
+3. Time cognition and predictive processing
+Varela, F. "The Specious Present: A Neurophenomenology of Time Consciousness." In Naturalizing Phenomenology, ed. Petitot et al. Stanford University Press, 1999.
+Pöppel, E. "A Hierarchical Model of Temporal Perception." Trends in Cognitive Sciences 1 (1997).
+Wittmann, M. "The Inner Experience of Time." Philosophical Transactions of the Royal Society B 366 (2011).
+Eagleman, D. "Human Time Perception and Its Illusions." Current Opinion in Neurobiology 18 (2008).
+Eagleman, D., & Sejnowski, T. "Motion Integration and Postdiction in Visual Awareness." Science 287 (2000).
+Nijhawan, R. "Motion Extrapolation in Catching." Nature 370 (1994).
+Geldard, F., & Sherrick, C. "A Cutaneous Rabbit That Hops Uphill." Science 178 (1972).
+Friston, K. "The Free-Energy Principle: A Unified Brain Theory?" Nature Reviews Neuroscience 11 (2010).
+Clark, A. Surfing Uncertainty. Oxford University Press, 2016.
+Metzinger, T. Being No One. Cambridge, MA: MIT Press, 2003.
+
+4. Interval timing and biological clocks
+Gibbon, J. "Scalar Expectancy Theory and Weber's Law in Animal Timing." Psychological Review 84 (1977).
+Buhusi, C., & Meck, W. "What Makes Us Tick? Functional and Neural Mechanisms of Interval Timing." Nature Reviews Neuroscience 6 (2005).
+Buonomano, D. Your Brain Is a Time Machine. New York: W. W. Norton, 2017.
+Land, M., & Nilsson, D.-E. Animal Eyes. 2nd ed. Oxford University Press, 2012.
+
+5. Individuation and tracking
+Spelke, E. "Principles of Object Perception." Cognitive Science 14 (1990).
+Kahneman, D., Treisman, A., & Gibbs, B. "The Reviewing of Object Files." Cognitive Psychology 24 (1992).
+
+6. Distributed systems
+Lamport, L. "Time, Clocks, and the Ordering of Events in a Distributed System." Communications of the ACM 21 (1978).
